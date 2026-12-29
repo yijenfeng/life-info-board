@@ -24,6 +24,9 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: 安裝農曆套件
+        run: python3 -m pip install --quiet lunar_python==1.5.1
+
       - name: 每分鐘抓資料
         env:
           MOENV_API_KEY: ${{ secrets.MOENV_API_KEY }}

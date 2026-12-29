@@ -38,9 +38,10 @@
   .stack { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; min-width: 0; }
   .stack > .card + .card { margin-top: 0.8rem; }
   .wide { -webkit-flex: 1; flex: 1; }
-  .c1 { -webkit-flex: 1.15 1 0%; flex: 1.15 1 0%; }
+  .c1 { -webkit-flex: 1.1 1 0%; flex: 1.1 1 0%; }
+  .c23 { -webkit-flex: 2.2 1 0%; flex: 2.2 1 0%; }
   .c2 { -webkit-flex: 1 1 0%; flex: 1 1 0%; }
-  .c3 { -webkit-flex: 1.15 1 0%; flex: 1.15 1 0%; }
+  .c3 { -webkit-flex: 1.2 1 0%; flex: 1.2 1 0%; }
   .card { background: #151b23; border-radius: 1.4rem; padding: 1rem 1.4rem; overflow: hidden; min-width: 0; }
   .col { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; }
   .label { color: #9aa7b4; font-size: 1.2rem; letter-spacing: .05em; margin-bottom: 0.4rem; }
@@ -50,7 +51,16 @@
   .clockrow { overflow: hidden; display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between; -webkit-align-items: flex-start; align-items: flex-start; }
   #clock { font-size: 5.4rem; font-weight: 200; line-height: 1; }
   #date { font-size: 1.5rem; color: #9aa7b4; margin-top: 0.4rem; }
-  #place { font-size: 1.2rem; color: #6b7785; }
+  #lunar { font-size: 1.5rem; margin-top: 0.2rem; white-space: nowrap; overflow: hidden; }
+  #term { font-size: 1.3rem; white-space: nowrap; overflow: hidden; }
+
+  /* 月曆 */
+  .cal .wk { display: -webkit-flex; display: flex; }
+  .cal .wk > div { width: 14.2857%; text-align: center; font-size: 1.4rem; line-height: 1.9; }
+  .cal .hd > div { color: #6b7785; font-size: 1.2rem; }
+  .cal .su { color: #e57373; }
+  .cal .today { background: #2b5fa8; color: #fff; border-radius: 0.6rem; font-weight: 600; }
+  .cal .other { color: transparent; }
   #fsBtn { white-space: nowrap; border: 0; border-radius: 0.8rem; padding: 0.6rem 1rem; background: #2b5fa8; color: #fff; font-size: 1.3rem; display: none; -webkit-appearance: none; }
 
   /* 目前天氣 */
@@ -111,7 +121,8 @@
       <section class="card">
         <div class="clockrow"><div id="clock">--:--</div><button id="fsBtn">⛶ 全螢幕</button></div>
         <div id="date"></div>
-        <div id="place"></div>
+        <div id="lunar" class="sub"></div>
+        <div id="term" class="dim"></div>
       </section>
       <section class="card col spread grow">
         <div class="now">
@@ -125,36 +136,46 @@
           <div class="fact"><b id="hum">--</b><span>濕度</span></div>
           <div class="fact"><b id="wind">--</b><span>風</span></div>
           <div class="fact"><b id="uv">--</b><span>紫外線</span></div>
+          <div class="fact"><b id="sunrise">--</b><span>日出</span></div>
+          <div class="fact"><b id="sunset">--</b><span>日落</span></div>
         </div>
       </section>
-    </div>
-    <div class="stack c2">
-      <section class="card col grow">
-        <div class="label">一週預報</div>
-        <div class="days" id="days"></div>
-      </section>
-    </div>
-    <div class="stack c3">
       <section class="card">
-        <div class="label">空氣品質</div>
-        <div class="aqi">
-          <div id="aqiNum">--</div>
-          <div><div id="aqiLevel">--</div><div id="aqiMeta"></div></div>
-        </div>
-      </section>
-      <section class="card col grow">
-        <div class="label">每日一句</div>
-        <div class="phrases">
-          <div class="ph"><div class="tag">ENGLISH</div><div id="phEn"></div></div>
-          <div class="ph"><div class="tag">日本語</div><div id="phJa"></div></div>
-        </div>
+        <div class="label" id="calTitle">月曆</div>
+        <div class="cal" id="cal"></div>
       </section>
     </div>
-  </div>
-  <div class="row">
-    <section class="card wide">
-      <div class="hours" id="hours"></div>
-    </section>
+    <div class="stack c23">
+      <div class="row grow">
+        <div class="stack c2">
+          <section class="card col grow">
+            <div class="label">一週預報</div>
+            <div class="days" id="days"></div>
+          </section>
+        </div>
+        <div class="stack c3">
+          <section class="card">
+            <div class="label">空氣品質</div>
+            <div class="aqi">
+              <div id="aqiNum">--</div>
+              <div><div id="aqiLevel">--</div><div id="aqiMeta"></div></div>
+            </div>
+          </section>
+          <section class="card col grow">
+            <div class="label">每日一句</div>
+            <div class="phrases">
+              <div class="ph"><div class="tag">ENGLISH</div><div id="phEn"></div></div>
+              <div class="ph"><div class="tag">日本語</div><div id="phJa"></div></div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div class="row">
+        <section class="card wide">
+          <div class="hours" id="hours"></div>
+        </section>
+      </div>
+    </div>
   </div>
 </div>
 <div id="status"></div>
@@ -169,7 +190,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v5";
+  var VERSION = "v6";
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -211,7 +232,6 @@ window.onerror = function (msg, src, line) {
   function renderWeather(w) {
     if (!w || !w.current) return;
     var c = w.current, t = w.today || {};
-    $("place").innerHTML = esc(w.location || "");
     $("nowIcon").innerHTML = c.is_day ? icon(c.code) : nightIcon(c.code);
     $("nowTemp").innerHTML = r(c.temp_c) + "°";
     $("nowText").innerHTML = esc(c.text || "");
@@ -221,6 +241,8 @@ window.onerror = function (msg, src, line) {
     $("hum").innerHTML = c.humidity_pct === null || c.humidity_pct === undefined ? "--" : c.humidity_pct + "%";
     $("wind").innerHTML = c.wind_kmh === null || c.wind_kmh === undefined ? "--" : esc(c.wind_dir || "") + " " + beaufort(c.wind_kmh) + "級";
     $("uv").innerHTML = t.uv_max === null || t.uv_max === undefined ? "--" : Math.round(t.uv_max);
+    $("sunrise").innerHTML = t.sunrise ? t.sunrise.substr(11, 5) : "--";
+    $("sunset").innerHTML = t.sunset ? t.sunset.substr(11, 5) : "--";
 
     var hrs = w.hourly || [], h = "", shown = 0;
     for (var i = 0; i < hrs.length && shown < 8; i += 3, shown++) {
@@ -240,6 +262,46 @@ window.onerror = function (msg, src, line) {
            "<div class=\"tt\">" + r(y.max_c) + "° / <span class=\"dim\">" + r(y.min_c) + "°</span></div></div>";
     }
     $("days").innerHTML = d;
+  }
+
+  function renderAlmanac(al) {
+    if (!al || !al.lunar) return;
+    $("lunar").innerHTML = "農曆" + esc(al.lunar.text) + " · " + esc(al.lunar.year) + "（" + esc(al.lunar.zodiac) + "）";
+    var t = "";
+    if (al.term_today) t = "今天" + esc(al.term_today);
+    else if (al.term_prev && al.term_next) {
+      var nd = al.term_next.date.split("-");
+      t = esc(al.term_prev.name) + "過後 · 下個節氣 " + esc(al.term_next.name) + " " + (+nd[1]) + "/" + (+nd[2]);
+    }
+    $("term").innerHTML = t;
+  }
+
+  // 當月月曆（台灣時間）
+  var calKey = "";
+  function renderCalendar() {
+    var tw = new Date(Date.now() + 8 * 3600 * 1000);
+    var y = tw.getUTCFullYear(), m = tw.getUTCMonth(), today = tw.getUTCDate();
+    var key = y + "-" + m + "-" + today;
+    if (key === calKey) return;
+    calKey = key;
+    $("calTitle").innerHTML = y + "年" + (m + 1) + "月";
+    var first = new Date(Date.UTC(y, m, 1)).getUTCDay();
+    var days = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    var html = "<div class=\"wk hd\">", i;
+    for (i = 0; i < 7; i++) html += "<div" + (i === 0 ? " class=\"su\"" : "") + ">" + WD.charAt(i) + "</div>";
+    html += "</div>";
+    var cells = [];
+    for (i = 0; i < first; i++) cells.push("<div class=\"other\">.</div>");
+    for (i = 1; i <= days; i++) {
+      var cls = [];
+      if ((first + i - 1) % 7 === 0) cls.push("su");
+      if (i === today) cls.push("today");
+      cells.push("<div" + (cls.length ? " class=\"" + cls.join(" ") + "\"" : "") + ">" + i + "</div>");
+    }
+    while (cells.length % 7) cells.push("<div class=\"other\">.</div>");
+    for (i = 0; i < cells.length; i += 7) html += "<div class=\"wk\">" + cells.slice(i, i + 7).join("") + "</div>";
+    $("cal").innerHTML = html;
+    fit();
   }
 
   function renderAir(a) {
@@ -332,7 +394,7 @@ window.onerror = function (msg, src, line) {
       if (c.scrollHeight > c.clientHeight + 1 || c.scrollWidth > c.clientWidth + 1) return true;
     }
     // 不允許換行的小格子：只檢查寬度
-    var cells = document.querySelectorAll(".fact, .hours > div, .day, .day .n, .day .p, .clockrow, .now, .sl");
+    var cells = document.querySelectorAll(".fact, .hours > div, .day, .day .n, .day .p, .clockrow, .now, .sl, #lunar, #term");
     for (i = 0; i < cells.length; i++) {
       c = cells[i];
       if (c.scrollWidth > c.clientWidth + 1) return true;
@@ -377,7 +439,7 @@ window.onerror = function (msg, src, line) {
             d.phrases = { en: [{ text: "Could you give me a hand with this?", zh: "可以幫我一下嗎？" }, { text: "Do you have this in a different size?", zh: "這個有別的尺寸嗎？" }],
                           ja: [{ text: "もう少しゆっくり話してください。", kana: "もうすこしゆっくりはなしてください", zh: "請說慢一點。" }, { text: "ちょっと考えさせてください。", kana: "ちょっとかんがえさせてください", zh: "讓我考慮一下。" }] };
           }
-          renderWeather(d.weather); renderAir(d.air); renderPhrases(d.phrases);
+          renderWeather(d.weather); renderAir(d.air); renderPhrases(d.phrases); renderAlmanac(d.almanac);
           fit();
           lastOk = Date.now();
           st.className = "";
@@ -422,6 +484,7 @@ window.onerror = function (msg, src, line) {
   document.addEventListener("visibilitychange", function () { if (!document.hidden) { keepAwake(); refresh(); } }, false);
 
   tick(); setInterval(tick, 1000);
+  renderCalendar(); setInterval(renderCalendar, 60 * 1000);
   fit(); refresh(); setInterval(refresh, REFRESH_MS);
   keepAwake();
 })();

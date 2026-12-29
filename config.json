@@ -8,7 +8,8 @@
   "modules": [
     "weather",
     "air",
-    "phrases"
+    "phrases",
+    "almanac"
   ],
   "weather": {
     "hourly_hours": 24,
