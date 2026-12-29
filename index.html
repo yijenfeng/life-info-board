@@ -242,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v22";  // 改版時要同時改 version.json
+  var VERSION = "v23";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -382,11 +382,26 @@ window.onerror = function (msg, src, line) {
 
   // 今日提醒：依今天的預報和空氣品質給出示意（只用 iOS 9 也有的 emoji）
   var lastWeather = null, lastAir = null;
+  // 下雨提醒看「接下來 12 小時」每小時的降雨機率最高值，而不是整天的；
+  // 不然早上下過雨，晚上放晴了還是會叫你帶傘。
+  function nextRain(w) {
+    var hrs = w.hourly || [], d = new Date(Date.now() + 8 * 3600 * 1000);
+    var nowKey = d.getUTCFullYear() + "-" + pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate()) + "T" + pad(d.getUTCHours());
+    var best = null, n = 0;
+    for (var i = 0; i < hrs.length && n < 12; i++) {
+      if (!hrs[i].time || hrs[i].time.substr(0, 13) < nowKey) continue;
+      n++;
+      var p = hrs[i].rain_chance_pct;
+      if (p !== null && p !== undefined && (best === null || p > best)) best = p;
+    }
+    if (best === null && w.today) best = w.today.rain_chance_pct;
+    return best;
+  }
   function renderAdvice() {
     var w = lastWeather, a = lastAir, tips = [];
     if (!w || !w.current) return;
     var t = w.today || {}, c = w.current;
-    var mn = t.min_c, mx = t.max_c, rain = t.rain_chance_pct, uv = t.uv_max;
+    var mn = t.min_c, mx = t.max_c, rain = nextRain(w), uv = t.uv_max;
     if (mn !== null && mn !== undefined) {
       if (mn <= 12) tips.push(["❄️", "很冷，穿厚外套", true]);
       else if (mn <= 16) tips.push(["🍂", "早晚偏涼，帶件外套", false]);
