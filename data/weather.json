@@ -273,8 +273,6 @@
       "sunset": "2027-01-04T17:26"
     }
   ],
-  "ok": false,
-  "fetched_at": "2026-12-29T14:04:40+08:00",
-  "error": "HTTPError: HTTP Error 502: Bad Gateway",
-  "failed_at": "2026-12-29T14:06:40+08:00"
+  "ok": true,
+  "fetched_at": "2026-12-29T14:07:41+08:00"
 }
