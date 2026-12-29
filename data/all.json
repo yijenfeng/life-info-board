@@ -1,16 +1,16 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-29T11:23:15+08:00",
+  "fetched_at": "2026-12-29T11:34:23+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2026-12-29T11:15",
-      "temp_c": 21.7,
-      "feels_like_c": 21.6,
-      "humidity_pct": 67,
+      "time": "2026-12-29T11:30",
+      "temp_c": 22.0,
+      "feels_like_c": 22.0,
+      "humidity_pct": 66,
       "precip_mm": 0.03,
-      "wind_kmh": 12.5,
+      "wind_kmh": 12.4,
       "wind_dir": "北風",
       "is_day": true,
       "code": 51,
@@ -277,7 +277,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T11:23:15+08:00"
+    "fetched_at": "2026-12-29T11:34:23+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
@@ -296,31 +296,19 @@
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-29T11:23:15+08:00"
+    "fetched_at": "2026-12-29T11:34:23+08:00"
   },
-  "news": {
-    "source": "Google 新聞（台灣）",
-    "items": [
-      {
-        "title": "佛羅里達海峽變荷莫茲2.0？川普開打古巴 下一步有3種可能",
-        "source": "UDN",
-        "published": "2026-12-29T09:41+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GeXdkUE8xUFBVTUhQY0FIVGRaYjQ4bmlUQ2ZKRTRua0NQeW9UWmRQemlSNmRoTlZJZDRmNzFzLXhjR09zYURsbG5aTW83MGlHcHNv0gFYQVVfeXFMTjN0V24yMmNTYVlsaWFtOHVMMkt0LVVHcl9MRG9vbm9FTnlIQ0dLcE9xR2tCQnJOOEFaeFg5NGxmV2sxdGRrWThJVnFxUFlERTh6SEwwNVBYUQ?oc=5"
-      },
-      {
-        "title": "中國若打台灣「恐爆發三戰」？吳嘉隆解讀川普警告：美國必參戰",
-        "source": "Yahoo股市",
-        "published": "2026-12-29T08:46+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQc2FmMjVvWUx5RzBtSjVrcGp0RTQzTXZzNmhZUXprOTZYMWdaUWNuN2N4RmhrTVpQZmNMaVFmYjJYaV8yTEFzLWx1ZUZSZWpfUHRxYnJhQ0QxVzFoelJxTTFjTmVuTXhEXzU2V001dlYwM0FOQzA0LVdoS1BSbEZXUzFIYmROb1RNUklyMlNmV3c3YWt2M0NUM3JwdGJ0dmtOOXh6TlpFSTNMeXZjM1lGMTVIRFpTV0lFa21lV1RGeUFuM0U3VGNDcTEzU1p3SWh2WHpGTTE4czhhRENKdXE1MS1USXQ5YlJQN1BuYTR1V0g3VEl2SGJzWUFNbjFaYXZPTm8teXVvLXRnWlAxLVlaeEktWUVoZWVUTTF5SEZlRU9pa1lKSFVkOGpOaHplLUJSM2htck1UNHpWSlMtdWY3c3pCUTYtZDU5MjVZclMzUXdCanJpeUVTTWVpeFVsUkNaYTVNR01LRkhjY0NjcjluTmNlZjVGSnpSaU5nSW5qSF9jVTNiX3ZZZXd1VQ?oc=5"
-      },
-      {
-        "title": "鄭正鈐遭檢調搜索 民進黨團尊重辦案空間：國會不能置外於法律 | 政治快訊 | 要聞",
-        "source": "NOWnews今日新聞",
-        "published": "2026-12-28T10:01+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52ZXREX1N2YkRNUFpSRFJRVjdXQ1RmWkZ1MUp0Z2YtbWQ0MEhtVU1lbi05eFpyZXB5ZXNPSUtWSHEzODRQYTRnQ2hsbGw?oc=5"
-      }
-    ],
+  "phrases": {
+    "date": "2026-12-29",
+    "en": {
+      "text": "See you around.",
+      "zh": "改天見。"
+    },
+    "ja": {
+      "text": "じゃあ、またね。",
+      "zh": "那下次見囉。"
+    },
     "ok": true,
-    "fetched_at": "2026-12-29T11:23:15+08:00"
+    "fetched_at": "2026-12-29T11:34:23+08:00"
   }
 }
