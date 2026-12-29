@@ -3,42 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>網路廣播測試</title>
+<title>網路廣播測試 2</title>
 <style>
   body { margin: 0; background: #0b0f14; color: #f2f5f8; font-family: -apple-system, "Helvetica Neue", sans-serif; }
-  .wrap { width: 860px; margin: 0 auto; padding: 20px 0; }
-  h1 { font-size: 30px; font-weight: 400; margin: 0 0 6px; }
-  p.note { font-size: 18px; color: #9fb3c8; margin: 0 0 18px; }
-  .row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; background: #151b23; border-radius: 14px; padding: 14px 18px; margin-bottom: 12px; }
-  .num { font-size: 28px; color: #e6c07b; width: 44px; }
+  .wrap { width: 900px; margin: 0 auto; padding: 14px 0; }
+  h1 { font-size: 26px; font-weight: 400; margin: 0 0 4px; }
+  h2 { font-size: 20px; font-weight: 400; color: #e6c07b; margin: 14px 0 6px; }
+  p.note { font-size: 16px; color: #9fb3c8; margin: 0 0 6px; }
+  .row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; background: #151b23; border-radius: 12px; padding: 8px 14px; margin-bottom: 7px; }
+  .num { font-size: 24px; color: #e6c07b; width: 40px; }
   .name { -webkit-flex: 1; flex: 1; }
-  .name b { display: block; font-size: 24px; font-weight: 500; }
-  .name span { font-size: 16px; color: #8a96a3; }
-  .st { width: 150px; text-align: right; font-size: 18px; color: #9fb3c8; margin-right: 14px; }
-  button { border: 0; border-radius: 12px; padding: 14px 26px; font-size: 22px; background: #2b5fa8; color: #fff; -webkit-appearance: none; }
+  .name b { display: block; font-size: 20px; font-weight: 500; }
+  .name span { font-size: 14px; color: #8a96a3; }
+  .st { width: 130px; text-align: right; font-size: 16px; color: #9fb3c8; margin-right: 12px; }
+  button, a.btn { border: 0; border-radius: 10px; padding: 10px 20px; font-size: 19px; background: #2b5fa8; color: #fff; -webkit-appearance: none; text-decoration: none; }
   button.on { background: #b5432f; }
-  a { color: #9fc3ff; font-size: 20px; margin-right: 24px; }
+  audio { width: 300px; }
+  a.back { color: #9fc3ff; font-size: 18px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>網路廣播在這台 iPad 上能不能播？</h1>
-  <p class="note">每一台按「播放」，等幾秒，記下哪幾號有聲音。同一時間只會播一台。</p>
+  <h1>網路廣播測試（第 2 輪）</h1>
+  <p class="note">每一號試聽 1 分鐘以上，記下哪幾號能一直播下去。同一時間只播一台。</p>
+
+  <h2>ICRT：四種開法，看哪一種不會一直重播開頭音樂</h2>
+  <div class="row"><div class="num">1</div><div class="name"><b>看板播放器</b><span>和上一輪一樣的開法</span></div><div class="st" id="st0"></div><button id="b0" onclick="toggle(0)">播放</button></div>
+  <div class="row"><div class="num">2</div><div class="name"><b>Safari 內建播放列</b><span>按右邊播放列的 ▶</span></div><audio controls preload="none" src="https://stream.rcs.revma.com/x27mfpztxp3vv"></audio></div>
+  <div class="row"><div class="num">3</div><div class="name"><b>直接開串流</b><span>會跳到 Safari 自己的播放畫面，試完按上一頁回來</span></div><a class="btn" href="https://stream.rcs.revma.com/x27mfpztxp3vv">開啟</a></div>
+  <div class="row"><div class="num">4</div><div class="name"><b>ICRT 官方播放頁</b><span>ICRT 自己網站的播放器</span></div><a class="btn" href="https://www.icrt.com.tw/icrt_channel.php">開啟</a></div>
+
+  <h2>音樂台：瑞士廣播公司 SRG SSR 的音樂頻道（不插廣告）</h2>
   <div id="list"></div>
-  <p><a href="https://www.icrt.com.tw/icrt_channel.php">另試：ICRT 官方播放頁</a><a href="./">回到看板</a></p>
+  <p><a class="back" href="./">回到看板</a></p>
 </div>
 <audio id="player" preload="none"></audio>
 <script>
+  // [名稱, 說明, 網址]；0 號是 ICRT
   var STATIONS = [
-    ["ICRT FM100", "台北國際社區電台（英語、流行音樂）", "https://stream.rcs.revma.com/x27mfpztxp3vv"],
-    ["SomaFM Groove Salad（MP3）", "輕鬆電子音樂，MP3 格式", "https://ice5.somafm.com/groovesalad-128-mp3"],
-    ["SomaFM Groove Salad（AAC）", "同一台，AAC 格式", "https://ice5.somafm.com/groovesalad-128-aac"],
-    ["SomaFM Groove Salad（HLS）", "同一台，蘋果 HLS 格式", "https://hls.somafm.com/hls/groovesalad/128k/program.m3u8"]
+    ["ICRT", "", "https://stream.rcs.revma.com/x27mfpztxp3vv"],
+    ["Radio Swiss Jazz（MP3・https）", "爵士、smooth jazz", "https://stream.srg-ssr.ch/srgssr/rsj/mp3/128"],
+    ["Radio Swiss Jazz（MP3・http）", "同一台，http 連線", "http://stream.srg-ssr.ch/srgssr/rsj/mp3/128"],
+    ["Radio Swiss Jazz（AAC・http）", "同一台，AAC 格式", "http://stream.srg-ssr.ch/srgssr/rsj/aac/96"],
+    ["Radio Swiss Pop（MP3・https）", "輕鬆流行歌", "https://stream.srg-ssr.ch/srgssr/rsp/mp3/128"],
+    ["Radio Swiss Classic（MP3・https）", "古典音樂", "https://stream.srg-ssr.ch/srgssr/rsc_de/mp3/128"]
   ];
   var player = document.getElementById("player"), current = -1;
   var html = "";
-  for (var i = 0; i < STATIONS.length; i++) {
-    html += '<div class="row"><div class="num">' + (i + 1) + '</div><div class="name"><b>' + STATIONS[i][0] + '</b><span>' + STATIONS[i][1] +
+  for (var i = 1; i < STATIONS.length; i++) {
+    html += '<div class="row"><div class="num">' + (i + 4) + '</div><div class="name"><b>' + STATIONS[i][0] + '</b><span>' + STATIONS[i][1] +
             '</span></div><div class="st" id="st' + i + '"></div><button id="b' + i + '" onclick="toggle(' + i + ')">播放</button></div>';
   }
   document.getElementById("list").innerHTML = html;
@@ -51,12 +64,12 @@
     document.getElementById("b" + i).innerHTML = "停止"; document.getElementById("b" + i).className = "on";
     setSt(i, "連線中…");
     player.src = STATIONS[i][2];
-    player.load();
     var p = player.play();
     if (p && p.then) p.then(null, function () { setSt(i, "播放失敗"); });
   }
   player.addEventListener("playing", function () { setSt(current, "播放中 ♪"); }, false);
   player.addEventListener("waiting", function () { setSt(current, "緩衝中…"); }, false);
+  player.addEventListener("stalled", function () { setSt(current, "訊號停頓…"); }, false);
   player.addEventListener("error", function () { setSt(current, "播放失敗"); }, false);
 </script>
 </body>
