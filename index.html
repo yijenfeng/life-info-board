@@ -295,10 +295,16 @@
   // 依螢幕大小自動縮放，剛好填滿一頁
   function overflowing() {
     // 卡片本身，以及不允許換行的小格子，只要有任何一個擠不下就算爆版
-    var cards = document.querySelectorAll(".card, .fact, .hours > div, .day, .day .n, .day .p, .clockrow, .now, .sl");
-    for (var i = 0; i < cards.length; i++) {
-      var c = cards[i];
+    var cards = document.querySelectorAll(".card"), i, c;
+    for (i = 0; i < cards.length; i++) {
+      c = cards[i];
       if (c.scrollHeight > c.clientHeight + 1 || c.scrollWidth > c.clientWidth + 1) return true;
+    }
+    // 不允許換行的小格子：只檢查寬度
+    var cells = document.querySelectorAll(".fact, .hours > div, .day, .day .n, .day .p, .clockrow, .now, .sl");
+    for (i = 0; i < cells.length; i++) {
+      c = cells[i];
+      if (c.scrollWidth > c.clientWidth + 1) return true;
     }
     return false;
   }
