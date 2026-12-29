@@ -157,9 +157,11 @@ const r = v => v == null ? "--" : Math.round(v);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[ch]));
 
 function tick() {
-  const d = new Date();
-  $("clock").textContent = d.toLocaleTimeString("zh-TW", { hour: "2-digit", minute: "2-digit", hour12: false });
-  $("date").textContent = `${d.getMonth() + 1}月${d.getDate()}日 週${WD[d.getDay()]}`;
+  // 固定用台灣時間，手機時區設錯也不受影響
+  const tw = new Date(Date.now() + 8 * 3600 * 1000);
+  const pad = n => String(n).padStart(2, "0");
+  $("clock").textContent = `${pad(tw.getUTCHours())}:${pad(tw.getUTCMinutes())}`;
+  $("date").textContent = `${tw.getUTCMonth() + 1}月${tw.getUTCDate()}日 週${WD[tw.getUTCDay()]}`;
 }
 
 function renderWeather(w) {
@@ -186,8 +188,8 @@ function renderWeather(w) {
   }).join("");
 
   $("days").innerHTML = (w.daily || []).map((d, i) => {
-    const dt = new Date(d.date + "T00:00:00+08:00");
-    const name = i === 0 ? "今天" : i === 1 ? "明天" : `週${WD[dt.getDay()]}`;
+    const dt = new Date(d.date + "T00:00:00Z");
+    const name = i === 0 ? "今天" : i === 1 ? "明天" : `週${WD[dt.getUTCDay()]}`;
     return `<div class="day"><div>${name}</div><div class="i">${ICON(d.code)}</div>
       <div class="dim">${esc(d.text)}</div><div class="p">${d.rain_chance_pct == null ? "" : d.rain_chance_pct + "%"}</div>
       <div class="tt">${r(d.max_c)}° / <span class="dim">${r(d.min_c)}°</span></div></div>`;
