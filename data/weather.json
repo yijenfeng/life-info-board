@@ -4,7 +4,7 @@
   "current": {
     "time": "2026-12-29T21:00",
     "temp_c": 18.2,
-    "feels_like_c": 19.3,
+    "feels_like_c": 19.2,
     "humidity_pct": 88,
     "precip_mm": 0.0,
     "wind_kmh": 7.9,
@@ -274,5 +274,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-29T21:13:16+08:00"
+  "fetched_at": "2026-12-29T21:14:16+08:00"
 }
