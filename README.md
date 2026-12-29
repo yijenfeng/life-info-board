@@ -39,4 +39,4 @@
 
 ## 看板畫面
 
-`index.html` 是給手機看的畫面，每分鐘讀一次 `data/all.json`。開啟 GitHub Pages（Settings → Pages → Deploy from a branch → main / root）後，網址是 `https://yijenfeng.github.io/life-info-board/`。
+`index.html` 是看板畫面（橫放），每分鐘讀一次 `data/all.json`。只用 flexbox 和 ES5，iPad 2（iOS 9 Safari）也能跑，並會依螢幕大小自動縮放。開啟 GitHub Pages（Settings → Pages → Deploy from a branch → main / root）後，網址是 `https://yijenfeng.github.io/life-info-board/`。
