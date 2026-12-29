@@ -80,18 +80,18 @@
   #idle.night { background: #000; background: -webkit-linear-gradient(top, #000, #070b14); background: linear-gradient(#000, #070b14); }
   #idleBox { -webkit-transition: -webkit-transform 3s; transition: transform 3s; }
   /* 翻頁鐘：時、分各一張大卡片 */
-  .flips { display: -webkit-flex; display: flex; -webkit-justify-content: center; justify-content: center; -webkit-align-items: center; align-items: center; }
-  .card { position: relative; width: 43vw; height: 60vh; border-radius: 3vh; overflow: hidden;
+  #idle .flips { display: -webkit-flex; display: flex; -webkit-justify-content: center; justify-content: center; -webkit-align-items: center; align-items: center; }
+  #idle .fc { position: relative; width: 43vw; height: 60vh; border-radius: 3vh; overflow: hidden;
           background: #1b222b; background: -webkit-linear-gradient(top, #232c37 0%, #1b222b 49.8%, #10151b 50.2%, #161c24 100%);
           background: linear-gradient(#232c37 0%, #1b222b 49.8%, #10151b 50.2%, #161c24 100%);
           box-shadow: 0 2vh 5vh rgba(0,0,0,0.6); -webkit-perspective: 800px; perspective: 800px; }
-  .card .d { position: absolute; left: 0; right: 0; top: 50%; margin-top: -0.5em; height: 1em; line-height: 1em;
+  #idle .fc .d { position: absolute; left: 0; right: 0; top: 50%; margin-top: -0.5em; height: 1em; line-height: 1em;
              font-size: 47vh; font-weight: 300; color: #f4f6f8; letter-spacing: -0.02em; }
-  .card:after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 0.5vh; margin-top: -0.25vh; background: rgba(0,0,0,0.55); }
-  .card.flip .d { -webkit-animation: flip 0.7s ease-out; animation: flip 0.7s ease-out; }
+  #idle .fc:after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 0.5vh; margin-top: -0.25vh; background: rgba(0,0,0,0.55); }
+  #idle .fc.flip .d { -webkit-animation: flip 0.7s ease-out; animation: flip 0.7s ease-out; }
   @-webkit-keyframes flip { 0% { -webkit-transform: rotateX(80deg); opacity: 0.2; } 100% { -webkit-transform: rotateX(0); opacity: 1; } }
   @keyframes flip { 0% { transform: rotateX(80deg); opacity: 0.2; } 100% { transform: rotateX(0); opacity: 1; } }
-  .colon { width: 5vw; font-size: 14vh; line-height: 1; color: #5b6a7a; }
+  #idle .colon { width: 5vw; font-size: 14vh; line-height: 1; color: #5b6a7a; }
   /* 秒數：卡片下方一條細線 */
   #iSec { height: 0.6vh; margin: 2vh auto 0; width: 91vw; background: rgba(255,255,255,0.08); border-radius: 0.3vh; overflow: hidden; }
   #iSecBar { height: 100%; width: 0; background: #e6c07b; -webkit-transition: width 1s linear; transition: width 1s linear; }
@@ -226,7 +226,7 @@
     </div>
   </div>
 </div>
-<div id="idle" class="night"><div id="idleBox"><div class="flips"><div class="card" id="cH"><div class="d" id="iH">--</div></div><div class="colon">:</div><div class="card" id="cM"><div class="d" id="iM">--</div></div></div><div id="iSec"><div id="iSecBar"></div></div><div class="ilines"><div id="iDate"><span id="iD"></span><span class="wx" id="iWx"></span></div><div id="iLunar"><span id="iL"></span><span class="t" id="iTerm"></span></div></div></div><div id="iHint">點一下看完整資訊</div></div>
+<div id="idle" class="night"><div id="idleBox"><div class="flips"><div class="fc" id="cH"><div class="d" id="iH">--</div></div><div class="colon">:</div><div class="fc" id="cM"><div class="d" id="iM">--</div></div></div><div id="iSec"><div id="iSecBar"></div></div><div class="ilines"><div id="iDate"><span id="iD"></span><span class="wx" id="iWx"></span></div><div id="iLunar"><span id="iL"></span><span class="t" id="iTerm"></span></div></div></div><div id="iHint">點一下看完整資訊</div></div>
 <div id="status"></div>
 
 <script>
@@ -239,7 +239,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v17";  // 改版時要同時改 version.json
+  var VERSION = "v18";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -276,7 +276,7 @@ window.onerror = function (msg, src, line) {
   var lastH = "", lastM = "";
   function flipTo(cardId, digId, v) {
     var c = $(cardId); $(digId).innerHTML = v;
-    c.className = "card"; void c.offsetWidth; c.className = "card flip";
+    c.className = "fc"; void c.offsetWidth; c.className = "fc flip";
   }
   function idleTick(tw) {
     var h = pad(tw.getUTCHours()), m = pad(tw.getUTCMinutes()), sec = tw.getUTCSeconds();
