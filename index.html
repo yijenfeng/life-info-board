@@ -195,7 +195,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v8";  // 改版時要同時改 version.json
+  var VERSION = "v9";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -448,7 +448,13 @@ window.onerror = function (msg, src, line) {
           fit();
           lastOk = Date.now();
           st.className = "";
-          if (!/[?&]debug/.test(location.search)) st.innerHTML = "資料 " + String(d.fetched_at || "").substr(11, 5) + " 更新 · " + VERSION;
+          if (!/[?&]debug/.test(location.search)) {
+            // 顯示資料本身的時間，落後多久一眼就看得出來
+            var wt = d.weather && d.weather.current && d.weather.current.time ? d.weather.current.time.substr(11, 5) : "--";
+            var at = d.air && d.air.time ? String(d.air.time).replace("/", "-").substr(11, 5) : "--";
+            var now = new Date(Date.now() + 8 * 3600 * 1000);
+            st.innerHTML = "天氣 " + wt + " · 空品 " + at + " · 讀取 " + pad(now.getUTCHours()) + ":" + pad(now.getUTCMinutes()) + " · " + VERSION;
+          }
           return;
         } catch (e) {}
       }
