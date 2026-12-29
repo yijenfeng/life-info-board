@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<title>生活資訊看板</title>
+<style>
+  :root {
+    --bg: #0b0f14; --card: #151b23; --line: #232b36;
+    --text: #f2f5f8; --sub: #9aa7b4; --dim: #6b7785;
+    --green: #2ecc71; --yellow: #f1c40f; --orange: #f39c12;
+    --red: #e74c3c; --purple: #9b59b6; --maroon: #8e2a2a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--bg); color: var(--text); height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", sans-serif;
+    padding: max(12px, env(safe-area-inset-top)) 14px 14px;
+    display: grid; gap: 12px; align-content: start;
+    grid-template-columns: 1fr;
+  }
+  .card { background: var(--card); border-radius: 18px; padding: 16px 18px; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .label { color: var(--sub); font-size: 15px; letter-spacing: .05em; }
+  .dim { color: var(--dim); }
+
+  /* 時鐘 */
+  #clock { font-size: 64px; font-weight: 300; line-height: 1; font-variant-numeric: tabular-nums; }
+  #date { font-size: 20px; color: var(--sub); }
+
+  /* 目前天氣 */
+  .now { display: flex; align-items: center; gap: 16px; }
+  #nowIcon { font-size: 72px; line-height: 1; }
+  #nowTemp { font-size: 72px; font-weight: 300; line-height: 1; }
+  #nowText { font-size: 24px; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+  .fact b { display: block; font-size: 22px; font-weight: 500; }
+  .fact span { color: var(--sub); font-size: 14px; }
+
+  /* 逐時 */
+  .hours { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 12px; text-align: center; }
+  .hours div { font-size: 15px; }
+  .hours .i { font-size: 24px; margin: 4px 0; }
+  .hours .t { font-size: 18px; }
+  .hours .p { color: #6fb3ff; font-size: 13px; min-height: 1em; }
+
+  /* 每日 */
+  .days { margin-top: 8px; }
+  .day { display: grid; grid-template-columns: 3.2em 2em 1fr 3.2em 5.6em; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 18px; }
+  .day:first-child { border-top: 0; }
+  .day .i { font-size: 22px; text-align: center; }
+  .day .p { color: #6fb3ff; font-size: 15px; text-align: right; }
+  .day .tt { text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* 空氣品質 */
+  .aqi { display: flex; align-items: center; gap: 16px; }
+  #aqiNum { font-size: 56px; font-weight: 500; line-height: 1; min-width: 2.2em; text-align: center;
+            border-radius: 14px; padding: 8px 6px; color: #111; }
+  #aqiLevel { font-size: 24px; }
+  #aqiMeta { color: var(--sub); font-size: 14px; margin-top: 4px; }
+
+  /* 新聞 */
+  .news li { list-style: none; padding: 10px 0; border-top: 1px solid var(--line); }
+  .news li:first-child { border-top: 0; padding-top: 4px; }
+  .news .h { font-size: 19px; line-height: 1.4; }
+  .news .m { color: var(--dim); font-size: 13px; margin-top: 4px; }
+  .news a { color: inherit; text-decoration: none; }
+
+  #status { color: var(--dim); font-size: 12px; text-align: center; padding-bottom: 6px; }
+  #status.warn { color: var(--orange); }
+
+  /* 橫放時分兩欄 */
+  @media (orientation: landscape) and (min-width: 700px) {
+    body { grid-template-columns: 1fr 1fr; }
+    .span2 { grid-column: span 2; }
+  }
+</style>
+</head>
+<body>
+  <section class="card span2">
+    <div class="row">
+      <div id="clock">--:--</div>
+      <div style="text-align:right">
+        <div id="date"></div>
+        <div class="label" id="place"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="now">
+      <div id="nowIcon">·</div>
+      <div>
+        <div id="nowTemp">--°</div>
+        <div id="nowText">載入中</div>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b id="todayRange">--</b><span>今日高低溫</span></div>
+      <div class="fact"><b id="todayRain">--</b><span>降雨機率</span></div>
+      <div class="fact"><b id="feels">--</b><span>體感</span></div>
+      <div class="fact"><b id="hum">--</b><span>濕度</span></div>
+      <div class="fact"><b id="wind">--</b><span>風</span></div>
+      <div class="fact"><b id="uv">--</b><span>紫外線</span></div>
+    </div>
+    <div class="hours" id="hours"></div>
+  </section>
+
+  <section class="card">
+    <div class="label">一週預報</div>
+    <div class="days" id="days"></div>
+  </section>
+
+  <section class="card">
+    <div class="label">空氣品質</div>
+    <div class="aqi" style="margin-top:10px">
+      <div id="aqiNum">--</div>
+      <div>
+        <div id="aqiLevel">--</div>
+        <div id="aqiMeta"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="label">新聞</div>
+    <ul class="news" id="news"></ul>
+  </section>
+
+  <div id="status" class="span2"></div>
+
+<script>
+// 資料來源：同一個 repo 的 data/all.json。
+// raw.githubusercontent.com 不需要等 Pages 重新部署，所以優先用它；失敗再讀本站的檔案。
+const REPO = "yijenfeng/life-info-board";
+const SOURCES = [
+  `https://raw.githubusercontent.com/${REPO}/main/data/all.json`,
+  "data/all.json",
+];
+const REFRESH_MS = 60 * 1000;          // 每分鐘更新一次資料
+const RELOAD_MS = 6 * 60 * 60 * 1000;  // 每 6 小時整頁重載一次，套用新版面
+
+const ICON = c => c == null ? "·" :
+  c === 0 ? "☀️" : c <= 2 ? "🌤️" : c === 3 ? "☁️" : c <= 48 ? "🌫️" :
+  c <= 57 ? "🌦️" : c <= 67 ? "🌧️" : c <= 77 ? "🌨️" : c <= 82 ? "🌦️" :
+  c <= 86 ? "🌨️" : "⛈️";
+const NIGHT = c => c === 0 ? "🌙" : c <= 2 ? "☁️" : ICON(c);
+const WD = "日一二三四五六";
+const AQI_COLOR = { green:"var(--green)", yellow:"var(--yellow)", orange:"var(--orange)",
+                    red:"var(--red)", purple:"var(--purple)", maroon:"var(--maroon)" };
+const beaufort = kmh => [0.3,1.6,3.4,5.5,8.0,10.8,13.9,17.2,20.8,24.5,28.5,32.7].filter(v => kmh / 3.6 >= v).length;
+const $ = id => document.getElementById(id);
+const r = v => v == null ? "--" : Math.round(v);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[ch]));
+
+function tick() {
+  const d = new Date();
+  $("clock").textContent = d.toLocaleTimeString("zh-TW", { hour: "2-digit", minute: "2-digit", hour12: false });
+  $("date").textContent = `${d.getMonth() + 1}月${d.getDate()}日 週${WD[d.getDay()]}`;
+}
+
+function renderWeather(w) {
+  if (!w || !w.current) return;
+  const c = w.current, t = w.today || {};
+  $("place").textContent = w.location || "";
+  $("nowIcon").textContent = c.is_day ? ICON(c.code) : NIGHT(c.code);
+  $("nowTemp").textContent = `${r(c.temp_c)}°`;
+  $("nowText").textContent = c.text || "";
+  $("todayRange").textContent = `${r(t.max_c)}° / ${r(t.min_c)}°`;
+  $("todayRain").textContent = t.rain_chance_pct == null ? "--" : `${t.rain_chance_pct}%`;
+  $("feels").textContent = `${r(c.feels_like_c)}°`;
+  $("hum").textContent = c.humidity_pct == null ? "--" : `${c.humidity_pct}%`;
+  $("wind").textContent = c.wind_kmh == null ? "--" : `${c.wind_dir || ""} ${beaufort(c.wind_kmh)}級`;
+  $("uv").textContent = t.uv_max == null ? "--" : Math.round(t.uv_max);
+
+  // 逐時：接下來 18 小時，每 3 小時一格
+  const hrs = (w.hourly || []).filter((_, i) => i % 3 === 0).slice(0, 6);
+  $("hours").innerHTML = hrs.map(h => {
+    const hh = Number(h.time.slice(11, 13));
+    const night = hh < 6 || hh >= 18;
+    return `<div><div>${hh}時</div><div class="i">${night ? NIGHT(h.code) : ICON(h.code)}</div>
+      <div class="t">${r(h.temp_c)}°</div><div class="p">${h.rain_chance_pct >= 20 ? h.rain_chance_pct + "%" : ""}</div></div>`;
+  }).join("");
+
+  $("days").innerHTML = (w.daily || []).map((d, i) => {
+    const dt = new Date(d.date + "T00:00:00+08:00");
+    const name = i === 0 ? "今天" : i === 1 ? "明天" : `週${WD[dt.getDay()]}`;
+    return `<div class="day"><div>${name}</div><div class="i">${ICON(d.code)}</div>
+      <div class="dim">${esc(d.text)}</div><div class="p">${d.rain_chance_pct == null ? "" : d.rain_chance_pct + "%"}</div>
+      <div class="tt">${r(d.max_c)}° / <span class="dim">${r(d.min_c)}°</span></div></div>`;
+  }).join("");
+}
+
+function renderAir(a) {
+  if (!a) return;
+  $("aqiNum").textContent = r(a.aqi);
+  $("aqiNum").style.background = AQI_COLOR[a.color] || "var(--line)";
+  $("aqiNum").style.color = ["purple", "maroon"].includes(a.color) ? "#fff" : "#111";
+  $("aqiLevel").textContent = a.level || "--";
+  const parts = [];
+  if (a.pm25 != null) parts.push(`PM2.5 ${r(a.pm25)}`);
+  if (a.pm10 != null) parts.push(`PM10 ${r(a.pm10)}`);
+  parts.push(a.station ? `${a.station}測站` : "模型估算");
+  $("aqiMeta").textContent = parts.join(" · ");
+}
+
+function renderNews(n) {
+  if (!n || !n.items) return;
+  $("news").innerHTML = n.items.map(it => {
+    const t = it.published ? it.published.slice(11, 16) : "";
+    return `<li><a href="${esc(it.link)}" target="_blank" rel="noopener"><div class="h">${esc(it.title)}</div>
+      <div class="m">${esc(it.source || "")}${t ? " · " + t : ""}</div></a></li>`;
+  }).join("");
+}
+
+async function load() {
+  for (const url of SOURCES) {
+    try {
+      const res = await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) continue;
+      return await res.json();
+    } catch (e) { /* 試下一個 */ }
+  }
+  throw new Error("讀不到資料");
+}
+
+let lastOk = 0;
+async function refresh() {
+  try {
+    const d = await load();
+    renderWeather(d.weather);
+    renderAir(d.air);
+    renderNews(d.news);
+    lastOk = Date.now();
+    const f = (d.fetched_at || "").slice(11, 16);
+    $("status").className = "";
+    $("status").textContent = `資料 ${f} 更新 · 畫面每分鐘刷新`;
+  } catch (e) {
+    $("status").className = "warn";
+    $("status").textContent = lastOk
+      ? `連線中斷，顯示 ${new Date(lastOk).toLocaleTimeString("zh-TW", { hour12: false })} 的資料`
+      : "讀不到資料，稍後再試";
+  }
+}
+
+// 讓螢幕保持亮著（瀏覽器支援時；有些手機要先點一下畫面）
+let lock = null;
+async function keepAwake() {
+  try { if ("wakeLock" in navigator && !lock) { lock = await navigator.wakeLock.request("screen"); lock.addEventListener("release", () => lock = null); } } catch (e) {}
+}
+document.addEventListener("click", keepAwake);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { keepAwake(); refresh(); } });
+
+tick(); setInterval(tick, 1000);
+refresh(); setInterval(refresh, REFRESH_MS);
+keepAwake();
+setTimeout(() => location.reload(), RELOAD_MS);
+</script>
+</body>
+</html>

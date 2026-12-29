@@ -1,0 +1,9 @@
+{
+  "name": "生活資訊看板",
+  "short_name": "看板",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14"
+}

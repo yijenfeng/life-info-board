@@ -31,3 +31,7 @@
 ## 新增資訊種類
 
 在 `scripts/modules/` 新增一個有 `fetch(config)` 函式的檔案，回傳一個 dict，再把檔名加進 `config.json` 的 `modules`，就會多出 `data/<名稱>.json`，也會併進 `all.json`。
+
+## 看板畫面
+
+`index.html` 是給手機看的畫面，每分鐘讀一次 `data/all.json`。開啟 GitHub Pages（Settings → Pages → Deploy from a branch → main / root）後，網址是 `https://yijenfeng.github.io/life-info-board/`。
