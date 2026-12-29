@@ -248,6 +248,21 @@ function renderPhrases(p) {
 
 // 發音：用手機內建的語音合成（Android 的 Google 文字轉語音）
 const VOICE_LANG = { en: "en-US", ja: "ja-JP" };
+// 先挑自然的聲音；排除 Mac 上的 Albert、Bubbles、Zarvox 這類特效或機器人聲音
+const GOOD_VOICES = {
+  en: ["Google US English", "Samantha", "Microsoft Aria", "Microsoft Jenny", "Microsoft Guy", "Ava", "Allison", "Tom", "Alex", "Daniel", "Karen"],
+  ja: ["Google 日本語", "Kyoko", "O-Ren", "Otoya", "Hattori", "Microsoft Nanami", "Microsoft Keita", "Microsoft Haruka"],
+};
+const ODD_VOICES = /Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Junior|Ralph|Fred|Kathy|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley/i;
+function pickVoice(lang) {
+  const want = VOICE_LANG[lang].toLowerCase();
+  const all = speechSynthesis.getVoices().filter(v => v.lang && v.lang.replace("_", "-").toLowerCase() === want && !ODD_VOICES.test(v.name));
+  for (const name of GOOD_VOICES[lang]) {
+    const hit = all.find(v => v.name.startsWith(name));
+    if (hit) return hit;
+  }
+  return all.find(v => v.localService) || all[0] || null;
+}
 function speak(btn) {
   if (!("speechSynthesis" in window)) { alert("這個瀏覽器不支援發音"); return; }
   const lang = btn.dataset.lang;
@@ -257,7 +272,7 @@ function speak(btn) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = VOICE_LANG[lang];
   u.rate = lang === "en" ? 0.9 : 0.85;
-  const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.replace("_", "-").toLowerCase().startsWith(lang));
+  const v = pickVoice(lang);
   if (v) u.voice = v;
   btn.classList.add("on");
   u.onend = u.onerror = () => btn.classList.remove("on");
