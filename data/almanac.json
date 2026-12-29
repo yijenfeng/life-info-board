@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "lunar": {
+    "year": "丙午年",
+    "zodiac": "馬",
+    "month": "十一月",
+    "day": "廿一",
+    "text": "十一月廿一"
+  },
+  "term_today": null,
+  "term_prev": {
+    "name": "冬至",
+    "date": "2026-12-22",
+    "time": "04:50"
+  },
+  "term_next": {
+    "name": "小寒",
+    "date": "2027-01-05",
+    "time": "22:09"
+  },
+  "ok": true,
+  "fetched_at": "2026-12-29T15:06:21+08:00"
+}
