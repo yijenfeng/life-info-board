@@ -8,10 +8,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 TW = timezone(timedelta(hours=8))
 
 
+PER_DAY = 2  # 每種語言每天幾句
+
+
 def _pick(name, day):
     with open(os.path.join(ROOT, "phrases", f"{name}.json"), encoding="utf-8") as f:
         items = json.load(f)
-    return items[day % len(items)]
+    start = day * PER_DAY
+    return [items[(start + i) % len(items)] for i in range(PER_DAY)]
 
 
 def fetch(config):
