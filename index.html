@@ -302,6 +302,15 @@
     }
     return false;
   }
+  function overflowReport() {
+    var cards = document.querySelectorAll(".card, .fact, .hours > div, .day, .day .n, .day .p, .clockrow, .now, .sl"), out = [];
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (c.scrollHeight > c.clientHeight + 1 || c.scrollWidth > c.clientWidth + 1)
+        out.push((c.className || c.tagName) + " " + c.scrollWidth + "/" + c.clientWidth + " " + c.scrollHeight + "/" + c.clientHeight);
+    }
+    return out.join(" | ");
+  }
   function fit() {
     var b = document.body, W = window.innerWidth, H = window.innerHeight, lo = 0.5, hi = 3;
     function apply(z) { b.style.zoom = z; b.style.width = (W / z) + "px"; b.style.height = (H / z) + "px"; }
@@ -311,6 +320,7 @@
       if (overflowing()) hi = mid; else lo = mid;
     }
     apply(lo);
+    if (/[?&]debug/.test(location.search)) { apply(1); $("status").innerHTML = "z=" + lo.toFixed(2) + " @1: " + overflowReport(); apply(lo); }
   }
   window.addEventListener("resize", function () { setTimeout(fit, 150); }, false);
   window.addEventListener("orientationchange", function () { setTimeout(fit, 400); }, false);
@@ -334,7 +344,7 @@
           fit();
           lastOk = Date.now();
           st.className = "";
-          st.innerHTML = "資料 " + String(d.fetched_at || "").substr(11, 5) + " 更新 · 畫面每分鐘刷新";
+          if (!/[?&]debug/.test(location.search)) st.innerHTML = "資料 " + String(d.fetched_at || "").substr(11, 5) + " 更新 · 畫面每分鐘刷新";
           return;
         } catch (e) {}
       }
