@@ -48,7 +48,7 @@
   .card { background: #151b23; border-radius: 1.4rem; padding: 1rem 1.4rem; overflow: hidden; min-width: 0; }
   .col { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; }
   /* 這些區塊不准被壓扁，擠不下時要讓縮放程式偵測到 */
-  .now, .facts, .label, .aqi, .clockrow, #date, #lunar, #term, .hours, .cal, .ph { -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .now, .facts, .advice, .label, .aqi, .clockrow, #date, #lunar, #term, .hours, .cal, .ph { -webkit-flex-shrink: 0; flex-shrink: 0; }
   .label { color: #9aa7b4; font-size: 1.2rem; letter-spacing: .05em; margin-bottom: 0.4rem; }
   .sub { color: #9aa7b4; } .dim { color: #6b7785; } .rain { color: #6fb3ff; }
 
@@ -78,6 +78,13 @@
   .fact { width: 50%; margin: 0.4rem 0; padding-right: 0.8rem; overflow: hidden; white-space: nowrap; }
   .fact b { display: block; font-size: 1.8rem; font-weight: 500; white-space: nowrap; }
   .fact span { color: #9aa7b4; font-size: 1.1rem; }
+
+  /* 今日提醒 */
+  .advice { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0.4rem 0; }
+  .tip { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; background: #1e2631;
+         border-radius: 1rem; padding: 0.3rem 0.9rem 0.3rem 0.5rem; margin: 0.25rem 0.5rem 0.25rem 0; white-space: nowrap; font-size: 1.5rem; }
+  .tip .e { font-size: 2.4rem; line-height: 1; margin-right: 0.4rem; }
+  .tip.warn { background: #3a2a12; color: #ffd28a; }
 
   /* 逐時 */
   .hours { display: -webkit-flex; display: flex; text-align: center; }
@@ -134,6 +141,7 @@
           <div id="nowIcon">·</div>
           <div><div id="nowTemp">--°</div><div id="nowText">載入中</div></div>
         </div>
+        <div class="advice" id="advice"></div>
         <div class="facts">
           <div class="fact"><b id="todayRange">--</b><span>今日高低溫</span></div>
           <div class="fact"><b id="todayRain">--</b><span>降雨機率</span></div>
@@ -195,7 +203,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v9";  // 改版時要同時改 version.json
+  var VERSION = "v10";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -307,6 +315,36 @@ window.onerror = function (msg, src, line) {
     for (i = 0; i < cells.length; i += 7) html += "<div class=\"wk\">" + cells.slice(i, i + 7).join("") + "</div>";
     $("cal").innerHTML = html;
     fit();
+  }
+
+  // 今日提醒：依今天的預報和空氣品質給出示意（只用 iOS 9 也有的 emoji）
+  var lastWeather = null, lastAir = null;
+  function renderAdvice() {
+    var w = lastWeather, a = lastAir, tips = [];
+    if (!w || !w.current) return;
+    var t = w.today || {}, c = w.current;
+    var mn = t.min_c, mx = t.max_c, rain = t.rain_chance_pct, uv = t.uv_max;
+    if (mn !== null && mn !== undefined) {
+      if (mn <= 12) tips.push(["❄️", "很冷，穿厚外套", true]);
+      else if (mn <= 16) tips.push(["🍂", "早晚偏涼，帶件外套", false]);
+    }
+    if (mx !== null && mx !== undefined && mx >= 33) tips.push(["🔥", "高溫，多喝水", true]);
+    if (rain !== null && rain !== undefined) {
+      if (rain >= 60 || (c.code >= 61 && c.code <= 82)) tips.push(["☔", "會下雨，記得帶傘", true]);
+      else if (rain >= 30) tips.push(["🌂", "可能下雨，帶把傘", false]);
+    }
+    if (uv !== null && uv !== undefined) {
+      if (uv >= 8) tips.push(["😎", "紫外線過量，注意防曬", true]);
+      else if (uv >= 6) tips.push(["😎", "紫外線高，注意防曬", false]);
+    }
+    if (mn !== null && mx !== null && mn !== undefined && mx !== undefined && mx - mn >= 10) tips.push(["🌗", "早晚溫差大", false]);
+    if (c.wind_kmh !== null && c.wind_kmh !== undefined && beaufort(c.wind_kmh) >= 6) tips.push(["💨", "風很大", true]);
+    if (a && a.aqi !== null && a.aqi !== undefined && a.aqi > 100) tips.push(["😷", "空氣不好，戴口罩", true]);
+    if (!tips.length) tips.push(["👍", "天氣舒適", false]);
+    var html = "";
+    for (var i = 0; i < tips.length && i < 4; i++)
+      html += "<div class=\"tip" + (tips[i][2] ? " warn" : "") + "\"><span class=\"e\">" + tips[i][0] + "</span>" + tips[i][1] + "</div>";
+    $("advice").innerHTML = html;
   }
 
   function renderAir(a) {
@@ -445,6 +483,7 @@ window.onerror = function (msg, src, line) {
                           ja: [{ text: "もう少しゆっくり話してください。", kana: "もうすこしゆっくりはなしてください", zh: "請說慢一點。" }, { text: "ちょっと考えさせてください。", kana: "ちょっとかんがえさせてください", zh: "讓我考慮一下。" }] };
           }
           renderWeather(d.weather); renderAir(d.air); renderPhrases(d.phrases); renderAlmanac(d.almanac);
+          lastWeather = d.weather; lastAir = d.air; renderAdvice();
           fit();
           lastOk = Date.now();
           st.className = "";
