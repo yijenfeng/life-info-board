@@ -149,8 +149,16 @@
 <div id="status"></div>
 
 <script>
+// 舊瀏覽器出錯時，把錯誤顯示在右下角，方便排查
+window.onerror = function (msg, src, line) {
+  var st = document.getElementById("status");
+  if (st) { st.className = "warn"; st.innerHTML = "錯誤：" + msg + "（第 " + line + " 行）"; }
+};
+</script>
+<script>
 (function () {
   "use strict";
+  var VERSION = "v3";
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -351,12 +359,12 @@
           fit();
           lastOk = Date.now();
           st.className = "";
-          if (!/[?&]debug/.test(location.search)) st.innerHTML = "資料 " + String(d.fetched_at || "").substr(11, 5) + " 更新 · 畫面每分鐘刷新";
+          if (!/[?&]debug/.test(location.search)) st.innerHTML = "資料 " + String(d.fetched_at || "").substr(11, 5) + " 更新 · " + VERSION;
           return;
         } catch (e) {}
       }
       st.className = "warn";
-      st.innerHTML = lastOk ? "連線中斷，顯示較早的資料" : "讀不到資料，稍後再試";
+      st.innerHTML = (lastOk ? "連線中斷，顯示較早的資料" : "讀不到資料，稍後再試") + "（" + xhr.status + "）" + VERSION;
     };
     xhr.send();
   }
