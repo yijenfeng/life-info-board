@@ -1,40 +1,33 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-29T23:50:16+08:00",
+  "fetched_at": "2026-12-30T00:00:16+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2026-12-29T23:45",
-      "temp_c": 17.1,
-      "feels_like_c": 18.2,
-      "humidity_pct": 94,
+      "time": "2026-12-30T00:00",
+      "temp_c": 16.9,
+      "feels_like_c": 18.1,
+      "humidity_pct": 95,
       "precip_mm": 0.0,
-      "wind_kmh": 6.5,
+      "wind_kmh": 5.8,
       "wind_dir": "北風",
       "is_day": false,
       "code": 1,
       "text": "大致晴朗"
     },
     "today": {
-      "date": "2026-12-29",
-      "code": 51,
-      "text": "毛毛雨",
-      "max_c": 23.1,
-      "min_c": 16.2,
-      "rain_chance_pct": 86,
-      "uv_max": 4.05,
-      "sunrise": "2026-12-29T06:39",
-      "sunset": "2026-12-29T17:22"
+      "date": "2026-12-30",
+      "code": 45,
+      "text": "霧",
+      "max_c": 25.8,
+      "min_c": 15.0,
+      "rain_chance_pct": 0,
+      "uv_max": 5.55,
+      "sunrise": "2026-12-30T06:39",
+      "sunset": "2026-12-30T17:23"
     },
     "hourly": [
-      {
-        "time": "2026-12-29T23:00",
-        "temp_c": 17.6,
-        "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
-      },
       {
         "time": "2026-12-30T00:00",
         "temp_c": 16.9,
@@ -195,20 +188,16 @@
         "rain_chance_pct": 0,
         "code": 3,
         "text": "陰"
+      },
+      {
+        "time": "2026-12-30T23:00",
+        "temp_c": 16.1,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-29",
-        "code": 51,
-        "text": "毛毛雨",
-        "max_c": 23.1,
-        "min_c": 16.2,
-        "rain_chance_pct": 86,
-        "uv_max": 4.05,
-        "sunrise": "2026-12-29T06:39",
-        "sunset": "2026-12-29T17:22"
-      },
       {
         "date": "2026-12-30",
         "code": 45,
@@ -274,65 +263,76 @@
         "uv_max": 5.65,
         "sunrise": "2027-01-04T06:40",
         "sunset": "2027-01-04T17:26"
+      },
+      {
+        "date": "2027-01-05",
+        "code": 51,
+        "text": "毛毛雨",
+        "max_c": 23.9,
+        "min_c": 12.3,
+        "rain_chance_pct": 20,
+        "uv_max": 5.65,
+        "sunrise": "2027-01-05T06:41",
+        "sunset": "2027-01-05T17:27"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T23:50:16+08:00"
+    "fetched_at": "2026-12-30T00:00:16+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2026-12-29T23:00",
+    "time": "2026-12-30T00:00",
     "aqi": 54,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 15.4,
+    "pm25": 15,
     "pm25_avg": null,
-    "pm10": 17.1,
-    "o3": 2,
+    "pm10": 16.5,
+    "o3": 3,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-29T23:50:16+08:00"
+    "fetched_at": "2026-12-30T00:00:16+08:00"
   },
   "phrases": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "en": [
       {
-        "text": "Cover it with plastic wrap.",
-        "zh": "用保鮮膜包起來。"
+        "text": "I'm traveling solo.",
+        "zh": "我一個人旅行。"
       },
       {
-        "text": "I'll be done by five.",
-        "zh": "我五點前會做完。"
+        "text": "Unplug it when you're done.",
+        "zh": "用完把插頭拔掉。"
       }
     ],
     "ja": [
       {
-        "text": "会議のリンクを送ってください。",
-        "kana": "かいぎのりんくをおくってください",
-        "zh": "請把會議連結傳給我。"
+        "text": "リードをつけてね。",
+        "kana": "りーどをつけてね",
+        "zh": "要繫牽繩喔。"
       },
       {
-        "text": "ここに泊まって正解でした。",
-        "kana": "ここにとまってせいかいでした",
-        "zh": "住這裡真是選對了。"
+        "text": "先に始めていてください。",
+        "kana": "さきにはじめていてください",
+        "zh": "請你們先開始。"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T23:50:16+08:00"
+    "fetched_at": "2026-12-30T00:00:16+08:00"
   },
   "almanac": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "lunar": {
       "year": "丙午年",
       "zodiac": "馬",
       "month": "十一月",
-      "day": "廿一",
-      "text": "十一月廿一"
+      "day": "廿二",
+      "text": "十一月廿二"
     },
     "term_today": null,
     "term_prev": {
@@ -346,6 +346,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2026-12-29T23:50:16+08:00"
+    "fetched_at": "2026-12-30T00:00:16+08:00"
   }
 }
