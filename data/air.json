@@ -3,17 +3,17 @@
   "station": null,
   "county": null,
   "distance_km": null,
-  "time": "2026-12-29T17:00",
-  "aqi": 57,
+  "time": "2026-12-29T18:00",
+  "aqi": 56,
   "level": "普通",
   "color": "yellow",
   "main_pollutant": null,
-  "pm25": 11.3,
+  "pm25": 11.5,
   "pm25_avg": null,
-  "pm10": 14.1,
-  "o3": 41,
+  "pm10": 13.6,
+  "o3": 29,
   "estimated": true,
   "location": "臺南市麻豆區",
   "ok": true,
-  "fetched_at": "2026-12-29T17:50:42+08:00"
+  "fetched_at": "2026-12-29T18:00:42+08:00"
 }
