@@ -1,0 +1,33 @@
+# 生活資訊看板後台
+
+給 Fairphone 4 看板用的資料後台。GitHub Actions 定時抓資料，存成 JSON 放在 `data/`。
+
+## 資料檔
+
+| 檔案 | 內容 |
+|---|---|
+| `data/weather.json` | 目前天氣、今天、未來 24 小時逐時、7 天預報 |
+| `data/air.json` | 空氣品質 AQI、PM2.5、PM10、臭氧 |
+| `data/news.json` | 3 則焦點新聞 |
+| `data/all.json` | 以上全部合在一起（看板讀這一個就好） |
+
+每個檔都有 `ok`（這次有沒有抓成功）和 `fetched_at`（抓取時間）。抓失敗時保留上一次的資料，並寫上 `error`。
+
+## 資料來源
+
+- 天氣：Open-Meteo（免金鑰）
+- 空氣品質：有設 `MOENV_API_KEY` 時用環境部測站即時 AQI（自動選最近的測站），沒設時用 Open-Meteo 模型估算
+- 新聞：Google 新聞台灣版焦點新聞 RSS
+
+## 更新頻率
+
+`.github/workflows/update.yml` 設定每 5 分鐘跑一次，這是 GitHub 排程的下限，實際常會晚幾分鐘。資料有變才會提交。
+
+## 設定
+
+- 地點、新聞則數等在 `config.json`
+- 環境部金鑰：Settings → Secrets and variables → Actions → New repository secret，名稱 `MOENV_API_KEY`
+
+## 新增資訊種類
+
+在 `scripts/modules/` 新增一個有 `fetch(config)` 函式的檔案，回傳一個 dict，再把檔名加進 `config.json` 的 `modules`，就會多出 `data/<名稱>.json`，也會併進 `all.json`。

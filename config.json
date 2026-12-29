@@ -1,0 +1,21 @@
+{
+  "location": {
+    "name": "臺南市麻豆區",
+    "latitude": 23.1814,
+    "longitude": 120.2477,
+    "timezone": "Asia/Taipei"
+  },
+  "modules": ["weather", "air", "news"],
+  "weather": {
+    "hourly_hours": 24,
+    "forecast_days": 7
+  },
+  "air": {
+    "moenv_station": "",
+    "note": "moenv_station 留空 = 自動選離上面座標最近的環境部測站；只有設了 MOENV_API_KEY 才會用環境部資料"
+  },
+  "news": {
+    "count": 3,
+    "feed": "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  }
+}
