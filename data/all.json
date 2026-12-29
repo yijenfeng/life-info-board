@@ -1,6 +1,6 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-29T17:15:42+08:00",
+  "fetched_at": "2026-12-29T17:21:06+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
@@ -277,7 +277,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T17:15:42+08:00"
+    "fetched_at": "2026-12-29T17:21:06+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
@@ -296,33 +296,34 @@
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-29T17:15:42+08:00"
+    "fetched_at": "2026-12-29T17:21:06+08:00"
   },
   "phrases": {
     "date": "2026-12-29",
     "en": [
       {
-        "text": "Take care.",
-        "zh": "保重。"
+        "text": "Cover it with plastic wrap.",
+        "zh": "用保鮮膜包起來。"
       },
       {
-        "text": "How much is the ticket?",
-        "zh": "票多少錢？"
+        "text": "I'll be done by five.",
+        "zh": "我五點前會做完。"
       }
     ],
     "ja": [
       {
-        "text": "ただいま。",
-        "zh": "我回來了。"
+        "text": "会議のリンクを送ってください。",
+        "kana": "かいぎのりんくをおくってください",
+        "zh": "請把會議連結傳給我。"
       },
       {
-        "text": "ちょっと迷っています。",
-        "kana": "ちょっとまよっています",
-        "zh": "我有點猶豫。"
+        "text": "ここに泊まって正解でした。",
+        "kana": "ここにとまってせいかいでした",
+        "zh": "住這裡真是選對了。"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T17:15:42+08:00"
+    "fetched_at": "2026-12-29T17:21:06+08:00"
   },
   "almanac": {
     "date": "2026-12-29",
@@ -345,6 +346,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2026-12-29T17:15:42+08:00"
+    "fetched_at": "2026-12-29T17:21:06+08:00"
   }
 }
