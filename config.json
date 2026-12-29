@@ -5,7 +5,11 @@
     "longitude": 120.2477,
     "timezone": "Asia/Taipei"
   },
-  "modules": ["weather", "air", "news"],
+  "modules": [
+    "weather",
+    "air",
+    "phrases"
+  ],
   "weather": {
     "hourly_hours": 24,
     "forecast_days": 7

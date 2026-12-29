@@ -9,6 +9,7 @@ on:
     paths:
       - "config.json"
       - "scripts/**"
+      - "phrases/**"
       - ".github/workflows/update.yml"
 
 permissions:
