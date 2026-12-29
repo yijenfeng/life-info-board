@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>網路廣播測試</title>
+<style>
+  body { margin: 0; background: #0b0f14; color: #f2f5f8; font-family: -apple-system, "Helvetica Neue", sans-serif; }
+  .wrap { width: 860px; margin: 0 auto; padding: 20px 0; }
+  h1 { font-size: 30px; font-weight: 400; margin: 0 0 6px; }
+  p.note { font-size: 18px; color: #9fb3c8; margin: 0 0 18px; }
+  .row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; background: #151b23; border-radius: 14px; padding: 14px 18px; margin-bottom: 12px; }
+  .num { font-size: 28px; color: #e6c07b; width: 44px; }
+  .name { -webkit-flex: 1; flex: 1; }
+  .name b { display: block; font-size: 24px; font-weight: 500; }
+  .name span { font-size: 16px; color: #8a96a3; }
+  .st { width: 150px; text-align: right; font-size: 18px; color: #9fb3c8; margin-right: 14px; }
+  button { border: 0; border-radius: 12px; padding: 14px 26px; font-size: 22px; background: #2b5fa8; color: #fff; -webkit-appearance: none; }
+  button.on { background: #b5432f; }
+  a { color: #9fc3ff; font-size: 20px; margin-right: 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>網路廣播在這台 iPad 上能不能播？</h1>
+  <p class="note">每一台按「播放」，等幾秒，記下哪幾號有聲音。同一時間只會播一台。</p>
+  <div id="list"></div>
+  <p><a href="https://www.icrt.com.tw/icrt_channel.php">另試：ICRT 官方播放頁</a><a href="./">回到看板</a></p>
+</div>
+<audio id="player" preload="none"></audio>
+<script>
+  var STATIONS = [
+    ["ICRT FM100", "台北國際社區電台（英語、流行音樂）", "https://stream.rcs.revma.com/x27mfpztxp3vv"],
+    ["SomaFM Groove Salad（MP3）", "輕鬆電子音樂，MP3 格式", "https://ice5.somafm.com/groovesalad-128-mp3"],
+    ["SomaFM Groove Salad（AAC）", "同一台，AAC 格式", "https://ice5.somafm.com/groovesalad-128-aac"],
+    ["SomaFM Groove Salad（HLS）", "同一台，蘋果 HLS 格式", "https://hls.somafm.com/hls/groovesalad/128k/program.m3u8"]
+  ];
+  var player = document.getElementById("player"), current = -1;
+  var html = "";
+  for (var i = 0; i < STATIONS.length; i++) {
+    html += '<div class="row"><div class="num">' + (i + 1) + '</div><div class="name"><b>' + STATIONS[i][0] + '</b><span>' + STATIONS[i][1] +
+            '</span></div><div class="st" id="st' + i + '"></div><button id="b' + i + '" onclick="toggle(' + i + ')">播放</button></div>';
+  }
+  document.getElementById("list").innerHTML = html;
+  function setSt(i, t) { if (i >= 0) document.getElementById("st" + i).innerHTML = t; }
+  function reset(i) { if (i < 0) return; document.getElementById("b" + i).innerHTML = "播放"; document.getElementById("b" + i).className = ""; }
+  function toggle(i) {
+    if (current === i) { player.pause(); player.removeAttribute("src"); player.load(); setSt(i, "已停止"); reset(i); current = -1; return; }
+    if (current >= 0) { setSt(current, ""); reset(current); }
+    current = i;
+    document.getElementById("b" + i).innerHTML = "停止"; document.getElementById("b" + i).className = "on";
+    setSt(i, "連線中…");
+    player.src = STATIONS[i][2];
+    player.load();
+    var p = player.play();
+    if (p && p.then) p.then(null, function () { setSt(i, "播放失敗"); });
+  }
+  player.addEventListener("playing", function () { setSt(current, "播放中 ♪"); }, false);
+  player.addEventListener("waiting", function () { setSt(current, "緩衝中…"); }, false);
+  player.addEventListener("error", function () { setSt(current, "播放失敗"); }, false);
+</script>
+</body>
+</html>
