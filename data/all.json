@@ -1,6 +1,6 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-30T07:30:06+08:00",
+  "fetched_at": "2026-12-30T07:31:06+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
@@ -227,7 +227,7 @@
         "max_c": 21.0,
         "min_c": 13.0,
         "rain_chance_pct": 0,
-        "uv_max": 4.0,
+        "uv_max": 1.65,
         "sunrise": "2027-01-01T06:40",
         "sunset": "2027-01-01T17:24"
       },
@@ -249,7 +249,7 @@
         "max_c": 23.0,
         "min_c": 9.8,
         "rain_chance_pct": 0,
-        "uv_max": 5.4,
+        "uv_max": 5.6,
         "sunrise": "2027-01-03T06:40",
         "sunset": "2027-01-03T17:25"
       },
@@ -260,7 +260,7 @@
         "max_c": 24.4,
         "min_c": 10.7,
         "rain_chance_pct": 6,
-        "uv_max": 5.65,
+        "uv_max": 5.6,
         "sunrise": "2027-01-04T06:40",
         "sunset": "2027-01-04T17:26"
       },
@@ -271,13 +271,13 @@
         "max_c": 25.1,
         "min_c": 13.8,
         "rain_chance_pct": 25,
-        "uv_max": 5.7,
+        "uv_max": 5.65,
         "sunrise": "2027-01-05T06:41",
         "sunset": "2027-01-05T17:27"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-30T07:30:06+08:00"
+    "fetched_at": "2026-12-30T07:31:06+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
@@ -296,7 +296,7 @@
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-30T07:30:06+08:00"
+    "fetched_at": "2026-12-30T07:31:06+08:00"
   },
   "phrases": {
     "date": "2026-12-30",
@@ -323,7 +323,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-30T07:30:06+08:00"
+    "fetched_at": "2026-12-30T07:31:06+08:00"
   },
   "almanac": {
     "date": "2026-12-30",
@@ -346,6 +346,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2026-12-30T07:30:06+08:00"
+    "fetched_at": "2026-12-30T07:31:06+08:00"
   }
 }
