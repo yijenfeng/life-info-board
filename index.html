@@ -68,6 +68,18 @@
   .cal .other { color: transparent; }
   .btns { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: flex-end; align-items: flex-end; }
   #rlBtn { white-space: nowrap; border: 0; border-radius: 0.8rem; padding: 0.6rem 1rem; margin-top: 0.4rem; background: #2a3440; color: #cfd8e3; font-size: 1.3rem; -webkit-appearance: none; cursor: pointer; }
+  /* 待機時鐘：平常只顯示大時鐘和農曆，點一下切到完整資訊 */
+  #idle { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #000; z-index: 8; cursor: pointer;
+          display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column;
+          -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; text-align: center; }
+  #idle.off { display: none; }
+  #idleBox { -webkit-transition: -webkit-transform 2s; transition: transform 2s; }
+  #iClock { font-size: 34vh; font-weight: 200; line-height: 1; color: #f2f5f8; letter-spacing: 0.02em; }
+  #iDate { font-size: 7vh; color: #cfd8e3; margin-top: 2vh; }
+  #iLunar { font-size: 6vh; color: #e6c07b; margin-top: 1.5vh; }
+  #iTerm { font-size: 4.2vh; color: #8a96a3; margin-top: 1.2vh; }
+  #iWx { font-size: 5vh; color: #cfd8e3; margin-top: 2.5vh; }
+  #iHint { position: absolute; bottom: 2vh; left: 0; right: 0; font-size: 2.2vh; color: #3c4652; }
   #fsBtn { white-space: nowrap; border: 0; border-radius: 0.8rem; padding: 0.6rem 1rem; background: #2b5fa8; color: #fff; font-size: 1.3rem; display: none; -webkit-appearance: none; }
 
   /* 目前天氣 */
@@ -193,6 +205,7 @@
     </div>
   </div>
 </div>
+<div id="idle"><div id="idleBox"><div id="iClock">--:--</div><div id="iDate"></div><div id="iLunar"></div><div id="iTerm"></div><div id="iWx"></div></div><div id="iHint">點一下看完整資訊</div></div>
 <div id="status"></div>
 
 <script>
@@ -205,7 +218,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v13";  // 改版時要同時改 version.json
+  var VERSION = "v14";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -242,6 +255,8 @@ window.onerror = function (msg, src, line) {
     var tw = new Date(Date.now() + 8 * 3600 * 1000);
     $("clock").innerHTML = pad(tw.getUTCHours()) + ":" + pad(tw.getUTCMinutes());
     $("date").innerHTML = (tw.getUTCMonth() + 1) + "月" + tw.getUTCDate() + "日 週" + WD.charAt(tw.getUTCDay());
+    $("iClock").innerHTML = $("clock").innerHTML;
+    $("iDate").innerHTML = $("date").innerHTML;
   }
 
   function renderWeather(w) {
@@ -249,6 +264,7 @@ window.onerror = function (msg, src, line) {
     var c = w.current, t = w.today || {};
     $("nowIcon").innerHTML = c.is_day ? icon(c.code) : nightIcon(c.code);
     $("nowTemp").innerHTML = r(c.temp_c) + "°";
+    $("iWx").innerHTML = (c.is_day ? icon(c.code) : nightIcon(c.code)) + " " + r(c.temp_c) + "° " + esc(c.text || "");
     $("nowText").innerHTML = esc(c.text || "");
     $("todayRange").innerHTML = r(t.max_c) + "° / " + r(t.min_c) + "°";
     $("todayRain").innerHTML = t.rain_chance_pct === null || t.rain_chance_pct === undefined ? "--" : t.rain_chance_pct + "%";
@@ -289,6 +305,8 @@ window.onerror = function (msg, src, line) {
       t = esc(al.term_prev.name) + "過後 · 下個節氣 " + esc(al.term_next.name) + " " + (+nd[1]) + "/" + (+nd[2]);
     }
     $("term").innerHTML = t;
+    $("iLunar").innerHTML = $("lunar").innerHTML;
+    $("iTerm").innerHTML = t;
   }
 
   // 當月月曆（台灣時間）
@@ -534,6 +552,25 @@ window.onerror = function (msg, src, line) {
 
   // 螢幕常亮（支援的瀏覽器才會用；iPad 請把自動鎖定設成永不）
   var lock = null;
+  // 待機時鐘：點一下顯示完整資訊，1 分鐘沒碰就回到時鐘
+  var IDLE_MS = 60 * 1000, idleTimer = null;
+  var noIdle = /[?&](demo|debug|board)/.test(location.search);
+  function showIdle() { if (!noIdle) $("idle").className = ""; }
+  function armIdle() { if (idleTimer) clearTimeout(idleTimer); idleTimer = setTimeout(showIdle, IDLE_MS); }
+  $("idle").addEventListener("click", function (e) {
+    e.stopPropagation(); $("idle").className = "off"; armIdle(); setTimeout(fit, 50);
+  }, false);
+  document.addEventListener("click", armIdle, false);
+  document.addEventListener("touchstart", armIdle, false);
+  if (noIdle) $("idle").className = "off";
+  // 每分鐘把時鐘稍微挪一下位置，避免螢幕殘影
+  function drift() {
+    var x = Math.round((Math.random() - 0.5) * 6), y = Math.round((Math.random() - 0.5) * 6);
+    var tr = "translate(" + x + "vw," + y + "vh)";
+    $("idleBox").style.webkitTransform = tr; $("idleBox").style.transform = tr;
+  }
+  setInterval(drift, 60 * 1000);
+
   function keepAwake() {
     try {
       if (navigator.wakeLock && !lock) navigator.wakeLock.request("screen").then(function (l) { lock = l; l.addEventListener("release", function () { lock = null; }); }, function () {});
