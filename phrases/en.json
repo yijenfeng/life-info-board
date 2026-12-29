@@ -1,242 +1,2922 @@
 [
  {
-  "text": "Could you give me a hand with this?",
-  "zh": "可以幫我一下嗎？"
+  "text": "It's too loud.",
+  "zh": "太吵了。"
  },
  {
-  "text": "I'm running a little late.",
-  "zh": "我會晚一點到。"
+  "text": "You're the best.",
+  "zh": "你最棒了。"
  },
  {
-  "text": "Let's call it a day.",
-  "zh": "今天就到這裡吧。"
+  "text": "I have something to tell you.",
+  "zh": "我有事要跟你說。"
  },
  {
-  "text": "It's on me.",
-  "zh": "這次我請客。"
- },
- {
-  "text": "I'll get back to you on that.",
-  "zh": "這件事我晚點回覆你。"
- },
- {
-  "text": "What do you recommend?",
-  "zh": "你推薦什麼？"
- },
- {
-  "text": "Can I get the check, please?",
-  "zh": "麻煩買單。"
- },
- {
-  "text": "I'm just looking, thanks.",
-  "zh": "我只是看看，謝謝。"
- },
- {
-  "text": "Do you have this in a different size?",
-  "zh": "這個有別的尺寸嗎？"
- },
- {
-  "text": "Sorry to keep you waiting.",
-  "zh": "抱歉讓你久等了。"
- },
- {
-  "text": "That makes sense.",
-  "zh": "有道理。"
- },
- {
-  "text": "No worries, take your time.",
-  "zh": "沒關係，慢慢來。"
- },
- {
-  "text": "I'm on my way.",
-  "zh": "我在路上了。"
- },
- {
-  "text": "Let me think about it.",
-  "zh": "讓我想一想。"
- },
- {
-  "text": "It slipped my mind.",
-  "zh": "我一時忘了。"
- },
- {
-  "text": "Keep me posted.",
-  "zh": "有消息再告訴我。"
- },
- {
-  "text": "What a coincidence!",
-  "zh": "真巧！"
- },
- {
-  "text": "I couldn't agree more.",
-  "zh": "我完全同意。"
- },
- {
-  "text": "It's not a big deal.",
-  "zh": "沒什麼大不了的。"
- },
- {
-  "text": "Could you say that again?",
-  "zh": "可以再說一次嗎？"
- },
- {
-  "text": "I'm full.",
-  "zh": "我吃飽了。"
- },
- {
-  "text": "Is this seat taken?",
-  "zh": "這個位子有人坐嗎？"
- },
- {
-  "text": "How's it going?",
-  "zh": "最近好嗎？"
- },
- {
-  "text": "Long time no see.",
-  "zh": "好久不見。"
- },
- {
-  "text": "Thanks for having me.",
-  "zh": "謝謝你的招待。"
- },
- {
-  "text": "I'll take it.",
-  "zh": "我要買這個。"
- },
- {
-  "text": "Can you keep an eye on my bag?",
-  "zh": "可以幫我看一下包包嗎？"
- },
- {
-  "text": "Better late than never.",
-  "zh": "晚做總比不做好。"
- },
- {
-  "text": "I'm exhausted.",
-  "zh": "我累壞了。"
- },
- {
-  "text": "It's up to you.",
-  "zh": "由你決定。"
- },
- {
-  "text": "Let's play it by ear.",
-  "zh": "到時候看情況再說。"
- },
- {
-  "text": "I have a lot on my plate.",
-  "zh": "我手上事情很多。"
- },
- {
-  "text": "Mind if I join you?",
-  "zh": "介意我加入嗎？"
- },
- {
-  "text": "Same here.",
-  "zh": "我也是。"
- },
- {
-  "text": "Just in case.",
-  "zh": "以防萬一。"
- },
- {
-  "text": "Don't mention it.",
-  "zh": "不客氣。"
- },
- {
-  "text": "I'll be right back.",
-  "zh": "我馬上回來。"
- },
- {
-  "text": "Can I pay by card?",
-  "zh": "可以刷卡嗎？"
- },
- {
-  "text": "It's been a long day.",
-  "zh": "今天真是漫長的一天。"
- },
- {
-  "text": "Let's grab a bite.",
-  "zh": "我們去吃點東西吧。"
- },
- {
-  "text": "Where's the restroom?",
-  "zh": "洗手間在哪裡？"
- },
- {
-  "text": "That sounds great.",
-  "zh": "聽起來很棒。"
- },
- {
-  "text": "Sorry, I didn't catch your name.",
-  "zh": "抱歉，我剛剛沒聽清楚你的名字。"
- },
- {
-  "text": "Could you speak a bit more slowly?",
-  "zh": "可以說慢一點嗎？"
- },
- {
-  "text": "I'm looking forward to it.",
-  "zh": "我很期待。"
- },
- {
-  "text": "Make yourself at home.",
-  "zh": "別客氣，當自己家。"
- },
- {
-  "text": "Is it far from here?",
-  "zh": "離這裡遠嗎？"
- },
- {
-  "text": "I'll pass this time.",
-  "zh": "這次我就不參加了。"
- },
- {
-  "text": "What time do you close?",
-  "zh": "你們幾點關門？"
- },
- {
-  "text": "Have a safe trip.",
-  "zh": "一路平安。"
- },
- {
-  "text": "It's a deal.",
-  "zh": "就這麼說定了。"
- },
- {
-  "text": "I'm all ears.",
-  "zh": "我洗耳恭聽。"
- },
- {
-  "text": "Hang in there.",
-  "zh": "撐下去，加油。"
- },
- {
-  "text": "Could you do me a favor?",
-  "zh": "可以幫我個忙嗎？"
- },
- {
-  "text": "I'm good, thanks.",
-  "zh": "不用了，謝謝。"
- },
- {
-  "text": "Let me check my schedule.",
-  "zh": "我看一下我的行程。"
+  "text": "The package arrived.",
+  "zh": "包裹到了。"
  },
  {
   "text": "How much is this?",
   "zh": "這個多少錢？"
  },
  {
-  "text": "Take it easy.",
-  "zh": "放輕鬆。"
+  "text": "The bulb burned out.",
+  "zh": "燈泡燒壞了。"
+ },
+ {
+  "text": "Have a safe trip.",
+  "zh": "一路平安。"
+ },
+ {
+  "text": "Where is the boarding gate?",
+  "zh": "登機門在哪裡？"
+ },
+ {
+  "text": "I'd like to make an appointment.",
+  "zh": "我想預約。"
+ },
+ {
+  "text": "Take some rest.",
+  "zh": "好好休息。"
+ },
+ {
+  "text": "Calm down.",
+  "zh": "冷靜一點。"
+ },
+ {
+  "text": "Kids, dinner time!",
+  "zh": "孩子們，吃飯囉！"
+ },
+ {
+  "text": "I need some fresh air.",
+  "zh": "我需要透透氣。"
+ },
+ {
+  "text": "I'd like to send this package.",
+  "zh": "我想寄這個包裹。"
+ },
+ {
+  "text": "Sorry for the short notice.",
+  "zh": "抱歉這麼臨時才通知。"
+ },
+ {
+  "text": "Make a shopping list.",
+  "zh": "列一張購物清單。"
+ },
+ {
+  "text": "Have a seat.",
+  "zh": "請坐。"
+ },
+ {
+  "text": "Break a leg!",
+  "zh": "祝你演出順利！"
+ },
+ {
+  "text": "Hold on a second.",
+  "zh": "請稍等一下。"
+ },
+ {
+  "text": "It's for a friend.",
+  "zh": "這是要送朋友的。"
+ },
+ {
+  "text": "Do we have a flashlight?",
+  "zh": "我們有手電筒嗎？"
+ },
+ {
+  "text": "I'm craving something sweet.",
+  "zh": "我好想吃甜的。"
+ },
+ {
+  "text": "I'm saving up for a trip.",
+  "zh": "我在存錢去旅行。"
+ },
+ {
+  "text": "Dinner's on the table.",
+  "zh": "晚餐上桌了。"
+ },
+ {
+  "text": "Cheers!",
+  "zh": "乾杯！"
+ },
+ {
+  "text": "Where can I charge my phone?",
+  "zh": "我可以在哪裡充手機？"
+ },
+ {
+  "text": "That's not what I meant.",
+  "zh": "我不是那個意思。"
+ },
+ {
+  "text": "That's all for today.",
+  "zh": "今天就到這裡。"
+ },
+ {
+  "text": "I'm proud of you.",
+  "zh": "我以你為榮。"
+ },
+ {
+  "text": "Let's go for a walk.",
+  "zh": "我們去散步吧。"
+ },
+ {
+  "text": "My lips are sealed.",
+  "zh": "我絕對不說出去。"
+ },
+ {
+  "text": "Earthquake! Get under the table!",
+  "zh": "地震了！躲到桌子底下！"
+ },
+ {
+  "text": "I've been busy lately.",
+  "zh": "我最近很忙。"
+ },
+ {
+  "text": "Stretch before you exercise.",
+  "zh": "運動前要先伸展。"
+ },
+ {
+  "text": "Did you get a haircut?",
+  "zh": "你剪頭髮了嗎？"
+ },
+ {
+  "text": "I'm learning Japanese.",
+  "zh": "我在學日文。"
+ },
+ {
+  "text": "Can I get the check, please?",
+  "zh": "麻煩買單。"
+ },
+ {
+  "text": "Could you turn up the heat?",
+  "zh": "可以把暖氣開大一點嗎？"
+ },
+ {
+  "text": "I'm stuck in traffic.",
+  "zh": "我被困在車陣裡。"
+ },
+ {
+  "text": "Let's get dessert.",
+  "zh": "我們點個甜點吧。"
+ },
+ {
+  "text": "What floor is it on?",
+  "zh": "在幾樓？"
+ },
+ {
+  "text": "The power is out.",
+  "zh": "停電了。"
+ },
+ {
+  "text": "I'm good, thanks.",
+  "zh": "不用了，謝謝。"
+ },
+ {
+  "text": "I need to go to the bank.",
+  "zh": "我得去一趟銀行。"
+ },
+ {
+  "text": "Now I get it.",
+  "zh": "我現在懂了。"
+ },
+ {
+  "text": "It works now.",
+  "zh": "現在可以用了。"
+ },
+ {
+  "text": "Get home safe.",
+  "zh": "平安到家喔。"
+ },
+ {
+  "text": "Same here.",
+  "zh": "我也是。"
+ },
+ {
+  "text": "What's the score?",
+  "zh": "比數多少？"
+ },
+ {
+  "text": "The train is delayed.",
+  "zh": "火車誤點了。"
+ },
+ {
+  "text": "I couldn't agree more.",
+  "zh": "我完全同意。"
+ },
+ {
+  "text": "I'm afraid I can't make it.",
+  "zh": "恐怕我沒辦法去。"
+ },
+ {
+  "text": "I'm doing great, thanks for asking.",
+  "zh": "我很好，謝謝關心。"
+ },
+ {
+  "text": "Can you double-check this?",
+  "zh": "你可以再檢查一次嗎？"
+ },
+ {
+  "text": "That's a bit too expensive.",
+  "zh": "這有點太貴了。"
+ },
+ {
+  "text": "I'll think it over.",
+  "zh": "我再想想看。"
+ },
+ {
+  "text": "Is there a vegetarian option?",
+  "zh": "有素食的選擇嗎？"
+ },
+ {
+  "text": "It's chilly this morning.",
+  "zh": "今天早上有點涼。"
+ },
+ {
+  "text": "Let's grab a bite.",
+  "zh": "我們去吃點東西吧。"
+ },
+ {
+  "text": "That's a rip-off.",
+  "zh": "那根本是坑人。"
+ },
+ {
+  "text": "Sorry to bother you.",
+  "zh": "抱歉打擾你了。"
+ },
+ {
+  "text": "Are you free tonight?",
+  "zh": "你今晚有空嗎？"
+ },
+ {
+  "text": "Are you okay?",
+  "zh": "你還好嗎？"
+ },
+ {
+  "text": "I promise.",
+  "zh": "我保證。"
+ },
+ {
+  "text": "Is anyone sitting here?",
+  "zh": "這裡有人坐嗎？"
+ },
+ {
+  "text": "Fair enough.",
+  "zh": "說得也是。"
+ },
+ {
+  "text": "Can I pay by card?",
+  "zh": "可以刷卡嗎？"
+ },
+ {
+  "text": "Have a good one!",
+  "zh": "祝你有美好的一天！"
+ },
+ {
+  "text": "Do you have a pen?",
+  "zh": "你有筆嗎？"
+ },
+ {
+  "text": "Long weekend, finally!",
+  "zh": "終於連假了！"
+ },
+ {
+  "text": "Any questions?",
+  "zh": "有任何問題嗎？"
+ },
+ {
+  "text": "Guess what!",
+  "zh": "你猜怎麼樣！"
+ },
+ {
+  "text": "Let me get this straight.",
+  "zh": "讓我把事情弄清楚。"
+ },
+ {
+  "text": "Time flies.",
+  "zh": "時間過得真快。"
+ },
+ {
+  "text": "Let me sleep on it.",
+  "zh": "讓我考慮一晚。"
+ },
+ {
+  "text": "Let me know how it goes.",
+  "zh": "再跟我說結果如何。"
+ },
+ {
+  "text": "Can you keep an eye on my bag?",
+  "zh": "可以幫我看一下包包嗎？"
+ },
+ {
+  "text": "Where do I change trains?",
+  "zh": "我要在哪裡轉車？"
+ },
+ {
+  "text": "Are you open on Sundays?",
+  "zh": "你們星期日有開嗎？"
+ },
+ {
+  "text": "Can I have it gift-wrapped?",
+  "zh": "可以幫我包裝成禮物嗎？"
+ },
+ {
+  "text": "How did it go?",
+  "zh": "結果怎麼樣？"
+ },
+ {
+  "text": "How's it going?",
+  "zh": "最近好嗎？"
+ },
+ {
+  "text": "That's interesting.",
+  "zh": "真有意思。"
+ },
+ {
+  "text": "I can't find a parking spot.",
+  "zh": "我找不到停車位。"
+ },
+ {
+  "text": "I'm here. Where are you?",
+  "zh": "我到了，你在哪？"
+ },
+ {
+  "text": "Really? Tell me more.",
+  "zh": "真的嗎？多說一點。"
+ },
+ {
+  "text": "I have a sore throat.",
+  "zh": "我喉嚨痛。"
+ },
+ {
+  "text": "Is this flight on time?",
+  "zh": "這班飛機準時嗎？"
+ },
+ {
+  "text": "I'm proud of how hard you worked.",
+  "zh": "我很欣慰你這麼努力。"
+ },
+ {
+  "text": "Why not?",
+  "zh": "有何不可？"
+ },
+ {
+  "text": "See you next week.",
+  "zh": "下週見。"
+ },
+ {
+  "text": "I'm having trouble with this.",
+  "zh": "我弄這個遇到了一點問題。"
+ },
+ {
+  "text": "Have you seen my glasses?",
+  "zh": "你有看到我的眼鏡嗎？"
+ },
+ {
+  "text": "I'm almost done.",
+  "zh": "我快完成了。"
+ },
+ {
+  "text": "The food here is amazing.",
+  "zh": "這裡的東西超好吃。"
+ },
+ {
+  "text": "Do you play any sports?",
+  "zh": "你有在做什麼運動嗎？"
+ },
+ {
+  "text": "Let me Google it.",
+  "zh": "我上網查一下。"
+ },
+ {
+  "text": "Where are you from?",
+  "zh": "你從哪裡來？"
+ },
+ {
+  "text": "It's almost noon.",
+  "zh": "快中午了。"
+ },
+ {
+  "text": "I'm on it.",
+  "zh": "我正在處理。"
+ },
+ {
+  "text": "Mind if I join you?",
+  "zh": "介意我加入嗎？"
+ },
+ {
+  "text": "My internet is down.",
+  "zh": "我的網路斷了。"
+ },
+ {
+  "text": "It's a piece of cake.",
+  "zh": "小事一樁。"
+ },
+ {
+  "text": "You're a lifesaver.",
+  "zh": "你真是救星。"
+ },
+ {
+  "text": "One more, please.",
+  "zh": "請再拍一張。"
+ },
+ {
+  "text": "Could you hold the door?",
+  "zh": "可以幫我擋一下門嗎？"
+ },
+ {
+  "text": "Would you like some more?",
+  "zh": "你要再來一點嗎？"
+ },
+ {
+  "text": "I don't mind.",
+  "zh": "我不介意。"
+ },
+ {
+  "text": "I have a lot on my plate.",
+  "zh": "我手上事情很多。"
+ },
+ {
+  "text": "I'm sorry for being late.",
+  "zh": "抱歉我遲到了。"
+ },
+ {
+  "text": "Every little bit helps.",
+  "zh": "積少成多。"
+ },
+ {
+  "text": "There's no rush.",
+  "zh": "不急。"
+ },
+ {
+  "text": "Which bus goes downtown?",
+  "zh": "哪一班公車到市中心？"
+ },
+ {
+  "text": "Open the window, it's stuffy.",
+  "zh": "開窗吧，好悶。"
+ },
+ {
+  "text": "Let's go hiking.",
+  "zh": "我們去爬山吧。"
+ },
+ {
+  "text": "One step at a time.",
+  "zh": "一步一步來。"
+ },
+ {
+  "text": "My mind went blank.",
+  "zh": "我腦袋一片空白。"
+ },
+ {
+  "text": "Is this yours?",
+  "zh": "這是你的嗎？"
+ },
+ {
+  "text": "Sorry, wrong number.",
+  "zh": "抱歉，打錯了。"
+ },
+ {
+  "text": "Can this be recycled?",
+  "zh": "這個可以回收嗎？"
+ },
+ {
+  "text": "The baby is sleeping.",
+  "zh": "寶寶在睡覺。"
+ },
+ {
+  "text": "What does this word mean?",
+  "zh": "這個字是什麼意思？"
+ },
+ {
+  "text": "I'm going to bed early.",
+  "zh": "我要早點睡。"
+ },
+ {
+  "text": "Do I need to fill out a form?",
+  "zh": "我需要填表格嗎？"
+ },
+ {
+  "text": "Do you have a reservation?",
+  "zh": "您有訂位嗎？"
+ },
+ {
+  "text": "I'm swamped with work.",
+  "zh": "我工作忙翻了。"
+ },
+ {
+  "text": "It's worth a try.",
+  "zh": "值得一試。"
+ },
+ {
+  "text": "Help yourself.",
+  "zh": "請自己拿，別客氣。"
+ },
+ {
+  "text": "It's a tough decision.",
+  "zh": "這是個困難的決定。"
+ },
+ {
+  "text": "Speaking of which...",
+  "zh": "說到這個……"
+ },
+ {
+  "text": "By the way...",
+  "zh": "對了……"
+ },
+ {
+  "text": "Do you want to share?",
+  "zh": "你要一起分著吃嗎？"
+ },
+ {
+  "text": "Could you print this for me?",
+  "zh": "可以幫我印這個嗎？"
+ },
+ {
+  "text": "I'm bored.",
+  "zh": "好無聊。"
+ },
+ {
+  "text": "Watch your step.",
+  "zh": "小心腳步。"
+ },
+ {
+  "text": "That's very helpful.",
+  "zh": "這很有幫助。"
+ },
+ {
+  "text": "Oh, I see.",
+  "zh": "喔，原來如此。"
+ },
+ {
+  "text": "I'm kind of busy right now.",
+  "zh": "我現在有點忙。"
+ },
+ {
+  "text": "I'd like a window seat.",
+  "zh": "我想要靠窗的位子。"
+ },
+ {
+  "text": "How long have you lived here?",
+  "zh": "你住在這裡多久了？"
+ },
+ {
+  "text": "See you around.",
+  "zh": "改天見。"
+ },
+ {
+  "text": "Traffic is terrible today.",
+  "zh": "今天交通好塞。"
+ },
+ {
+  "text": "Thanks for dinner.",
+  "zh": "謝謝你的晚餐。"
+ },
+ {
+  "text": "Where can I try this on?",
+  "zh": "哪裡可以試穿？"
+ },
+ {
+  "text": "Can I get you something to drink?",
+  "zh": "要喝點什麼嗎？"
+ },
+ {
+  "text": "Keep the change.",
+  "zh": "不用找了。"
+ },
+ {
+  "text": "I appreciate it.",
+  "zh": "我很感激。"
+ },
+ {
+  "text": "Enjoy your weekend.",
+  "zh": "週末愉快。"
+ },
+ {
+  "text": "Turn left at the corner.",
+  "zh": "在轉角左轉。"
+ },
+ {
+  "text": "Count me in.",
+  "zh": "算我一份。"
+ },
+ {
+  "text": "I'm glad to hear that.",
+  "zh": "聽到這個我很開心。"
+ },
+ {
+  "text": "Thanks for having me.",
+  "zh": "謝謝你的招待。"
+ },
+ {
+  "text": "It didn't go as planned.",
+  "zh": "事情沒有照計畫走。"
+ },
+ {
+  "text": "How long does it take?",
+  "zh": "要花多久時間？"
+ },
+ {
+  "text": "That was close.",
+  "zh": "好險。"
+ },
+ {
+  "text": "Does this look okay on me?",
+  "zh": "我穿這樣好看嗎？"
+ },
+ {
+  "text": "Nice to meet you.",
+  "zh": "很高興認識你。"
+ },
+ {
+  "text": "Spring is in the air.",
+  "zh": "春天的氣息來了。"
+ },
+ {
+  "text": "Sweet dreams.",
+  "zh": "祝你好夢。"
+ },
+ {
+  "text": "I'll let you know.",
+  "zh": "我再通知你。"
+ },
+ {
+  "text": "Is there a good place nearby?",
+  "zh": "附近有好吃的店嗎？"
+ },
+ {
+  "text": "This is my friend, Amy.",
+  "zh": "這是我的朋友艾咪。"
+ },
+ {
+  "text": "You dropped something.",
+  "zh": "你東西掉了。"
+ },
+ {
+  "text": "How long is the wait?",
+  "zh": "要等多久？"
+ },
+ {
+  "text": "Are you sure?",
+  "zh": "你確定嗎？"
+ },
+ {
+  "text": "Is this seat taken?",
+  "zh": "這個位子有人坐嗎？"
+ },
+ {
+  "text": "Where is the hospital?",
+  "zh": "醫院在哪裡？"
+ },
+ {
+  "text": "That makes sense.",
+  "zh": "有道理。"
+ },
+ {
+  "text": "Go for it!",
+  "zh": "放手去做吧！"
+ },
+ {
+  "text": "I'm trying to eat healthy.",
+  "zh": "我在努力吃得健康。"
+ },
+ {
+  "text": "Sorry, we're closed.",
+  "zh": "抱歉，我們打烊了。"
+ },
+ {
+  "text": "Come on in.",
+  "zh": "請進。"
+ },
+ {
+  "text": "It's freezing in here.",
+  "zh": "這裡面好冷。"
+ },
+ {
+  "text": "Look at the sunset!",
+  "zh": "你看夕陽！"
+ },
+ {
+  "text": "Turn on the air conditioner.",
+  "zh": "開冷氣吧。"
+ },
+ {
+  "text": "What time is it?",
+  "zh": "現在幾點？"
+ },
+ {
+  "text": "School is canceled tomorrow.",
+  "zh": "明天停課。"
+ },
+ {
+  "text": "Leave it to me.",
+  "zh": "交給我吧。"
+ },
+ {
+  "text": "I can't believe it!",
+  "zh": "真不敢相信！"
+ },
+ {
+  "text": "Could we have another chair?",
+  "zh": "可以再給我們一張椅子嗎？"
+ },
+ {
+  "text": "Either is fine with me.",
+  "zh": "我都可以。"
+ },
+ {
+  "text": "It's a long story.",
+  "zh": "說來話長。"
+ },
+ {
+  "text": "Don't take it personally.",
+  "zh": "別往心裡去。"
+ },
+ {
+  "text": "Can you pass me the salt?",
+  "zh": "可以把鹽遞給我嗎？"
+ },
+ {
+  "text": "The fridge is almost empty.",
+  "zh": "冰箱快空了。"
+ },
+ {
+  "text": "Let's play it by ear.",
+  "zh": "到時候看情況再說。"
+ },
+ {
+  "text": "Let's not waste food.",
+  "zh": "我們別浪費食物。"
+ },
+ {
+  "text": "There's always next time.",
+  "zh": "總還有下次。"
+ },
+ {
+  "text": "I was here first.",
+  "zh": "我先來的。"
+ },
+ {
+  "text": "Got it.",
+  "zh": "知道了。"
+ },
+ {
+  "text": "Good job!",
+  "zh": "做得好！"
+ },
+ {
+  "text": "Thanks for waiting.",
+  "zh": "謝謝你等我。"
+ },
+ {
+  "text": "Put on some sunscreen.",
+  "zh": "擦點防曬乳。"
+ },
+ {
+  "text": "Remind me later.",
+  "zh": "晚點提醒我。"
+ },
+ {
+  "text": "Hang in there.",
+  "zh": "撐下去，加油。"
+ },
+ {
+  "text": "Please take me to this address.",
+  "zh": "請載我到這個地址。"
+ },
+ {
+  "text": "Excuse me, is this the line?",
+  "zh": "不好意思，這裡是排隊的地方嗎？"
+ },
+ {
+  "text": "Could you give me a hand with this?",
+  "zh": "可以幫我一下嗎？"
+ },
+ {
+  "text": "What's for lunch?",
+  "zh": "午餐吃什麼？"
+ },
+ {
+  "text": "I'm heading out now.",
+  "zh": "我現在要出門了。"
+ },
+ {
+  "text": "A typhoon is coming.",
+  "zh": "颱風要來了。"
+ },
+ {
+  "text": "Can you recommend a good book?",
+  "zh": "你可以推薦一本好書嗎？"
+ },
+ {
+  "text": "This is too salty.",
+  "zh": "這太鹹了。"
+ },
+ {
+  "text": "I can't wait!",
+  "zh": "我等不及了！"
+ },
+ {
+  "text": "After you.",
+  "zh": "你先請。"
+ },
+ {
+  "text": "I can't live without coffee.",
+  "zh": "我沒有咖啡活不下去。"
+ },
+ {
+  "text": "It's so quiet here.",
+  "zh": "這裡好安靜。"
+ },
+ {
+  "text": "Make yourself at home.",
+  "zh": "別客氣，當自己家。"
+ },
+ {
+  "text": "I'm going to visit my parents.",
+  "zh": "我要回去看我爸媽。"
+ },
+ {
+  "text": "I'm going to recycle this.",
+  "zh": "我要把這個拿去回收。"
+ },
+ {
+  "text": "How was school today?",
+  "zh": "今天在學校怎麼樣？"
+ },
+ {
+  "text": "Who's cooking tonight?",
+  "zh": "今晚誰煮飯？"
+ },
+ {
+  "text": "Let me know if you need anything.",
+  "zh": "需要什麼就跟我說。"
+ },
+ {
+  "text": "You're kidding!",
+  "zh": "你在開玩笑吧！"
+ },
+ {
+  "text": "I lost my luggage.",
+  "zh": "我的行李不見了。"
+ },
+ {
+  "text": "Is this on sale?",
+  "zh": "這個有特價嗎？"
+ },
+ {
+  "text": "It's not my cup of tea.",
+  "zh": "這不是我的菜。"
+ },
+ {
+  "text": "I'm free this afternoon.",
+  "zh": "我今天下午有空。"
+ },
+ {
+  "text": "Where is the checkout?",
+  "zh": "結帳櫃檯在哪裡？"
+ },
+ {
+  "text": "Sorry, my English isn't very good.",
+  "zh": "抱歉，我的英文不太好。"
+ },
+ {
+  "text": "Do I need a bag?",
+  "zh": "我需要袋子嗎？"
+ },
+ {
+  "text": "Did you hear that?",
+  "zh": "你有聽到嗎？"
+ },
+ {
+  "text": "It's rush hour.",
+  "zh": "現在是尖峰時間。"
+ },
+ {
+  "text": "Let's find some shade.",
+  "zh": "我們找個陰涼的地方吧。"
+ },
+ {
+  "text": "How do I use this machine?",
+  "zh": "這台機器怎麼用？"
+ },
+ {
+  "text": "Can you turn the music down?",
+  "zh": "可以把音樂關小聲一點嗎？"
+ },
+ {
+  "text": "Well done!",
+  "zh": "幹得好！"
+ },
+ {
+  "text": "Let's find somewhere quieter.",
+  "zh": "我們找個安靜一點的地方吧。"
+ },
+ {
+  "text": "Where's the restroom?",
+  "zh": "洗手間在哪裡？"
+ },
+ {
+  "text": "Practice makes perfect.",
+  "zh": "熟能生巧。"
+ },
+ {
+  "text": "That hit the spot.",
+  "zh": "這真是太滿足了。"
+ },
+ {
+  "text": "I'll do it right away.",
+  "zh": "我馬上去做。"
+ },
+ {
+  "text": "I skipped breakfast.",
+  "zh": "我沒吃早餐。"
+ },
+ {
+  "text": "I knew it!",
+  "zh": "我就知道！"
+ },
+ {
+  "text": "Long story short...",
+  "zh": "長話短說……"
+ },
+ {
+  "text": "Let's make it seven o'clock.",
+  "zh": "就約七點吧。"
+ },
+ {
+  "text": "Be careful!",
+  "zh": "注意安全！"
+ },
+ {
+  "text": "Easier said than done.",
+  "zh": "說起來容易做起來難。"
+ },
+ {
+  "text": "Do you need a hand?",
+  "zh": "你需要幫忙嗎？"
+ },
+ {
+  "text": "I'll do the laundry.",
+  "zh": "我來洗衣服。"
+ },
+ {
+  "text": "The sun is so bright.",
+  "zh": "陽光好刺眼。"
+ },
+ {
+  "text": "What time is checkout?",
+  "zh": "幾點退房？"
+ },
+ {
+  "text": "Don't forget.",
+  "zh": "別忘了。"
+ },
+ {
+  "text": "It's no joke.",
+  "zh": "這不是開玩笑的。"
+ },
+ {
+  "text": "To be honest...",
+  "zh": "老實說……"
+ },
+ {
+  "text": "What day is it today?",
+  "zh": "今天星期幾？"
+ },
+ {
+  "text": "Things happen.",
+  "zh": "這種事難免。"
+ },
+ {
+  "text": "I'll think about it and come back.",
+  "zh": "我考慮一下再來。"
  },
  {
   "text": "Take care.",
   "zh": "保重。"
  },
  {
-  "text": "See you around.",
-  "zh": "改天見。"
+  "text": "How much is the ticket?",
+  "zh": "票多少錢？"
+ },
+ {
+  "text": "I think I'm lost.",
+  "zh": "我好像迷路了。"
+ },
+ {
+  "text": "Sorry, I have to run.",
+  "zh": "抱歉，我得先走了。"
+ },
+ {
+  "text": "I'm allergic to peanuts.",
+  "zh": "我對花生過敏。"
+ },
+ {
+  "text": "What are you up to this weekend?",
+  "zh": "這個週末你要做什麼？"
+ },
+ {
+  "text": "Black, please.",
+  "zh": "黑咖啡，謝謝。"
+ },
+ {
+  "text": "Have a nice holiday.",
+  "zh": "假期愉快。"
+ },
+ {
+  "text": "Rise and shine!",
+  "zh": "起床囉！"
+ },
+ {
+  "text": "Can we reschedule?",
+  "zh": "我們可以改時間嗎？"
+ },
+ {
+  "text": "Let's watch a movie tonight.",
+  "zh": "今晚來看電影吧。"
+ },
+ {
+  "text": "I missed my bus.",
+  "zh": "我錯過公車了。"
+ },
+ {
+  "text": "Let me check my schedule.",
+  "zh": "我看一下我的行程。"
+ },
+ {
+  "text": "I have a reservation under Lin.",
+  "zh": "我用林的名字訂了房。"
+ },
+ {
+  "text": "I'll walk the dog.",
+  "zh": "我去遛狗。"
+ },
+ {
+  "text": "Let's call it a day.",
+  "zh": "今天就到這裡吧。"
+ },
+ {
+  "text": "Take this medicine after meals.",
+  "zh": "飯後吃這個藥。"
+ },
+ {
+  "text": "Could you explain it again?",
+  "zh": "你可以再解釋一次嗎？"
+ },
+ {
+  "text": "Can I see the menu?",
+  "zh": "可以看一下菜單嗎？"
+ },
+ {
+  "text": "What's that noise?",
+  "zh": "那是什麼聲音？"
+ },
+ {
+  "text": "I'm just looking, thanks.",
+  "zh": "我只是看看，謝謝。"
+ },
+ {
+  "text": "Turn off the tap.",
+  "zh": "把水龍頭關掉。"
+ },
+ {
+  "text": "Could you do me a favor?",
+  "zh": "可以幫我個忙嗎？"
+ },
+ {
+  "text": "What a small world!",
+  "zh": "世界真小！"
+ },
+ {
+  "text": "Excuse me.",
+  "zh": "不好意思。"
+ },
+ {
+  "text": "Could I get an extra towel?",
+  "zh": "可以多給我一條毛巾嗎？"
+ },
+ {
+  "text": "That's so funny.",
+  "zh": "好好笑。"
+ },
+ {
+  "text": "I think I caught a cold.",
+  "zh": "我好像感冒了。"
+ },
+ {
+  "text": "Have fun at school!",
+  "zh": "在學校玩得開心！"
+ },
+ {
+  "text": "For here or to go?",
+  "zh": "內用還是外帶？"
+ },
+ {
+  "text": "Let's come back here again.",
+  "zh": "我們下次再來這裡吧。"
+ },
+ {
+  "text": "It's a little tight.",
+  "zh": "有點緊。"
+ },
+ {
+  "text": "I don't think so.",
+  "zh": "我不這麼認為。"
+ },
+ {
+  "text": "You nailed it!",
+  "zh": "你做得太完美了！"
+ },
+ {
+  "text": "Let's have noodles.",
+  "zh": "我們吃麵吧。"
+ },
+ {
+  "text": "Could you write it down?",
+  "zh": "你可以寫下來嗎？"
+ },
+ {
+  "text": "Turn off the lights, please.",
+  "zh": "請把燈關掉。"
+ },
+ {
+  "text": "It tastes a bit bland.",
+  "zh": "吃起來有點淡。"
+ },
+ {
+  "text": "I'll send you the details.",
+  "zh": "我會把細節寄給你。"
+ },
+ {
+  "text": "Let's meet at the entrance.",
+  "zh": "我們在入口見。"
+ },
+ {
+  "text": "You're breaking up.",
+  "zh": "你的聲音斷斷續續的。"
+ },
+ {
+  "text": "Thank you so much.",
+  "zh": "非常感謝。"
+ },
+ {
+  "text": "Say cheese!",
+  "zh": "笑一個！"
+ },
+ {
+  "text": "I'm feeling better today.",
+  "zh": "我今天好多了。"
+ },
+ {
+  "text": "Get well soon.",
+  "zh": "祝你早日康復。"
+ },
+ {
+  "text": "Call me anytime.",
+  "zh": "隨時打給我。"
+ },
+ {
+  "text": "Let's try again.",
+  "zh": "我們再試一次。"
+ },
+ {
+  "text": "Let's take a look.",
+  "zh": "我們來看看。"
+ },
+ {
+  "text": "This is my favorite dish.",
+  "zh": "這是我最喜歡的菜。"
+ },
+ {
+  "text": "What a relief!",
+  "zh": "鬆了一口氣！"
+ },
+ {
+  "text": "Can you keep a secret?",
+  "zh": "你能保密嗎？"
+ },
+ {
+  "text": "Take it easy.",
+  "zh": "放輕鬆。"
+ },
+ {
+  "text": "Thanks for the invite.",
+  "zh": "謝謝你的邀請。"
+ },
+ {
+  "text": "It's getting dark.",
+  "zh": "天快黑了。"
+ },
+ {
+  "text": "Did you lock the door?",
+  "zh": "你有鎖門嗎？"
+ },
+ {
+  "text": "Watch out!",
+  "zh": "小心！"
+ },
+ {
+  "text": "You look great!",
+  "zh": "你看起來氣色很好！"
+ },
+ {
+  "text": "I hurt my back.",
+  "zh": "我傷到背了。"
+ },
+ {
+  "text": "What do you mean?",
+  "zh": "你是什麼意思？"
+ },
+ {
+  "text": "Let's move on.",
+  "zh": "我們繼續往前吧。"
+ },
+ {
+  "text": "How was your day?",
+  "zh": "你今天過得怎麼樣？"
+ },
+ {
+  "text": "How many people are in your party?",
+  "zh": "你們有幾位？"
+ },
+ {
+  "text": "The moon is so bright tonight.",
+  "zh": "今晚月亮好亮。"
+ },
+ {
+  "text": "I'd love to come.",
+  "zh": "我很想去。"
+ },
+ {
+  "text": "Let me help you with that.",
+  "zh": "我來幫你。"
+ },
+ {
+  "text": "The room is too cold.",
+  "zh": "房間太冷了。"
+ },
+ {
+  "text": "It's on me.",
+  "zh": "這次我請客。"
+ },
+ {
+  "text": "It's worth watching.",
+  "zh": "這值得一看。"
+ },
+ {
+  "text": "I'm on a tight budget.",
+  "zh": "我預算很緊。"
+ },
+ {
+  "text": "I'll take two.",
+  "zh": "我要買兩個。"
+ },
+ {
+  "text": "It's right there on the table.",
+  "zh": "就在桌上啊。"
+ },
+ {
+  "text": "Save some for later.",
+  "zh": "留一些晚點吃。"
+ },
+ {
+  "text": "I'm all ears.",
+  "zh": "我洗耳恭聽。"
+ },
+ {
+  "text": "Where did I put my keys?",
+  "zh": "我把鑰匙放哪了？"
+ },
+ {
+  "text": "Go ahead.",
+  "zh": "請便。"
+ },
+ {
+  "text": "What do you do?",
+  "zh": "你是做什麼工作的？"
+ },
+ {
+  "text": "Go ahead of me.",
+  "zh": "你先吧。"
+ },
+ {
+  "text": "Here you are.",
+  "zh": "給你。"
+ },
+ {
+  "text": "Could I get a receipt?",
+  "zh": "可以給我收據嗎？"
+ },
+ {
+  "text": "Where is the elevator?",
+  "zh": "電梯在哪裡？"
+ },
+ {
+  "text": "Bundle up, it's cold out there.",
+  "zh": "多穿一點，外面很冷。"
+ },
+ {
+  "text": "Put your toys away.",
+  "zh": "把玩具收好。"
+ },
+ {
+  "text": "We're out of milk.",
+  "zh": "牛奶沒了。"
+ },
+ {
+  "text": "That's a good point.",
+  "zh": "說得好。"
+ },
+ {
+  "text": "I'm a big fan.",
+  "zh": "我是忠實粉絲。"
+ },
+ {
+  "text": "It's a deal.",
+  "zh": "就這麼說定了。"
+ },
+ {
+  "text": "No worries, take your time.",
+  "zh": "沒關係，慢慢來。"
+ },
+ {
+  "text": "Not much, same as usual.",
+  "zh": "沒什麼，老樣子。"
+ },
+ {
+  "text": "Good luck!",
+  "zh": "祝你好運！"
+ },
+ {
+  "text": "Better luck next time.",
+  "zh": "下次運氣會更好的。"
+ },
+ {
+  "text": "I'm running a little late.",
+  "zh": "我會晚一點到。"
+ },
+ {
+  "text": "Let's stay in tonight.",
+  "zh": "今晚待在家吧。"
+ },
+ {
+  "text": "Time for bed.",
+  "zh": "該睡覺了。"
+ },
+ {
+  "text": "It's too bright.",
+  "zh": "太亮了。"
+ },
+ {
+  "text": "Is it far from here?",
+  "zh": "離這裡遠嗎？"
+ },
+ {
+  "text": "Dinner will be ready soon.",
+  "zh": "晚餐快好了。"
+ },
+ {
+  "text": "Just kidding.",
+  "zh": "開玩笑的。"
+ },
+ {
+  "text": "I like your shirt.",
+  "zh": "我喜歡你的襯衫。"
+ },
+ {
+  "text": "What's the rush?",
+  "zh": "急什麼？"
+ },
+ {
+  "text": "Catch you later.",
+  "zh": "待會見。"
+ },
+ {
+  "text": "Long time no see.",
+  "zh": "好久不見。"
+ },
+ {
+  "text": "How much do I owe you?",
+  "zh": "我欠你多少錢？"
+ },
+ {
+  "text": "Let's video chat later.",
+  "zh": "我們晚點視訊吧。"
+ },
+ {
+  "text": "Be careful crossing the street.",
+  "zh": "過馬路要小心。"
+ },
+ {
+  "text": "I'll be out of the office tomorrow.",
+  "zh": "我明天不在辦公室。"
+ },
+ {
+  "text": "Congratulations!",
+  "zh": "恭喜！"
+ },
+ {
+  "text": "I feel dizzy.",
+  "zh": "我頭暈。"
+ },
+ {
+  "text": "So far, so good.",
+  "zh": "到目前為止都還不錯。"
+ },
+ {
+  "text": "My stomach hurts.",
+  "zh": "我肚子痛。"
+ },
+ {
+  "text": "It's not working.",
+  "zh": "這個壞了。"
+ },
+ {
+  "text": "My phone is about to die.",
+  "zh": "我的手機快沒電了。"
+ },
+ {
+  "text": "I'll be there in ten minutes.",
+  "zh": "我十分鐘後到。"
+ },
+ {
+  "text": "It went well.",
+  "zh": "進行得很順利。"
+ },
+ {
+  "text": "I need to see a doctor.",
+  "zh": "我得去看醫生。"
+ },
+ {
+  "text": "How do I get there?",
+  "zh": "我要怎麼去那裡？"
+ },
+ {
+  "text": "Hurry up, we're late!",
+  "zh": "快一點，我們遲到了！"
+ },
+ {
+  "text": "I can't find my wallet.",
+  "zh": "我找不到我的錢包。"
+ },
+ {
+  "text": "My mom is calling me.",
+  "zh": "我媽在叫我。"
+ },
+ {
+  "text": "I'm starving.",
+  "zh": "我快餓死了。"
+ },
+ {
+  "text": "I guess so.",
+  "zh": "大概是吧。"
+ },
+ {
+  "text": "It's been a long day.",
+  "zh": "今天真是漫長的一天。"
+ },
+ {
+  "text": "I'll get back to you on that.",
+  "zh": "這件事我晚點回覆你。"
+ },
+ {
+  "text": "Never mind.",
+  "zh": "算了，沒事。"
+ },
+ {
+  "text": "I'm working on it.",
+  "zh": "我正在努力。"
+ },
+ {
+  "text": "It won't happen again.",
+  "zh": "不會再發生了。"
+ },
+ {
+  "text": "It's a bargain.",
+  "zh": "這很划算。"
+ },
+ {
+  "text": "Let's give it a shot.",
+  "zh": "我們試試看吧。"
+ },
+ {
+  "text": "Do you have any plans?",
+  "zh": "你有什麼計畫嗎？"
+ },
+ {
+  "text": "It makes no sense.",
+  "zh": "這說不通。"
+ },
+ {
+  "text": "I'm so excited!",
+  "zh": "我好興奮！"
+ },
+ {
+  "text": "Don't give up.",
+  "zh": "不要放棄。"
+ },
+ {
+  "text": "I can't keep my eyes open.",
+  "zh": "我眼睛快睜不開了。"
+ },
+ {
+  "text": "Could you speak a bit more slowly?",
+  "zh": "可以說慢一點嗎？"
+ },
+ {
+  "text": "Could you say that again?",
+  "zh": "可以再說一次嗎？"
+ },
+ {
+  "text": "I'm looking forward to it.",
+  "zh": "我很期待。"
+ },
+ {
+  "text": "As far as I know...",
+  "zh": "據我所知……"
+ },
+ {
+  "text": "Is Monday okay for you?",
+  "zh": "星期一你可以嗎？"
+ },
+ {
+  "text": "Can you fix this?",
+  "zh": "你可以修這個嗎？"
+ },
+ {
+  "text": "Could you send me a copy?",
+  "zh": "可以寄一份給我嗎？"
+ },
+ {
+  "text": "I'll make some tea.",
+  "zh": "我來泡個茶。"
+ },
+ {
+  "text": "What do you do for fun?",
+  "zh": "你平常做什麼消遣？"
+ },
+ {
+  "text": "Is it within walking distance?",
+  "zh": "走路到得了嗎？"
+ },
+ {
+  "text": "Everything will be fine.",
+  "zh": "一切都會沒事的。"
+ },
+ {
+  "text": "I see your point, but...",
+  "zh": "我懂你的意思，但是……"
+ },
+ {
+  "text": "I'd like to see a dentist.",
+  "zh": "我想看牙醫。"
+ },
+ {
+  "text": "I'm a little tired.",
+  "zh": "我有點累。"
+ },
+ {
+  "text": "If I were you...",
+  "zh": "如果我是你……"
+ },
+ {
+  "text": "I'm sweating.",
+  "zh": "我在流汗。"
+ },
+ {
+  "text": "It could be worse.",
+  "zh": "情況還可能更糟呢。"
+ },
+ {
+  "text": "You won't believe this.",
+  "zh": "你一定不會相信。"
+ },
+ {
+  "text": "Thanks anyway.",
+  "zh": "還是謝謝你。"
+ },
+ {
+  "text": "Drink plenty of water.",
+  "zh": "多喝水。"
+ },
+ {
+  "text": "It's pouring outside.",
+  "zh": "外面在下大雨。"
+ },
+ {
+  "text": "Let's ride bikes this weekend.",
+  "zh": "這週末去騎腳踏車吧。"
+ },
+ {
+  "text": "Let's touch base tomorrow.",
+  "zh": "我們明天再聯絡一下。"
+ },
+ {
+  "text": "What a coincidence!",
+  "zh": "真巧！"
+ },
+ {
+  "text": "That's amazing!",
+  "zh": "太厲害了！"
+ },
+ {
+  "text": "There's a lot of smog today.",
+  "zh": "今天霧霾很重。"
+ },
+ {
+  "text": "That's too bad.",
+  "zh": "真可惜。"
+ },
+ {
+  "text": "How do you spell that?",
+  "zh": "那個怎麼拼？"
+ },
+ {
+  "text": "Do you have any painkillers?",
+  "zh": "你有止痛藥嗎？"
+ },
+ {
+  "text": "Don't mention it.",
+  "zh": "別客氣，小意思。"
+ },
+ {
+  "text": "You're right.",
+  "zh": "你說得對。"
+ },
+ {
+  "text": "I'm a little short on cash.",
+  "zh": "我現金有點不夠。"
+ },
+ {
+  "text": "I have some good news.",
+  "zh": "我有好消息。"
+ },
+ {
+  "text": "I'm checking in.",
+  "zh": "我要辦理入住。"
+ },
+ {
+  "text": "It's a bit loose.",
+  "zh": "有點鬆。"
+ },
+ {
+  "text": "Could we sit by the window?",
+  "zh": "我們可以坐窗邊嗎？"
+ },
+ {
+  "text": "Let's take a taxi.",
+  "zh": "我們搭計程車吧。"
+ },
+ {
+  "text": "I hope it clears up soon.",
+  "zh": "希望快點放晴。"
+ },
+ {
+  "text": "Do you speak English?",
+  "zh": "你會說英文嗎？"
+ },
+ {
+  "text": "It's still early.",
+  "zh": "還早呢。"
+ },
+ {
+  "text": "I need to fill up the tank.",
+  "zh": "我得去加油了。"
+ },
+ {
+  "text": "I'll have the same.",
+  "zh": "我也點一樣的。"
+ },
+ {
+  "text": "Keep it down, please.",
+  "zh": "請小聲一點。"
+ },
+ {
+  "text": "You did your best.",
+  "zh": "你已經盡力了。"
+ },
+ {
+  "text": "How do you take your coffee?",
+  "zh": "你的咖啡要怎麼喝？"
+ },
+ {
+  "text": "Money doesn't grow on trees.",
+  "zh": "錢不是從天上掉下來的。"
+ },
+ {
+  "text": "Good for you!",
+  "zh": "真替你高興！"
+ },
+ {
+  "text": "I'm here for you.",
+  "zh": "我會陪著你。"
+ },
+ {
+  "text": "You're welcome.",
+  "zh": "不客氣。"
+ },
+ {
+  "text": "It doesn't fit.",
+  "zh": "這不合身。"
+ },
+ {
+  "text": "Where do I sign?",
+  "zh": "我要在哪裡簽名？"
+ },
+ {
+  "text": "I grew up in a small town.",
+  "zh": "我在一個小鎮長大。"
+ },
+ {
+  "text": "Can I sit here?",
+  "zh": "我可以坐這裡嗎？"
+ },
+ {
+  "text": "Sounds like a plan.",
+  "zh": "聽起來不錯，就這麼辦。"
+ },
+ {
+  "text": "Would you mind moving over a bit?",
+  "zh": "你介意往旁邊挪一下嗎？"
+ },
+ {
+  "text": "I'm off tomorrow.",
+  "zh": "我明天休假。"
+ },
+ {
+  "text": "Let bygones be bygones.",
+  "zh": "過去的就讓它過去吧。"
+ },
+ {
+  "text": "Don't stay up too late.",
+  "zh": "不要熬夜太晚。"
+ },
+ {
+  "text": "What happened?",
+  "zh": "發生什麼事了？"
+ },
+ {
+  "text": "Let's grab a coffee.",
+  "zh": "我們去喝杯咖啡吧。"
+ },
+ {
+  "text": "I need to go grocery shopping.",
+  "zh": "我得去買菜了。"
+ },
+ {
+  "text": "I'll be ready in five minutes.",
+  "zh": "我五分鐘後就好。"
+ },
+ {
+  "text": "Just bring yourself.",
+  "zh": "人來就好。"
+ },
+ {
+  "text": "I was wrong.",
+  "zh": "是我錯了。"
+ },
+ {
+  "text": "Happy New Year!",
+  "zh": "新年快樂！"
+ },
+ {
+  "text": "It's not a big deal.",
+  "zh": "沒什麼大不了的。"
+ },
+ {
+  "text": "Here's the thing.",
+  "zh": "事情是這樣的。"
+ },
+ {
+  "text": "Sorry to keep you waiting.",
+  "zh": "抱歉讓你久等了。"
+ },
+ {
+  "text": "I'm learning to cook.",
+  "zh": "我在學做菜。"
+ },
+ {
+  "text": "I'm running out of time.",
+  "zh": "我時間不夠了。"
+ },
+ {
+  "text": "Let's go to the beach.",
+  "zh": "我們去海邊吧。"
+ },
+ {
+  "text": "Good night, sleep tight.",
+  "zh": "晚安，好好睡。"
+ },
+ {
+  "text": "It looks like rain.",
+  "zh": "看起來要下雨了。"
+ },
+ {
+  "text": "It's a bit crowded here.",
+  "zh": "這裡有點擠。"
+ },
+ {
+  "text": "I'll drop you off.",
+  "zh": "我順路載你。"
+ },
+ {
+  "text": "Seriously?",
+  "zh": "真的假的？"
+ },
+ {
+  "text": "I'm stuffed.",
+  "zh": "我吃得好撐。"
+ },
+ {
+  "text": "I'm impressed.",
+  "zh": "我很佩服。"
+ },
+ {
+  "text": "It's out of stock.",
+  "zh": "這個缺貨了。"
+ },
+ {
+  "text": "How late are you open?",
+  "zh": "你們開到幾點？"
+ },
+ {
+  "text": "Is everyone okay?",
+  "zh": "大家都還好嗎？"
+ },
+ {
+  "text": "Anyway...",
+  "zh": "總之……"
+ },
+ {
+  "text": "It's urgent.",
+  "zh": "這很急。"
+ },
+ {
+  "text": "Say hi to your family for me.",
+  "zh": "幫我向你家人問好。"
+ },
+ {
+  "text": "I'm so happy for you!",
+  "zh": "我真替你高興！"
+ },
+ {
+  "text": "I'm full.",
+  "zh": "我吃飽了。"
+ },
+ {
+  "text": "Do you have it in black?",
+  "zh": "這個有黑色的嗎？"
+ },
+ {
+  "text": "Sorry, I didn't catch your name.",
+  "zh": "抱歉，我剛剛沒聽清楚你的名字。"
+ },
+ {
+  "text": "I don't need a bag, thanks.",
+  "zh": "我不需要袋子，謝謝。"
+ },
+ {
+  "text": "Let's order takeout tonight.",
+  "zh": "今晚叫外送吧。"
+ },
+ {
+  "text": "I'm going to take a shower.",
+  "zh": "我要去洗澡。"
+ },
+ {
+  "text": "I'm going to the gym.",
+  "zh": "我要去健身房。"
+ },
+ {
+  "text": "Don't forget your umbrella.",
+  "zh": "別忘了帶傘。"
+ },
+ {
+  "text": "Are we there yet?",
+  "zh": "我們到了嗎？"
+ },
+ {
+  "text": "Nice try.",
+  "zh": "不錯的嘗試。"
+ },
+ {
+  "text": "Deal!",
+  "zh": "一言為定！"
+ },
+ {
+  "text": "Could I have some water, please?",
+  "zh": "可以給我一些水嗎？"
+ },
+ {
+  "text": "What should I bring?",
+  "zh": "我該帶什麼？"
+ },
+ {
+  "text": "It doesn't matter.",
+  "zh": "沒關係。"
+ },
+ {
+  "text": "I'll keep that in mind.",
+  "zh": "我會記住的。"
+ },
+ {
+  "text": "Have you tried this before?",
+  "zh": "你吃過這個嗎？"
+ },
+ {
+  "text": "Do you have any brothers or sisters?",
+  "zh": "你有兄弟姊妹嗎？"
+ },
+ {
+  "text": "I'm a bit nervous.",
+  "zh": "我有點緊張。"
+ },
+ {
+  "text": "I'll pay you back tomorrow.",
+  "zh": "我明天還你。"
+ },
+ {
+  "text": "How much is the shipping?",
+  "zh": "運費多少？"
+ },
+ {
+  "text": "Did you finish your homework?",
+  "zh": "你功課寫完了嗎？"
+ },
+ {
+  "text": "Can I leave my luggage here?",
+  "zh": "我可以把行李寄放在這裡嗎？"
+ },
+ {
+  "text": "It's worth every penny.",
+  "zh": "每一分錢都花得值得。"
+ },
+ {
+  "text": "It's so hot and humid.",
+  "zh": "好悶熱喔。"
+ },
+ {
+  "text": "Trust me.",
+  "zh": "相信我。"
+ },
+ {
+  "text": "Do you have this in a different size?",
+  "zh": "這個有別的尺寸嗎？"
+ },
+ {
+  "text": "Have you tried restarting it?",
+  "zh": "你有試過重新開機嗎？"
+ },
+ {
+  "text": "Take your time.",
+  "zh": "慢慢來。"
+ },
+ {
+  "text": "The view is beautiful.",
+  "zh": "風景好美。"
+ },
+ {
+  "text": "Feed the cat before you leave.",
+  "zh": "出門前餵一下貓。"
+ },
+ {
+  "text": "Let's split the bill.",
+  "zh": "我們各付各的吧。"
+ },
+ {
+  "text": "Is there an ATM nearby?",
+  "zh": "附近有提款機嗎？"
+ },
+ {
+  "text": "I'll do the dishes.",
+  "zh": "我來洗碗。"
+ },
+ {
+  "text": "Just in case.",
+  "zh": "以防萬一。"
+ },
+ {
+  "text": "What a great game!",
+  "zh": "好精彩的比賽！"
+ },
+ {
+  "text": "I have no idea.",
+  "zh": "我完全不知道。"
+ },
+ {
+  "text": "Let's be reasonable.",
+  "zh": "我們理性一點。"
+ },
+ {
+  "text": "Buckle up.",
+  "zh": "繫好安全帶。"
+ },
+ {
+  "text": "I need to get some sleep.",
+  "zh": "我需要睡一下。"
+ },
+ {
+  "text": "Water the plants, please.",
+  "zh": "請幫植物澆水。"
+ },
+ {
+  "text": "It smells nice in here.",
+  "zh": "這裡面好香。"
+ },
+ {
+  "text": "I had a great time.",
+  "zh": "我玩得很開心。"
+ },
+ {
+  "text": "This is my treat.",
+  "zh": "這是我請的。"
+ },
+ {
+  "text": "I'll pass this time.",
+  "zh": "這次我就不參加了。"
+ },
+ {
+  "text": "Can I get a refill?",
+  "zh": "可以續杯嗎？"
+ },
+ {
+  "text": "Better safe than sorry.",
+  "zh": "小心駛得萬年船。"
+ },
+ {
+  "text": "The line is busy.",
+  "zh": "電話佔線中。"
+ },
+ {
+  "text": "Half sugar, please.",
+  "zh": "半糖，謝謝。"
+ },
+ {
+  "text": "How do you say this in English?",
+  "zh": "這個用英文怎麼說？"
+ },
+ {
+  "text": "Can I use your bathroom?",
+  "zh": "可以借用你們的廁所嗎？"
+ },
+ {
+  "text": "When does the next train leave?",
+  "zh": "下一班火車什麼時候開？"
+ },
+ {
+  "text": "It's a perfect day for a picnic.",
+  "zh": "今天很適合去野餐。"
+ },
+ {
+  "text": "Good morning! Did you sleep well?",
+  "zh": "早安！睡得好嗎？"
+ },
+ {
+  "text": "Slow down.",
+  "zh": "慢一點。"
+ },
+ {
+  "text": "I didn't mean to.",
+  "zh": "我不是故意的。"
+ },
+ {
+  "text": "What's the plan for today?",
+  "zh": "今天的計畫是什麼？"
+ },
+ {
+  "text": "I'm not a morning person.",
+  "zh": "我不是早起型的人。"
+ },
+ {
+  "text": "I couldn't have done it without you.",
+  "zh": "沒有你我做不到。"
+ },
+ {
+  "text": "I'd like to return this.",
+  "zh": "我想退貨。"
+ },
+ {
+  "text": "Who's next?",
+  "zh": "下一位是誰？"
+ },
+ {
+  "text": "I need to get some exercise.",
+  "zh": "我需要運動一下。"
+ },
+ {
+  "text": "Can I call you back?",
+  "zh": "我可以回撥給你嗎？"
+ },
+ {
+  "text": "No onions, please.",
+  "zh": "請不要加洋蔥。"
+ },
+ {
+  "text": "I'll text you later.",
+  "zh": "我晚點傳訊息給你。"
+ },
+ {
+  "text": "I read before bed.",
+  "zh": "我睡前會看書。"
+ },
+ {
+  "text": "Call an ambulance!",
+  "zh": "快叫救護車！"
+ },
+ {
+  "text": "You made my day.",
+  "zh": "你讓我今天心情超好。"
+ },
+ {
+  "text": "Can I borrow your charger?",
+  "zh": "可以借你的充電器嗎？"
+ },
+ {
+  "text": "I'll give it back soon.",
+  "zh": "我很快就還你。"
+ },
+ {
+  "text": "I go jogging every morning.",
+  "zh": "我每天早上去慢跑。"
+ },
+ {
+  "text": "What do you feel like eating?",
+  "zh": "你想吃什麼？"
+ },
+ {
+  "text": "I had no idea.",
+  "zh": "我之前完全不知道。"
+ },
+ {
+  "text": "The deadline is Friday.",
+  "zh": "截止日是星期五。"
+ },
+ {
+  "text": "I have a headache.",
+  "zh": "我頭痛。"
+ },
+ {
+  "text": "I love this song.",
+  "zh": "我好喜歡這首歌。"
+ },
+ {
+  "text": "My order hasn't arrived yet.",
+  "zh": "我的訂單還沒到。"
+ },
+ {
+  "text": "I'm serious.",
+  "zh": "我是認真的。"
+ },
+ {
+  "text": "I packed my own lunch.",
+  "zh": "我自己帶了午餐。"
+ },
+ {
+  "text": "Let's wrap it up.",
+  "zh": "我們收尾吧。"
+ },
+ {
+  "text": "What time do you close?",
+  "zh": "你們幾點關門？"
+ },
+ {
+  "text": "When will it be back in stock?",
+  "zh": "什麼時候會再進貨？"
+ },
+ {
+  "text": "I'm so jealous!",
+  "zh": "我好羨慕！"
+ },
+ {
+  "text": "Sorry, I'm in a hurry.",
+  "zh": "抱歉，我在趕時間。"
+ },
+ {
+  "text": "I'm into photography.",
+  "zh": "我最近迷上攝影。"
+ },
+ {
+  "text": "I'm working from home today.",
+  "zh": "我今天在家工作。"
+ },
+ {
+  "text": "What's the weather like tomorrow?",
+  "zh": "明天天氣怎麼樣？"
+ },
+ {
+  "text": "Can you pick me up?",
+  "zh": "你可以來接我嗎？"
+ },
+ {
+  "text": "Send me your location.",
+  "zh": "傳你的位置給我。"
+ },
+ {
+  "text": "See you tomorrow.",
+  "zh": "明天見。"
+ },
+ {
+  "text": "Is there a warranty?",
+  "zh": "有保固嗎？"
+ },
+ {
+  "text": "I have a fever.",
+  "zh": "我發燒了。"
+ },
+ {
+  "text": "I'm feeling under the weather.",
+  "zh": "我覺得有點不舒服。"
+ },
+ {
+  "text": "I'll keep you updated.",
+  "zh": "我會隨時跟你更新。"
+ },
+ {
+  "text": "Merry Christmas!",
+  "zh": "聖誕快樂！"
+ },
+ {
+  "text": "I changed my mind.",
+  "zh": "我改變主意了。"
+ },
+ {
+  "text": "Excuse me, coming through.",
+  "zh": "不好意思，借過一下。"
+ },
+ {
+  "text": "It's freezing today.",
+  "zh": "今天冷死了。"
+ },
+ {
+  "text": "I had a weird dream.",
+  "zh": "我做了一個怪夢。"
+ },
+ {
+  "text": "Would you like coffee or tea?",
+  "zh": "你要咖啡還是茶？"
+ },
+ {
+  "text": "Do you deliver?",
+  "zh": "你們有外送嗎？"
+ },
+ {
+  "text": "Happy anniversary!",
+  "zh": "週年快樂！"
+ },
+ {
+  "text": "How about Saturday?",
+  "zh": "星期六怎麼樣？"
+ },
+ {
+  "text": "Don't overdo it.",
+  "zh": "別太勉強自己。"
+ },
+ {
+  "text": "It's broken.",
+  "zh": "它壞掉了。"
+ },
+ {
+  "text": "I'm on my way.",
+  "zh": "我在路上了。"
+ },
+ {
+  "text": "Brush your teeth before bed.",
+  "zh": "睡前要刷牙。"
+ },
+ {
+  "text": "That sounds great.",
+  "zh": "聽起來很棒。"
+ },
+ {
+  "text": "I forgot.",
+  "zh": "我忘了。"
+ },
+ {
+  "text": "Keep me posted.",
+  "zh": "有消息再告訴我。"
+ },
+ {
+  "text": "The sky is so clear today.",
+  "zh": "今天天空好晴朗。"
+ },
+ {
+  "text": "I didn't say that.",
+  "zh": "我沒那樣說。"
+ },
+ {
+  "text": "I really appreciate your time.",
+  "zh": "很感謝你撥出時間。"
+ },
+ {
+  "text": "Don't worry about it.",
+  "zh": "別擔心。"
+ },
+ {
+  "text": "Could we get a box for this?",
+  "zh": "可以幫我們打包嗎？"
+ },
+ {
+  "text": "Is this spicy?",
+  "zh": "這個會辣嗎？"
+ },
+ {
+  "text": "I'm wide awake.",
+  "zh": "我完全清醒了。"
+ },
+ {
+  "text": "Can you take out the trash?",
+  "zh": "你可以去倒垃圾嗎？"
+ },
+ {
+  "text": "The hot water isn't working.",
+  "zh": "熱水沒有來。"
+ },
+ {
+  "text": "You should wear a mask.",
+  "zh": "你應該戴口罩。"
+ },
+ {
+  "text": "I'll take care of it.",
+  "zh": "這件事交給我。"
+ },
+ {
+  "text": "Did you get my message?",
+  "zh": "你有收到我的訊息嗎？"
+ },
+ {
+  "text": "Text me when you get home.",
+  "zh": "到家傳個訊息給我。"
+ },
+ {
+  "text": "I see what you mean.",
+  "zh": "我懂你的意思。"
+ },
+ {
+  "text": "Lucky you!",
+  "zh": "你真好運！"
+ },
+ {
+  "text": "No hard feelings.",
+  "zh": "別介意。"
+ },
+ {
+  "text": "I can manage, thanks.",
+  "zh": "我自己可以，謝謝。"
+ },
+ {
+  "text": "You can drop me off here.",
+  "zh": "在這裡讓我下車就好。"
+ },
+ {
+  "text": "Let's take a short break.",
+  "zh": "我們休息一下吧。"
+ },
+ {
+  "text": "Set the alarm for six.",
+  "zh": "把鬧鐘設在六點。"
+ },
+ {
+  "text": "I missed you.",
+  "zh": "我好想你。"
+ },
+ {
+  "text": "Let's grab a snack.",
+  "zh": "我們去吃點點心吧。"
+ },
+ {
+  "text": "Can you hear me now?",
+  "zh": "你現在聽得到我嗎？"
+ },
+ {
+  "text": "Better late than never.",
+  "zh": "晚做總比不做好。"
+ },
+ {
+  "text": "Let's go shopping.",
+  "zh": "我們去逛街吧。"
+ },
+ {
+  "text": "Let's look on the bright side.",
+  "zh": "往好處想吧。"
+ },
+ {
+  "text": "It looks good on you.",
+  "zh": "你穿很好看。"
+ },
+ {
+  "text": "Keep up the good work.",
+  "zh": "繼續保持。"
+ },
+ {
+  "text": "My bad.",
+  "zh": "是我的錯。"
+ },
+ {
+  "text": "I should get going.",
+  "zh": "我該走了。"
+ },
+ {
+  "text": "It's your turn to clean.",
+  "zh": "輪到你打掃了。"
+ },
+ {
+  "text": "Thank you for everything.",
+  "zh": "謝謝你所做的一切。"
+ },
+ {
+  "text": "That's very kind of you.",
+  "zh": "你真好。"
+ },
+ {
+  "text": "Excuse me, where is the station?",
+  "zh": "不好意思，車站在哪裡？"
+ },
+ {
+  "text": "Not bad at all.",
+  "zh": "還真不錯。"
+ },
+ {
+  "text": "Stay indoors.",
+  "zh": "待在室內。"
+ },
+ {
+  "text": "Go straight for two blocks.",
+  "zh": "直走兩個路口。"
+ },
+ {
+  "text": "Can it wait?",
+  "zh": "可以晚點再說嗎？"
+ },
+ {
+  "text": "Where's the nearest convenience store?",
+  "zh": "最近的便利商店在哪裡？"
+ },
+ {
+  "text": "I'm busy until five.",
+  "zh": "我忙到五點。"
+ },
+ {
+  "text": "Let's stock up on water.",
+  "zh": "我們多準備一些水吧。"
+ },
+ {
+  "text": "This smells delicious.",
+  "zh": "這聞起來好香。"
+ },
+ {
+  "text": "I'm in a good mood today.",
+  "zh": "我今天心情很好。"
+ },
+ {
+  "text": "Is breakfast included?",
+  "zh": "有含早餐嗎？"
+ },
+ {
+  "text": "You look tired.",
+  "zh": "你看起來很累。"
+ },
+ {
+  "text": "Is this the right platform?",
+  "zh": "是這個月台嗎？"
+ },
+ {
+  "text": "Can I borrow this?",
+  "zh": "我可以借這個嗎？"
+ },
+ {
+  "text": "I need help.",
+  "zh": "我需要幫助。"
+ },
+ {
+  "text": "Let me see.",
+  "zh": "讓我想想。"
+ },
+ {
+  "text": "I'd like a latte, please.",
+  "zh": "我要一杯拿鐵，謝謝。"
+ },
+ {
+  "text": "I'll take it.",
+  "zh": "我要買這個。"
+ },
+ {
+  "text": "We'll figure something out.",
+  "zh": "我們會想到辦法的。"
+ },
+ {
+  "text": "I'm so sorry.",
+  "zh": "真的很抱歉。"
+ },
+ {
+  "text": "I'm home!",
+  "zh": "我回來了！"
+ },
+ {
+  "text": "Who's winning?",
+  "zh": "誰贏了？"
+ },
+ {
+  "text": "Who's calling, please?",
+  "zh": "請問是哪位？"
+ },
+ {
+  "text": "Am I saying it right?",
+  "zh": "我這樣說對嗎？"
+ },
+ {
+  "text": "We go way back.",
+  "zh": "我們認識很久了。"
+ },
+ {
+  "text": "I didn't sleep well last night.",
+  "zh": "我昨晚沒睡好。"
+ },
+ {
+  "text": "I'll look it up.",
+  "zh": "我查一下。"
+ },
+ {
+  "text": "Less ice, please.",
+  "zh": "請少冰。"
+ },
+ {
+  "text": "That color suits you.",
+  "zh": "這個顏色很適合你。"
+ },
+ {
+  "text": "When will it arrive?",
+  "zh": "什麼時候會到？"
+ },
+ {
+  "text": "Someone's at the door.",
+  "zh": "有人在門口。"
+ },
+ {
+  "text": "Can you lend me some money?",
+  "zh": "可以借我一點錢嗎？"
+ },
+ {
+  "text": "Can you recommend a good hotel?",
+  "zh": "可以推薦一間好飯店嗎？"
+ },
+ {
+  "text": "Have you seen this movie?",
+  "zh": "你看過這部電影嗎？"
+ },
+ {
+  "text": "What do you recommend?",
+  "zh": "你推薦什麼？"
+ },
+ {
+  "text": "It's up to you.",
+  "zh": "由你決定。"
+ },
+ {
+  "text": "Forget it.",
+  "zh": "忘了吧。"
+ },
+ {
+  "text": "It slipped my mind.",
+  "zh": "我一時忘了。"
+ },
+ {
+  "text": "I can't see.",
+  "zh": "我看不到。"
+ },
+ {
+  "text": "The days are getting longer.",
+  "zh": "白天變長了。"
+ },
+ {
+  "text": "Can I exchange this?",
+  "zh": "這個可以換嗎？"
+ },
+ {
+  "text": "Work is canceled due to the typhoon.",
+  "zh": "因為颱風停班。"
+ },
+ {
+  "text": "To go, please.",
+  "zh": "外帶，謝謝。"
+ },
+ {
+  "text": "Let me explain.",
+  "zh": "讓我解釋一下。"
+ },
+ {
+  "text": "I'll pick you up after school.",
+  "zh": "放學我去接你。"
+ },
+ {
+  "text": "I'm exhausted.",
+  "zh": "我累壞了。"
+ },
+ {
+  "text": "Please wait in line.",
+  "zh": "請排隊。"
+ },
+ {
+  "text": "I got caught in the rain.",
+  "zh": "我被雨淋到了。"
+ },
+ {
+  "text": "I'm here for my appointment.",
+  "zh": "我是來赴約的。"
+ },
+ {
+  "text": "Where was I?",
+  "zh": "我剛剛說到哪了？"
+ },
+ {
+  "text": "We're having a family dinner.",
+  "zh": "我們要吃家庭聚餐。"
+ },
+ {
+  "text": "Pass me the remote.",
+  "zh": "把遙控器遞給我。"
+ },
+ {
+  "text": "Let's eat out tonight.",
+  "zh": "今晚出去吃吧。"
+ },
+ {
+  "text": "I'll be right back.",
+  "zh": "我馬上回來。"
+ },
+ {
+  "text": "Happy birthday!",
+  "zh": "生日快樂！"
+ },
+ {
+  "text": "I feel much better now.",
+  "zh": "我現在好多了。"
+ },
+ {
+  "text": "You should try this.",
+  "zh": "你應該試試這個。"
+ },
+ {
+  "text": "What's new with you?",
+  "zh": "最近有什麼新鮮事嗎？"
+ },
+ {
+  "text": "I'm having second thoughts.",
+  "zh": "我有點猶豫了。"
+ },
+ {
+  "text": "I'm waiting for a delivery.",
+  "zh": "我在等一個包裹。"
+ },
+ {
+  "text": "Just between you and me.",
+  "zh": "這是我們之間的秘密。"
+ },
+ {
+  "text": "Almost there.",
+  "zh": "快好了。"
+ },
+ {
+  "text": "Thanks for letting me know.",
+  "zh": "謝謝你告訴我。"
+ },
+ {
+  "text": "I need a cup of coffee first.",
+  "zh": "我得先來杯咖啡。"
+ },
+ {
+  "text": "Let's keep in touch.",
+  "zh": "我們保持聯絡吧。"
+ },
+ {
+  "text": "Grandma is coming over.",
+  "zh": "奶奶要來了。"
+ },
+ {
+  "text": "The room is a mess.",
+  "zh": "房間好亂。"
+ },
+ {
+  "text": "Thanks for your help.",
+  "zh": "謝謝你的幫忙。"
+ },
+ {
+  "text": "The wind is really strong.",
+  "zh": "風好大。"
+ },
+ {
+  "text": "Speak of the devil.",
+  "zh": "說曹操曹操就到。"
+ },
+ {
+  "text": "How have you been?",
+  "zh": "你最近好嗎？"
+ },
+ {
+  "text": "It is what it is.",
+  "zh": "事情就是這樣了。"
+ },
+ {
+  "text": "Let's tidy up a bit.",
+  "zh": "我們稍微整理一下吧。"
+ },
+ {
+  "text": "A table for two, please.",
+  "zh": "兩位，謝謝。"
+ },
+ {
+  "text": "What size are you?",
+  "zh": "你穿幾號？"
+ },
+ {
+  "text": "I'm not sure.",
+  "zh": "我不確定。"
+ },
+ {
+  "text": "I'm learning to swim.",
+  "zh": "我在學游泳。"
+ },
+ {
+  "text": "Today is my day off.",
+  "zh": "今天是我的休假日。"
+ },
+ {
+  "text": "Welcome back!",
+  "zh": "歡迎回來！"
+ },
+ {
+  "text": "What's the Wi-Fi password?",
+  "zh": "Wi-Fi 密碼是什麼？"
+ },
+ {
+  "text": "Can you give me a discount?",
+  "zh": "可以算便宜一點嗎？"
+ },
+ {
+  "text": "That's the spirit!",
+  "zh": "就是要這樣！"
+ },
+ {
+  "text": "Let's meet halfway.",
+  "zh": "我們約在中間點吧。"
+ },
+ {
+  "text": "Two tickets, please.",
+  "zh": "請給我兩張票。"
+ },
+ {
+  "text": "I'll make a note of it.",
+  "zh": "我會記下來。"
+ },
+ {
+  "text": "I have a meeting at ten.",
+  "zh": "我十點要開會。"
+ },
+ {
+  "text": "I've heard a lot about you.",
+  "zh": "久仰大名。"
+ },
+ {
+  "text": "Could you speak up?",
+  "zh": "你可以大聲一點嗎？"
+ },
+ {
+  "text": "Is everything all right?",
+  "zh": "一切都還好嗎？"
+ },
+ {
+  "text": "You can do it!",
+  "zh": "你做得到的！"
+ },
+ {
+  "text": "Maybe next time.",
+  "zh": "下次吧。"
+ },
+ {
+  "text": "No spoilers, please!",
+  "zh": "拜託不要爆雷！"
+ },
+ {
+  "text": "Where should we meet?",
+  "zh": "我們約在哪裡見？"
+ },
+ {
+  "text": "I'm sorry to hear that.",
+  "zh": "聽到這件事我很難過。"
+ },
+ {
+  "text": "I'd like to cancel my appointment.",
+  "zh": "我想取消預約。"
+ },
+ {
+  "text": "You have my word.",
+  "zh": "我說話算話。"
+ },
+ {
+  "text": "Can I ask you something?",
+  "zh": "我可以問你一件事嗎？"
+ },
+ {
+  "text": "It's dangerous.",
+  "zh": "很危險。"
+ },
+ {
+  "text": "Do you have a minute?",
+  "zh": "你有空嗎？"
+ },
+ {
+  "text": "It's been a while.",
+  "zh": "好一陣子沒見了。"
+ },
+ {
+  "text": "What's on TV?",
+  "zh": "電視在播什麼？"
+ },
+ {
+  "text": "Can you take a picture of us?",
+  "zh": "可以幫我們拍張照嗎？"
+ },
+ {
+  "text": "I have a runny nose.",
+  "zh": "我流鼻水。"
+ },
+ {
+  "text": "Let's agree to disagree.",
+  "zh": "我們各自保留意見吧。"
+ },
+ {
+  "text": "I overslept this morning.",
+  "zh": "我今天早上睡過頭了。"
+ },
+ {
+  "text": "I'll do my best.",
+  "zh": "我會盡力。"
+ },
+ {
+  "text": "The air is so dry.",
+  "zh": "空氣好乾。"
+ },
+ {
+  "text": "Wash your hands first.",
+  "zh": "先去洗手。"
+ },
+ {
+  "text": "Close the window, it's cold.",
+  "zh": "關窗吧，好冷。"
+ },
+ {
+  "text": "I owe you one.",
+  "zh": "我欠你一次。"
+ },
+ {
+  "text": "Welcome home.",
+  "zh": "歡迎回家。"
+ },
+ {
+  "text": "Something came up.",
+  "zh": "臨時有事。"
+ },
+ {
+  "text": "Let's get started.",
+  "zh": "我們開始吧。"
+ },
+ {
+  "text": "What's wrong?",
+  "zh": "怎麼了？"
+ },
+ {
+  "text": "I'm on a call right now.",
+  "zh": "我現在在講電話。"
+ },
+ {
+  "text": "I'm confused.",
+  "zh": "我搞糊塗了。"
+ },
+ {
+  "text": "I figured it out.",
+  "zh": "我想通了。"
+ },
+ {
+  "text": "It's getting late.",
+  "zh": "時間不早了。"
+ },
+ {
+  "text": "Help!",
+  "zh": "救命！"
+ },
+ {
+  "text": "Let me think about it.",
+  "zh": "讓我想一想。"
+ },
+ {
+  "text": "Breakfast is ready.",
+  "zh": "早餐準備好了。"
+ },
+ {
+  "text": "It's on the tip of my tongue.",
+  "zh": "話到嘴邊就是想不起來。"
+ },
+ {
+  "text": "I'm on a diet.",
+  "zh": "我在節食。"
  }
 ]

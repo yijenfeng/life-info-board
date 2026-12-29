@@ -8,7 +8,7 @@
 |---|---|
 | `data/weather.json` | 目前天氣、今天、未來 24 小時逐時、7 天預報 |
 | `data/air.json` | 空氣品質 AQI、PM2.5、PM10、臭氧 |
-| `data/phrases.json` | 每日一句生活英語、日語（每天換一句） |
+| `data/phrases.json` | 每日一句生活英語、日語（每天各 2 句） |
 | `data/all.json` | 以上全部合在一起（看板讀這一個就好） |
 
 每個檔都有 `ok`（這次有沒有抓成功）和 `fetched_at`（抓取時間）。抓失敗時保留上一次的資料，並寫上 `error`。
@@ -17,7 +17,7 @@
 
 - 天氣：Open-Meteo（免金鑰）
 - 空氣品質：有設 `MOENV_API_KEY` 時用環境部測站即時 AQI（自動選最近的測站），沒設時用 Open-Meteo 模型估算
-- 每日一句：`phrases/en.json`、`phrases/ja.json`，依日期輪流（目前各 60 句，可直接往後加）
+- 每日一句：`phrases/en.json`、`phrases/ja.json`，依日期輪流（各 730 句，每天各 2 句，一年 365 天不重複）
 - 新聞模組 `scripts/modules/news.py` 還在，想恢復就把 `news` 加回 `config.json` 的 `modules`
 
 ## 更新頻率

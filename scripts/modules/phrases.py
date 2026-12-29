@@ -1,5 +1,6 @@
-"""每日一句：從 phrases/en.json、phrases/ja.json 依日期輪流挑一句（台灣時間換日）。
-想加句子，直接在這兩個檔案後面加就好。"""
+"""每日一句：從 phrases/en.json、phrases/ja.json 依日期輪流挑句子（台灣時間換日）。
+兩個檔案各 730 句，每天各 2 句，365 天內不會重複，一年後再從頭輪。
+想加句子，直接在檔案後面加就好（加了之後輪的順序會跟著改）。"""
 import json
 import os
 from datetime import datetime, timezone, timedelta
