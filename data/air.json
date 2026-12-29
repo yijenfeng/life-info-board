@@ -1,0 +1,19 @@
+{
+  "source": "Open-Meteo（模型估算）",
+  "station": null,
+  "county": null,
+  "distance_km": null,
+  "time": "2026-12-29T10:00",
+  "aqi": 58,
+  "level": "普通",
+  "color": "yellow",
+  "main_pollutant": null,
+  "pm25": 10.2,
+  "pm25_avg": null,
+  "pm10": 12.4,
+  "o3": 46,
+  "estimated": true,
+  "location": "臺南市麻豆區",
+  "ok": true,
+  "fetched_at": "2026-12-29T10:31:55+08:00"
+}
