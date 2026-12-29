@@ -34,7 +34,10 @@
   .dim { color: var(--dim); }
 
   /* 時鐘 */
-  #cClock { display: flex; flex-direction: column; justify-content: center; }
+  #cClock { display: flex; flex-direction: column; justify-content: center; position: relative; }
+  #fsBtn { position: absolute; top: 8px; right: 8px; border: 0; border-radius: 8px; padding: 6px 10px;
+           background: #2b5fa8; color: #fff; font-size: 13px; cursor: pointer; }
+  .fs #fsBtn { display: none; }
   #clock { font-size: 54px; font-weight: 300; line-height: 1; font-variant-numeric: tabular-nums; }
   #date { font-size: 15px; color: var(--sub); margin-top: 4px; }
   #place { font-size: 12px; color: var(--dim); }
@@ -104,6 +107,7 @@
 </head>
 <body>
   <section class="card" id="cClock">
+    <button id="fsBtn" aria-label="全螢幕">⛶ 全螢幕</button>
     <div id="clock">--:--</div>
     <div id="date"></div>
     <div id="place"></div>
@@ -166,7 +170,6 @@ const SOURCES = [
   "data/all.json",
 ];
 const REFRESH_MS = 60 * 1000;          // 每分鐘更新一次資料
-const RELOAD_MS = 6 * 60 * 60 * 1000;  // 每 6 小時整頁重載一次，套用新版面
 
 const ICON = c => c == null ? "·" :
   c === 0 ? "☀️" : c <= 2 ? "🌤️" : c === 3 ? "☁️" : c <= 48 ? "🌫️" :
@@ -323,7 +326,28 @@ window.addEventListener("orientationchange", () => setTimeout(fit, 300));
 tick(); setInterval(tick, 1000);
 refresh(); setInterval(refresh, REFRESH_MS);
 keepAwake();
-setTimeout(() => location.reload(), RELOAD_MS);
+// 全螢幕：點按鈕進入，並鎖定橫放
+async function goFullscreen() {
+  const el = document.documentElement;
+  try {
+    if (el.requestFullscreen) await el.requestFullscreen({ navigationUI: "hide" });
+    else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+  } catch (e) {}
+  try { await screen.orientation.lock("landscape"); } catch (e) {}
+  keepAwake();
+}
+function onFsChange() {
+  const on = !!(document.fullscreenElement || document.webkitFullscreenElement);
+  document.documentElement.classList.toggle("fs", on);
+  setTimeout(fit, 300);
+}
+$("fsBtn").addEventListener("click", e => { e.stopPropagation(); goFullscreen(); });
+document.addEventListener("fullscreenchange", onFsChange);
+document.addEventListener("webkitfullscreenchange", onFsChange);
+// 從主畫面圖示開啟時本來就是全螢幕，不顯示按鈕
+if (window.matchMedia("(display-mode: fullscreen)").matches || window.matchMedia("(display-mode: standalone)").matches) {
+  document.documentElement.classList.add("fs");
+}
 </script>
 </body>
 </html>
