@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.json">
 <title>生活資訊看板</title>
 <style>
-  /* 主要為 Fairphone 4 橫放設計（約 892×412 CSS px），直放也能看 */
+  /* 橫放看板，基準尺寸約 892×412 CSS px，會依螢幕自動放大縮小（ASUS ZenPad 橫放約 960×600 或 1280×800） */
   :root {
     --bg: #0b0f14; --card: #151b23; --line: #232b36;
     --text: #f2f5f8; --sub: #9aa7b4; --dim: #6b7785; --rain: #6fb3ff;
@@ -183,7 +183,7 @@ const AQI_COLOR = { green:"var(--green)", yellow:"var(--yellow)", orange:"var(--
 const beaufort = kmh => [0.3,1.6,3.4,5.5,8.0,10.8,13.9,17.2,20.8,24.5,28.5,32.7].filter(v => kmh / 3.6 >= v).length;
 const $ = id => document.getElementById(id);
 const r = v => v == null ? "--" : Math.round(v);
-const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[ch]));
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[ch]));
 
 function tick() {
   // 固定用台灣時間，手機時區設錯也不受影響
@@ -331,18 +331,19 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { ke
 
 // 依螢幕大小自動縮放，讓整頁剛好塞進一個畫面、不用捲動
 function fit() {
-  if (window.matchMedia("(orientation: portrait)").matches) { document.body.style.zoom = ""; document.body.style.width = ""; document.body.style.overflow = "auto"; return; }
   const b = document.body, H = window.innerHeight, W = window.innerWidth;
+  if (window.matchMedia("(orientation: portrait)").matches) { b.style.zoom = ""; b.style.width = ""; b.style.height = ""; b.style.overflow = "auto"; return; }
   b.style.overflow = "hidden";
   const over = () => [...document.querySelectorAll(".card")].some(c => c.scrollHeight > c.clientHeight + 1 || c.scrollWidth > c.clientWidth + 1);
-  let z = 1;
-  for (let i = 0; i < 12; i++) {
-    b.style.zoom = z;
-    b.style.width = (W / z) + "px";
-    b.style.height = (H / z) + "px";
-    if (!over()) break;
-    z = Math.max(0.5, z * 0.95);
+  const apply = z => { b.style.zoom = z; b.style.width = (W / z) + "px"; b.style.height = (H / z) + "px"; };
+  // 找出不會爆版的最大縮放比例：小螢幕縮小、大螢幕（例如平板）放大，剛好填滿畫面
+  let lo = 0.5, hi = 3;
+  for (let i = 0; i < 10; i++) {
+    const mid = (lo + hi) / 2;
+    apply(mid);
+    if (over()) hi = mid; else lo = mid;
   }
+  apply(lo);
 }
 window.addEventListener("resize", () => setTimeout(fit, 100));
 window.addEventListener("orientationchange", () => setTimeout(fit, 300));
