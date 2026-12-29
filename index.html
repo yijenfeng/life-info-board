@@ -66,6 +66,8 @@
   .cal .su { color: #e57373; }
   .cal .today { background: #2b5fa8; color: #fff; border-radius: 0.6rem; font-weight: 600; }
   .cal .other { color: transparent; }
+  .btns { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: flex-end; align-items: flex-end; }
+  #rlBtn { white-space: nowrap; border: 0; border-radius: 0.8rem; padding: 0.6rem 1rem; margin-top: 0.4rem; background: #2a3440; color: #cfd8e3; font-size: 1.3rem; -webkit-appearance: none; cursor: pointer; }
   #fsBtn { white-space: nowrap; border: 0; border-radius: 0.8rem; padding: 0.6rem 1rem; background: #2b5fa8; color: #fff; font-size: 1.3rem; display: none; -webkit-appearance: none; }
 
   /* 目前天氣 */
@@ -131,7 +133,7 @@
   <div class="row grow">
     <div class="stack c1">
       <section class="card">
-        <div class="clockrow"><div id="clock">--:--</div><button id="fsBtn">⛶ 全螢幕</button></div>
+        <div class="clockrow"><div id="clock">--:--</div><div class="btns"><button id="fsBtn">⛶ 全螢幕</button><button id="rlBtn">重新整理</button></div></div>
         <div id="date"></div>
         <div id="lunar" class="sub"></div>
         <div id="term" class="dim"></div>
@@ -203,7 +205,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v12";  // 改版時要同時改 version.json
+  var VERSION = "v13";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -502,6 +504,13 @@ window.onerror = function (msg, src, line) {
     };
     xhr.send();
   }
+
+  // 重新整理：網址加上時間，強迫 iPad 重抓最新版
+  $("rlBtn").addEventListener("click", function (e) {
+    e.stopPropagation();
+    $("rlBtn").innerHTML = "載入中…";
+    location.replace(location.pathname + "?r=" + Date.now());
+  }, false);
 
   // 全螢幕按鈕：只在支援的瀏覽器顯示（iPad 要用「加入主畫面」）
   var root = document.documentElement;
