@@ -7,11 +7,11 @@
     "feels_like_c": 16.5,
     "humidity_pct": 100,
     "precip_mm": 0.0,
-    "wind_kmh": 7.8,
+    "wind_kmh": 8.0,
     "wind_dir": "北風",
     "is_day": false,
-    "code": 45,
-    "text": "霧"
+    "code": 0,
+    "text": "晴"
   },
   "today": {
     "date": "2026-12-30",
@@ -29,8 +29,8 @@
       "time": "2026-12-30T03:00",
       "temp_c": 15.7,
       "rain_chance_pct": 0,
-      "code": 45,
-      "text": "霧"
+      "code": 0,
+      "text": "晴"
     },
     {
       "time": "2026-12-30T04:00",
@@ -64,8 +64,8 @@
       "time": "2026-12-30T08:00",
       "temp_c": 16.0,
       "rain_chance_pct": 0,
-      "code": 45,
-      "text": "霧"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-30T09:00",
@@ -162,8 +162,8 @@
       "time": "2026-12-30T22:00",
       "temp_c": 16.5,
       "rain_chance_pct": 0,
-      "code": 3,
-      "text": "陰"
+      "code": 45,
+      "text": "霧"
     },
     {
       "time": "2026-12-30T23:00",
@@ -274,5 +274,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-30T03:01:00+08:00"
+  "fetched_at": "2026-12-30T03:02:00+08:00"
 }
