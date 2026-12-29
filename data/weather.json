@@ -273,6 +273,8 @@
       "sunset": "2027-01-05T17:27"
     }
   ],
-  "ok": true,
-  "fetched_at": "2026-12-30T06:30:07+08:00"
+  "ok": false,
+  "fetched_at": "2026-12-30T06:30:07+08:00",
+  "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "failed_at": "2026-12-30T06:40:07+08:00"
 }
