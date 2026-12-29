@@ -33,11 +33,14 @@
           -webkit-flex-direction: column; flex-direction: column; height: 100%; }
   .row { display: -webkit-flex; display: flex; }
   .row + .row { margin-top: 0.8rem; }
-  .row2 { -webkit-flex: 1; flex: 1; min-height: 0; }
-  .row > .card + .card { margin-left: 0.8rem; }
-  .c1 { -webkit-flex: 1 1 0%; flex: 1 1 0%; }
-  .c2 { -webkit-flex: 0.9 1 0%; flex: 0.9 1 0%; }
-  .c3 { -webkit-flex: 1.35 1 0%; flex: 1.35 1 0%; }
+  .grow { -webkit-flex: 1; flex: 1; min-height: 0; }
+  .row > * + * { margin-left: 0.8rem; }
+  .stack { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; min-width: 0; }
+  .stack > .card + .card { margin-top: 0.8rem; }
+  .wide { -webkit-flex: 1; flex: 1; }
+  .c1 { -webkit-flex: 1.15 1 0%; flex: 1.15 1 0%; }
+  .c2 { -webkit-flex: 1 1 0%; flex: 1 1 0%; }
+  .c3 { -webkit-flex: 1.15 1 0%; flex: 1.15 1 0%; }
   .card { background: #151b23; border-radius: 1.4rem; padding: 1rem 1.4rem; overflow: hidden; min-width: 0; }
   .col { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; }
   .label { color: #9aa7b4; font-size: 1.2rem; letter-spacing: .05em; margin-bottom: 0.4rem; }
@@ -57,7 +60,7 @@
   #nowText { font-size: 1.8rem; color: #9aa7b4; }
   .spread { -webkit-justify-content: space-around; justify-content: space-around; }
   .facts { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; }
-  .fact { width: 33.33%; margin: 0.4rem 0; padding-right: 0.8rem; overflow: hidden; white-space: nowrap; }
+  .fact { width: 50%; margin: 0.4rem 0; padding-right: 0.8rem; overflow: hidden; white-space: nowrap; }
   .fact b { display: block; font-size: 1.8rem; font-weight: 500; white-space: nowrap; }
   .fact span { color: #9aa7b4; font-size: 1.1rem; }
 
@@ -103,48 +106,54 @@
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="row">
-    <section class="card c1">
-      <div class="clockrow"><div id="clock">--:--</div><button id="fsBtn">⛶ 全螢幕</button></div>
-      <div id="date"></div>
-      <div id="place"></div>
-    </section>
-    <section class="card c2">
-      <div class="hours" id="hours"></div>
-    </section>
-    <section class="card c3">
-      <div class="label">空氣品質</div>
-      <div class="aqi">
-        <div id="aqiNum">--</div>
-        <div><div id="aqiLevel">--</div><div id="aqiMeta"></div></div>
-      </div>
-    </section>
+  <div class="row grow">
+    <div class="stack c1">
+      <section class="card">
+        <div class="clockrow"><div id="clock">--:--</div><button id="fsBtn">⛶ 全螢幕</button></div>
+        <div id="date"></div>
+        <div id="place"></div>
+      </section>
+      <section class="card col spread grow">
+        <div class="now">
+          <div id="nowIcon">·</div>
+          <div><div id="nowTemp">--°</div><div id="nowText">載入中</div></div>
+        </div>
+        <div class="facts">
+          <div class="fact"><b id="todayRange">--</b><span>今日高低溫</span></div>
+          <div class="fact"><b id="todayRain">--</b><span>降雨機率</span></div>
+          <div class="fact"><b id="feels">--</b><span>體感</span></div>
+          <div class="fact"><b id="hum">--</b><span>濕度</span></div>
+          <div class="fact"><b id="wind">--</b><span>風</span></div>
+          <div class="fact"><b id="uv">--</b><span>紫外線</span></div>
+        </div>
+      </section>
+    </div>
+    <div class="stack c2">
+      <section class="card col grow">
+        <div class="label">一週預報</div>
+        <div class="days" id="days"></div>
+      </section>
+    </div>
+    <div class="stack c3">
+      <section class="card">
+        <div class="label">空氣品質</div>
+        <div class="aqi">
+          <div id="aqiNum">--</div>
+          <div><div id="aqiLevel">--</div><div id="aqiMeta"></div></div>
+        </div>
+      </section>
+      <section class="card col grow">
+        <div class="label">每日一句</div>
+        <div class="phrases">
+          <div class="ph"><div class="tag">ENGLISH</div><div id="phEn"></div></div>
+          <div class="ph"><div class="tag">日本語</div><div id="phJa"></div></div>
+        </div>
+      </section>
+    </div>
   </div>
-  <div class="row row2">
-    <section class="card c1 col spread">
-      <div class="now">
-        <div id="nowIcon">·</div>
-        <div><div id="nowTemp">--°</div><div id="nowText">載入中</div></div>
-      </div>
-      <div class="facts">
-        <div class="fact"><b id="todayRange">--</b><span>今日高低溫</span></div>
-        <div class="fact"><b id="todayRain">--</b><span>降雨機率</span></div>
-        <div class="fact"><b id="feels">--</b><span>體感</span></div>
-        <div class="fact"><b id="hum">--</b><span>濕度</span></div>
-        <div class="fact"><b id="wind">--</b><span>風</span></div>
-        <div class="fact"><b id="uv">--</b><span>紫外線</span></div>
-      </div>
-    </section>
-    <section class="card c2 col">
-      <div class="label">一週預報</div>
-      <div class="days" id="days"></div>
-    </section>
-    <section class="card c3 col">
-      <div class="label">每日一句</div>
-      <div class="phrases">
-        <div class="ph"><div class="tag">ENGLISH</div><div id="phEn"></div></div>
-        <div class="ph"><div class="tag">日本語</div><div id="phJa"></div></div>
-      </div>
+  <div class="row">
+    <section class="card wide">
+      <div class="hours" id="hours"></div>
     </section>
   </div>
 </div>
@@ -160,7 +169,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v4";
+  var VERSION = "v5";
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -214,7 +223,7 @@ window.onerror = function (msg, src, line) {
     $("uv").innerHTML = t.uv_max === null || t.uv_max === undefined ? "--" : Math.round(t.uv_max);
 
     var hrs = w.hourly || [], h = "", shown = 0;
-    for (var i = 0; i < hrs.length && shown < 6; i += 3, shown++) {
+    for (var i = 0; i < hrs.length && shown < 8; i += 3, shown++) {
       var x = hrs[i], hh = parseInt(x.time.substr(11, 2), 10), night = hh < 6 || hh >= 18;
       h += "<div><div>" + hh + "時</div><div class=\"i\">" + (night ? nightIcon(x.code) : icon(x.code)) + "</div>" +
            "<div class=\"t\">" + r(x.temp_c) + "°</div><div class=\"p\">" + (x.rain_chance_pct >= 20 ? x.rain_chance_pct + "%" : "") + "</div></div>";
