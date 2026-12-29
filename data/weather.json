@@ -273,8 +273,6 @@
       "sunset": "2027-01-05T17:27"
     }
   ],
-  "ok": false,
-  "fetched_at": "2026-12-30T00:45:15+08:00",
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "failed_at": "2026-12-30T00:54:15+08:00"
+  "ok": true,
+  "fetched_at": "2026-12-30T00:56:15+08:00"
 }
