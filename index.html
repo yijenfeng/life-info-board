@@ -148,7 +148,8 @@
   .phrases { -webkit-flex: 1; flex: 1; display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-justify-content: space-around; justify-content: space-around; }
   .ph { padding: 0.4rem 0; }
   .ph + .ph { border-top: 1px solid #232b36; }
-  .tag { font-size: 1.1rem; color: #6b7785; letter-spacing: .1em; }
+  .tag { font-size: 1.1rem; color: #6b7785; letter-spacing: .1em; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; }
+  .nx { border: 0; border-radius: 0.8rem; padding: 0.3rem 0.9rem; background: #2a3440; color: #cfd8e3; font-size: 1.2rem; letter-spacing: 0; -webkit-appearance: none; cursor: pointer; }
   .it { padding: 0.3rem 0; }
   .sl { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; }
   .s { font-size: 1.8rem; line-height: 1.3; -webkit-flex: 1; flex: 1; }
@@ -214,8 +215,8 @@
           <section class="card col grow">
             <div class="label">每日一句</div>
             <div class="phrases">
-              <div class="ph"><div class="tag">ENGLISH</div><div id="phEn"></div></div>
-              <div class="ph"><div class="tag">日本語</div><div id="phJa"></div></div>
+              <div class="ph"><div class="tag"><span>ENGLISH</span><button class="nx" data-lang="en">Next ›</button></div><div id="phEn"></div></div>
+              <div class="ph"><div class="tag"><span>日本語</span><button class="nx" data-lang="ja">Next ›</button></div><div id="phJa"></div></div>
             </div>
           </section>
         </div>
@@ -241,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v20";  // 改版時要同時改 version.json
+  var VERSION = "v21";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -436,10 +437,46 @@ window.onerror = function (msg, src, line) {
     }
     return out;
   }
+  // 每日一句：iPad 自己讀整個題庫，依台灣日期每天換一組（每組 2 句）。
+  // 按 Next 等於「強制換到下一天」，記在 iPad 上，之後每天從那裡接著往下輪，不會重複。
+  var BANK = { en: null, ja: null }, PER_DAY = 2, lastPhrases = null;
+  function twDayNumber() {  // 跟 Python 的 date.toordinal() 一樣的日數（台灣時間）
+    return Math.floor((Date.now() + 8 * 3600 * 1000) / 86400000) + 719163;
+  }
+  function getOff(lang) {
+    try { return parseInt(localStorage.getItem("phOff_" + lang), 10) || 0; } catch (e) { return 0; }
+  }
+  function setOff(lang, n) {
+    try { localStorage.setItem("phOff_" + lang, String(n)); } catch (e) {}
+  }
+  function bankPick(lang) {
+    var items = BANK[lang];
+    if (!items || !items.length) return null;
+    var start = (twDayNumber() + getOff(lang)) * PER_DAY, out = [];
+    for (var i = 0; i < PER_DAY; i++) out.push(items[(start + i) % items.length]);
+    return out;
+  }
+  function loadBank(lang) {
+    var x = new XMLHttpRequest();
+    x.open("GET", "phrases/" + lang + ".json?v=" + VERSION, true);
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4 || x.status !== 200) return;
+      try { BANK[lang] = JSON.parse(x.responseText); renderPhrases(lastPhrases); fit(); } catch (e) {}
+    };
+    x.send();
+  }
   function renderPhrases(p) {
-    if (!p) return;
-    $("phEn").innerHTML = phraseHtml(p.en, "en");
-    $("phJa").innerHTML = phraseHtml(p.ja, "ja");
+    if (p) lastPhrases = p;
+    var demo = /[?&]demo/.test(location.search);
+    var en = (!demo && bankPick("en")) || (p && p.en), ja = (!demo && bankPick("ja")) || (p && p.ja);
+    if (en) $("phEn").innerHTML = phraseHtml(en, "en");
+    if (ja) $("phJa").innerHTML = phraseHtml(ja, "ja");
+  }
+  function nextPhrases(lang) {
+    if (!BANK[lang]) return;
+    setOff(lang, getOff(lang) + 1);
+    renderPhrases(lastPhrases);
+    fit();
   }
 
   // 發音：用裝置內建語音（iPad 的 Samantha / Kyoko，Android 的 Google 語音）
@@ -485,6 +522,7 @@ window.onerror = function (msg, src, line) {
     var el = e.target;
     while (el && el !== document.body) {
       if (el.className && String(el.className).indexOf("say") === 0) { speak(el); return; }
+      if (el.className === "nx") { nextPhrases(el.getAttribute("data-lang")); return; }
       el = el.parentNode;
     }
   }, false);
@@ -640,7 +678,7 @@ window.onerror = function (msg, src, line) {
 
   tick(); setInterval(tick, 1000);
   renderCalendar(); setInterval(renderCalendar, 60 * 1000);
-  fit(); refresh(); setInterval(refresh, REFRESH_MS);
+  fit(); loadBank("en"); loadBank("ja"); refresh(); setInterval(refresh, REFRESH_MS);
   keepAwake();
 })();
 </script>
