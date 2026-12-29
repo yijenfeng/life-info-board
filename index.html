@@ -122,7 +122,9 @@
          background: #232b36; color: #f2f5f8; -webkit-appearance: none; padding: 0; }
   .say.on { background: #2b5fa8; }
 
-  #status { position: fixed; right: 1.4rem; bottom: 1px; color: #6b7785; font-size: 0.9rem; }
+  #status { position: fixed; right: 0; bottom: 0; padding: 0.6rem 1.4rem 1px 3rem; color: #6b7785; font-size: 0.9rem; cursor: pointer; }
+  #toast { position: fixed; left: 50%; top: 40%; width: 30rem; margin-left: -15rem; text-align: center; background: #2b5fa8; color: #fff;
+           font-size: 2.4rem; padding: 1.4rem; border-radius: 1.2rem; display: none; z-index: 9; }
   #status.warn { color: #f39c12; font-size: 1.2rem; }
 </style>
 </head>
@@ -192,6 +194,7 @@
   </div>
 </div>
 <div id="status"></div>
+<div id="toast"></div>
 
 <script>
 // 舊瀏覽器出錯時，把錯誤顯示在右下角，方便排查
@@ -203,9 +206,15 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v10";  // 改版時要同時改 version.json
+  var VERSION = "v11";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
-  var REFRESH_MS = 60 * 1000;
+  // 讀資料的頻率（分鐘）：點右下角小字切換，存在這台 iPad 上
+  var STEPS = [1, 5, 10, 15];
+  function loadMin() {
+    try { var m = parseInt(localStorage.getItem("refreshMin"), 10); if (m) return m; } catch (e) {}
+    return 5;
+  }
+  var refreshMin = loadMin();
   var WD = "日一二三四五六";
   var AQI_COLOR = { green: "#2ecc71", yellow: "#f1c40f", orange: "#f39c12", red: "#e74c3c", purple: "#9b59b6", maroon: "#8e2a2a" };
 
@@ -492,7 +501,7 @@ window.onerror = function (msg, src, line) {
             var wt = d.weather && d.weather.current && d.weather.current.time ? d.weather.current.time.substr(11, 5) : "--";
             var at = d.air && d.air.time ? String(d.air.time).replace("/", "-").substr(11, 5) : "--";
             var now = new Date(Date.now() + 8 * 3600 * 1000);
-            st.innerHTML = "天氣 " + wt + " · 空品 " + at + " · 讀取 " + pad(now.getUTCHours()) + ":" + pad(now.getUTCMinutes()) + " · " + VERSION;
+            st.innerHTML = "每 " + refreshMin + " 分讀取 · 天氣 " + wt + " · 空品 " + at + " · 讀取 " + pad(now.getUTCHours()) + ":" + pad(now.getUTCMinutes()) + " · " + VERSION;
           }
           return;
         } catch (e) {}
@@ -552,7 +561,19 @@ window.onerror = function (msg, src, line) {
 
   tick(); setInterval(tick, 1000);
   renderCalendar(); setInterval(renderCalendar, 60 * 1000);
-  fit(); refresh(); setInterval(refresh, REFRESH_MS);
+  var timer = null;
+  function schedule() { if (timer) clearInterval(timer); timer = setInterval(refresh, refreshMin * 60 * 1000); }
+  var toastTimer = null;
+  $("status").onclick = function () {
+    var i = 0; for (var k = 0; k < STEPS.length; k++) if (STEPS[k] === refreshMin) i = k + 1;
+    refreshMin = STEPS[i % STEPS.length];
+    try { localStorage.setItem("refreshMin", String(refreshMin)); } catch (e) {}
+    var t = $("toast"); t.innerHTML = "每 " + refreshMin + " 分鐘讀取一次資料"; t.style.display = "block";
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.style.display = "none"; }, 2500);
+    schedule(); refresh();
+  };
+  fit(); refresh(); schedule();
   keepAwake();
 })();
 </script>
