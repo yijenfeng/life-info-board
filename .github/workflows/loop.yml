@@ -1,0 +1,53 @@
+name: 每分鐘更新
+
+# 一次連續跑約 5 小時 40 分，每分鐘抓一次資料，結束前自動接力下一輪。
+# 想停下來：到 Actions → 每分鐘更新 → 右上角 ⋯ → Disable workflow。
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"   # 備援：萬一接力斷了，每小時試著重新啟動
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: minute-loop
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 每分鐘抓資料
+        env:
+          MOENV_API_KEY: ${{ secrets.MOENV_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          end=$(( $(date +%s) + 340 * 60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            t0=$(date +%s)
+            git pull -q --rebase origin main || git rebase --abort || true
+            python3 scripts/update.py || echo "這一輪抓資料有錯"
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -q -m "更新資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+              git push -q origin HEAD:main \
+                || { git pull -q --rebase origin main && git push -q origin HEAD:main; } \
+                || echo "這一輪推送失敗，下一分鐘再試"
+            fi
+            spent=$(( $(date +%s) - t0 ))
+            [ "$spent" -lt 60 ] && sleep $(( 60 - spent ))
+          done
+
+      - name: 接力下一輪
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run loop.yml --ref main --repo "${{ github.repository }}"

@@ -22,7 +22,11 @@
 
 ## 更新頻率
 
-`.github/workflows/update.yml` 設定每 5 分鐘跑一次，這是 GitHub 排程的下限，實際常會晚幾分鐘。資料有變才會提交。
+`.github/workflows/loop.yml` 一次連續跑約 5 小時 40 分，每分鐘抓一次資料，結束前自動接力下一輪；另外每小時有一次備援排程，接力斷掉時會重新啟動。資料有變才會提交。
+
+想暫停：Actions → 每分鐘更新 → ⋯ → Disable workflow。
+
+`.github/workflows/update.yml` 只在改程式或設定時跑一次。
 
 ## 設定
 
