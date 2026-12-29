@@ -22,7 +22,7 @@
     font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", sans-serif;
     padding: 10px 12px;
     display: grid; gap: 8px;
-    grid-template-columns: 1fr 1fr 1.15fr;
+    grid-template-columns: 1fr 0.9fr 1.35fr;
     grid-template-rows: auto 1fr;
     grid-template-areas: "clock hours air" "now days phrase";
     height: 100vh;
@@ -35,7 +35,8 @@
 
   /* 時鐘 */
   #cClock { display: flex; flex-direction: column; justify-content: center; position: relative; }
-  #fsBtn { position: absolute; top: 8px; right: 8px; border: 0; border-radius: 8px; padding: 6px 10px;
+  .clockrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
+  #fsBtn { flex: none; border: 0; border-radius: 8px; padding: 6px 10px;
            background: #2b5fa8; color: #fff; font-size: 13px; cursor: pointer; }
   .fs #fsBtn { display: none; }
   #clock { font-size: 54px; font-weight: 300; line-height: 1; font-variant-numeric: tabular-nums; }
@@ -108,8 +109,7 @@
 </head>
 <body>
   <section class="card" id="cClock">
-    <button id="fsBtn" aria-label="全螢幕">⛶ 全螢幕</button>
-    <div id="clock">--:--</div>
+    <div class="clockrow"><div id="clock">--:--</div><button id="fsBtn" aria-label="全螢幕">⛶ 全螢幕</button></div>
     <div id="date"></div>
     <div id="place"></div>
   </section>
