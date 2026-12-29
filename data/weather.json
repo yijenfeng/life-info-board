@@ -6,8 +6,8 @@
     "temp_c": 22.1,
     "feels_like_c": 22.1,
     "humidity_pct": 69,
-    "precip_mm": 0.05,
-    "wind_kmh": 14.6,
+    "precip_mm": 0.03,
+    "wind_kmh": 14.9,
     "wind_dir": "北風",
     "is_day": true,
     "code": 51,
@@ -29,8 +29,8 @@
       "time": "2026-12-29T14:00",
       "temp_c": 22.7,
       "rain_chance_pct": 35,
-      "code": 2,
-      "text": "局部多雲"
+      "code": 51,
+      "text": "毛毛雨"
     },
     {
       "time": "2026-12-29T15:00",
@@ -43,29 +43,29 @@
       "time": "2026-12-29T16:00",
       "temp_c": 21.4,
       "rain_chance_pct": 23,
-      "code": 51,
-      "text": "毛毛雨"
+      "code": 2,
+      "text": "局部多雲"
     },
     {
       "time": "2026-12-29T17:00",
       "temp_c": 20.3,
       "rain_chance_pct": 18,
-      "code": 51,
-      "text": "毛毛雨"
+      "code": 3,
+      "text": "陰"
     },
     {
       "time": "2026-12-29T18:00",
       "temp_c": 19.8,
       "rain_chance_pct": 18,
-      "code": 3,
-      "text": "陰"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-29T19:00",
       "temp_c": 19.3,
       "rain_chance_pct": 21,
-      "code": 3,
-      "text": "陰"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-29T20:00",
@@ -85,8 +85,8 @@
       "time": "2026-12-29T22:00",
       "temp_c": 17.8,
       "rain_chance_pct": 16,
-      "code": 0,
-      "text": "晴"
+      "code": 3,
+      "text": "陰"
     },
     {
       "time": "2026-12-29T23:00",
@@ -99,15 +99,15 @@
       "time": "2026-12-30T00:00",
       "temp_c": 17.1,
       "rain_chance_pct": 8,
-      "code": 0,
-      "text": "晴"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-30T01:00",
       "temp_c": 16.8,
       "rain_chance_pct": 3,
-      "code": 0,
-      "text": "晴"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-30T02:00",
@@ -134,50 +134,50 @@
       "time": "2026-12-30T05:00",
       "temp_c": 16.1,
       "rain_chance_pct": 0,
-      "code": 3,
-      "text": "陰"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-30T06:00",
       "temp_c": 16.1,
       "rain_chance_pct": 0,
-      "code": 3,
-      "text": "陰"
+      "code": 0,
+      "text": "晴"
     },
     {
       "time": "2026-12-30T07:00",
       "temp_c": 16.4,
       "rain_chance_pct": 0,
-      "code": 3,
-      "text": "陰"
+      "code": 0,
+      "text": "晴"
     },
     {
       "time": "2026-12-30T08:00",
       "temp_c": 18.3,
       "rain_chance_pct": 0,
-      "code": 3,
-      "text": "陰"
+      "code": 2,
+      "text": "局部多雲"
     },
     {
       "time": "2026-12-30T09:00",
       "temp_c": 20.5,
       "rain_chance_pct": 0,
-      "code": 2,
-      "text": "局部多雲"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2026-12-30T10:00",
       "temp_c": 22.8,
       "rain_chance_pct": 0,
-      "code": 1,
-      "text": "大致晴朗"
+      "code": 0,
+      "text": "晴"
     },
     {
       "time": "2026-12-30T11:00",
       "temp_c": 24.7,
       "rain_chance_pct": 0,
-      "code": 1,
-      "text": "大致晴朗"
+      "code": 0,
+      "text": "晴"
     },
     {
       "time": "2026-12-30T12:00",
@@ -211,7 +211,7 @@
       "code": 45,
       "text": "霧",
       "max_c": 26.2,
-      "min_c": 16.3,
+      "min_c": 15.9,
       "rain_chance_pct": 8,
       "uv_max": 5.55,
       "sunrise": "2026-12-30T06:39",
@@ -222,7 +222,7 @@
       "code": 45,
       "text": "霧",
       "max_c": 24.7,
-      "min_c": 15.7,
+      "min_c": 15.6,
       "rain_chance_pct": 0,
       "uv_max": 5.6,
       "sunrise": "2026-12-31T06:39",
@@ -233,7 +233,7 @@
       "code": 3,
       "text": "陰",
       "max_c": 21.0,
-      "min_c": 13.1,
+      "min_c": 13.2,
       "rain_chance_pct": 0,
       "uv_max": 5.55,
       "sunrise": "2027-01-01T06:40",
@@ -255,7 +255,7 @@
       "code": 0,
       "text": "晴",
       "max_c": 23.3,
-      "min_c": 10.4,
+      "min_c": 10.7,
       "rain_chance_pct": 0,
       "uv_max": 5.25,
       "sunrise": "2027-01-03T06:40",
@@ -263,10 +263,10 @@
     },
     {
       "date": "2027-01-04",
-      "code": 0,
-      "text": "晴",
+      "code": 3,
+      "text": "陰",
       "max_c": 23.6,
-      "min_c": 12.1,
+      "min_c": 11.2,
       "rain_chance_pct": 2,
       "uv_max": 5.65,
       "sunrise": "2027-01-04T06:40",
@@ -274,5 +274,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-29T14:51:41+08:00"
+  "fetched_at": "2026-12-29T14:53:41+08:00"
 }
