@@ -17,7 +17,7 @@
 
 - 天氣：Open-Meteo（免金鑰）
 - 空氣品質：有設 `MOENV_API_KEY` 時用環境部測站即時 AQI（自動選最近的測站），沒設時用 Open-Meteo 模型估算
-- 每日一句：`phrases/en.json`、`phrases/ja.json`，依日期輪流（各 730 句，每天各 2 句，一年 365 天不重複）
+- 每日一句：`phrases/en.json`、`phrases/ja.json`，依日期輪流（各 2,190 句，每天各 2 句，3 年 1,095 天不重複；看板上英日各有 Next 鍵可換下一天）
 - 新聞模組 `scripts/modules/news.py` 還在，想恢復就把 `news` 加回 `config.json` 的 `modules`
 
 ## 更新頻率
