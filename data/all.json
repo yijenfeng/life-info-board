@@ -1,20 +1,20 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-29T10:31:55+08:00",
+  "fetched_at": "2026-12-29T11:23:15+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2026-12-29T10:30",
-      "temp_c": 20.3,
-      "feels_like_c": 20.5,
-      "humidity_pct": 74,
-      "precip_mm": 0.0,
-      "wind_kmh": 11.7,
+      "time": "2026-12-29T11:15",
+      "temp_c": 21.7,
+      "feels_like_c": 21.6,
+      "humidity_pct": 67,
+      "precip_mm": 0.03,
+      "wind_kmh": 12.5,
       "wind_dir": "北風",
       "is_day": true,
-      "code": 2,
-      "text": "局部多雲"
+      "code": 51,
+      "text": "毛毛雨"
     },
     "today": {
       "date": "2026-12-29",
@@ -22,72 +22,65 @@
       "text": "毛毛雨",
       "max_c": 24.1,
       "min_c": 16.2,
-      "rain_chance_pct": 33,
+      "rain_chance_pct": 39,
       "uv_max": 5.15,
       "sunrise": "2026-12-29T06:39",
       "sunset": "2026-12-29T17:22"
     },
     "hourly": [
       {
-        "time": "2026-12-29T10:00",
-        "temp_c": 19.2,
-        "rain_chance_pct": 19,
-        "code": 51,
-        "text": "毛毛雨"
-      },
-      {
         "time": "2026-12-29T11:00",
         "temp_c": 21.3,
-        "rain_chance_pct": 20,
+        "rain_chance_pct": 37,
         "code": 2,
         "text": "局部多雲"
       },
       {
         "time": "2026-12-29T12:00",
         "temp_c": 22.5,
-        "rain_chance_pct": 20,
+        "rain_chance_pct": 39,
         "code": 51,
         "text": "毛毛雨"
       },
       {
         "time": "2026-12-29T13:00",
         "temp_c": 23.1,
-        "rain_chance_pct": 21,
+        "rain_chance_pct": 38,
         "code": 51,
         "text": "毛毛雨"
       },
       {
         "time": "2026-12-29T14:00",
         "temp_c": 24.1,
-        "rain_chance_pct": 22,
+        "rain_chance_pct": 35,
         "code": 2,
         "text": "局部多雲"
       },
       {
         "time": "2026-12-29T15:00",
         "temp_c": 23.2,
-        "rain_chance_pct": 26,
+        "rain_chance_pct": 30,
         "code": 51,
         "text": "毛毛雨"
       },
       {
         "time": "2026-12-29T16:00",
         "temp_c": 21.2,
-        "rain_chance_pct": 31,
+        "rain_chance_pct": 23,
         "code": 51,
         "text": "毛毛雨"
       },
       {
         "time": "2026-12-29T17:00",
         "temp_c": 19.4,
-        "rain_chance_pct": 33,
+        "rain_chance_pct": 18,
         "code": 51,
         "text": "毛毛雨"
       },
       {
         "time": "2026-12-29T18:00",
         "temp_c": 18.8,
-        "rain_chance_pct": 29,
+        "rain_chance_pct": 18,
         "code": 3,
         "text": "陰"
       },
@@ -101,42 +94,42 @@
       {
         "time": "2026-12-29T20:00",
         "temp_c": 18.9,
-        "rain_chance_pct": 14,
+        "rain_chance_pct": 22,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-29T21:00",
         "temp_c": 18.3,
-        "rain_chance_pct": 8,
+        "rain_chance_pct": 20,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-29T22:00",
         "temp_c": 17.8,
-        "rain_chance_pct": 3,
+        "rain_chance_pct": 16,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-29T23:00",
         "temp_c": 17.6,
-        "rain_chance_pct": 0,
+        "rain_chance_pct": 12,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-30T00:00",
         "temp_c": 17.5,
-        "rain_chance_pct": 0,
+        "rain_chance_pct": 8,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-30T01:00",
         "temp_c": 17.2,
-        "rain_chance_pct": 0,
+        "rain_chance_pct": 3,
         "code": 0,
         "text": "晴"
       },
@@ -195,6 +188,13 @@
         "rain_chance_pct": 0,
         "code": 2,
         "text": "局部多雲"
+      },
+      {
+        "time": "2026-12-30T10:00",
+        "temp_c": 22.8,
+        "rain_chance_pct": 0,
+        "code": 1,
+        "text": "大致晴朗"
       }
     ],
     "daily": [
@@ -204,7 +204,7 @@
         "text": "毛毛雨",
         "max_c": 24.1,
         "min_c": 16.2,
-        "rain_chance_pct": 33,
+        "rain_chance_pct": 39,
         "uv_max": 5.15,
         "sunrise": "2026-12-29T06:39",
         "sunset": "2026-12-29T17:22"
@@ -215,7 +215,7 @@
         "text": "霧",
         "max_c": 26.7,
         "min_c": 16.3,
-        "rain_chance_pct": 0,
+        "rain_chance_pct": 8,
         "uv_max": 5.55,
         "sunrise": "2026-12-30T06:39",
         "sunset": "2026-12-30T17:23"
@@ -248,7 +248,7 @@
         "text": "陰",
         "max_c": 22.8,
         "min_c": 11.8,
-        "rain_chance_pct": 4,
+        "rain_chance_pct": 6,
         "uv_max": 5.6,
         "sunrise": "2027-01-02T06:40",
         "sunset": "2027-01-02T17:25"
@@ -277,50 +277,50 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T10:31:55+08:00"
+    "fetched_at": "2026-12-29T11:23:15+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2026-12-29T10:00",
+    "time": "2026-12-29T11:00",
     "aqi": 58,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 10.2,
+    "pm25": 10.5,
     "pm25_avg": null,
-    "pm10": 12.4,
-    "o3": 46,
+    "pm10": 13,
+    "o3": 55,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-29T10:31:55+08:00"
+    "fetched_at": "2026-12-29T11:23:15+08:00"
   },
   "news": {
     "source": "Google 新聞（台灣）",
     "items": [
       {
-        "title": "川普攻擊古巴凸顯「唐羅主義」決心 中國西半球影響力再受挫",
-        "source": "自由時報",
-        "published": "2026-12-28T22:22+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wTzVGUmtxOXdQMW9hVS0wMkxjS2U4Vk8xUk5pRnRnVDJHTk42blA1SHFoRWJIeTZyVW9FMXpPbXg0aXVjU0VPZVlGNHJNNlkwcWJoX3lmTk9jMmN2YWRteFBtRXNWQdIBa0FVX3lxTE0zcGhLSlFLWFljQVllZDJsUnA5N202WFV0aGVPX2QwS1lrUE83aFJWdGdpY21oWF9RWVBWUVJOZlp1cmVkY0FVQlltX2wtZVFGOUR2X0lMUXlkdFJPVHJYN1ZFRElmVkh6Zndr?oc=5"
+        "title": "佛羅里達海峽變荷莫茲2.0？川普開打古巴 下一步有3種可能",
+        "source": "UDN",
+        "published": "2026-12-29T09:41+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GeXdkUE8xUFBVTUhQY0FIVGRaYjQ4bmlUQ2ZKRTRua0NQeW9UWmRQemlSNmRoTlZJZDRmNzFzLXhjR09zYURsbG5aTW83MGlHcHNv0gFYQVVfeXFMTjN0V24yMmNTYVlsaWFtOHVMMkt0LVVHcl9MRG9vbm9FTnlIQ0dLcE9xR2tCQnJOOEFaeFg5NGxmV2sxdGRrWThJVnFxUFlERTh6SEwwNVBYUQ?oc=5"
       },
       {
-        "title": "快訊／疑涉貪？國會辦公室及服務處遭搜索！藍委鄭正鈐100萬交保候傳| 社會",
-        "source": "三立新聞",
-        "published": "2026-12-29T07:19+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vbzJqUXY1VTVGcG5CdGhRNy1BZmx6WV9vUEVrT3B2NWRSU1l3aTB2Um1Rd2NPLWdvNm1nSXRUYzRmbXhfRTRWSg?oc=5"
+        "title": "中國若打台灣「恐爆發三戰」？吳嘉隆解讀川普警告：美國必參戰",
+        "source": "Yahoo股市",
+        "published": "2026-12-29T08:46+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQc2FmMjVvWUx5RzBtSjVrcGp0RTQzTXZzNmhZUXprOTZYMWdaUWNuN2N4RmhrTVpQZmNMaVFmYjJYaV8yTEFzLWx1ZUZSZWpfUHRxYnJhQ0QxVzFoelJxTTFjTmVuTXhEXzU2V001dlYwM0FOQzA0LVdoS1BSbEZXUzFIYmROb1RNUklyMlNmV3c3YWt2M0NUM3JwdGJ0dmtOOXh6TlpFSTNMeXZjM1lGMTVIRFpTV0lFa21lV1RGeUFuM0U3VGNDcTEzU1p3SWh2WHpGTTE4czhhRENKdXE1MS1USXQ5YlJQN1BuYTR1V0g3VEl2SGJzWUFNbjFaYXZPTm8teXVvLXRnWlAxLVlaeEktWUVoZWVUTTF5SEZlRU9pa1lKSFVkOGpOaHplLUJSM2htck1UNHpWSlMtdWY3c3pCUTYtZDU5MjVZclMzUXdCanJpeUVTTWVpeFVsUkNaYTVNR01LRkhjY0NjcjluTmNlZjVGSnpSaU5nSW5qSF9jVTNiX3ZZZXd1VQ?oc=5"
       },
       {
-        "title": "土城麥當勞店員被潑飲料！告上法院會被抓去關嗎？最新案件判決結果曝光：1 件事沒做會加重",
-        "source": "風傳媒",
-        "published": "2026-12-28T16:17+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HVVdnNkVKOG14QjFlOVVLeTc4VGVUYnIzSVc0b1gtdk5EUDFWN21wOHpScjk5NzhWN0JwdDRNSExYbkZVZHByMGo3YzY0VzlN?oc=5"
+        "title": "鄭正鈐遭檢調搜索 民進黨團尊重辦案空間：國會不能置外於法律 | 政治快訊 | 要聞",
+        "source": "NOWnews今日新聞",
+        "published": "2026-12-28T10:01+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52ZXREX1N2YkRNUFpSRFJRVjdXQ1RmWkZ1MUp0Z2YtbWQ0MEhtVU1lbi05eFpyZXB5ZXNPSUtWSHEzODRQYTRnQ2hsbGw?oc=5"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-29T10:31:55+08:00"
+    "fetched_at": "2026-12-29T11:23:15+08:00"
   }
 }
