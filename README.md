@@ -40,3 +40,7 @@
 ## 看板畫面
 
 `index.html` 是看板畫面（橫放），每分鐘讀一次 `data/all.json`。只用 flexbox 和 ES5，iPad 2（iOS 9 Safari）也能跑，並會依螢幕大小自動縮放。開啟 GitHub Pages（Settings → Pages → Deploy from a branch → main / root）後，網址是 `https://yijenfeng.github.io/life-info-board/`。
+
+## 改版
+
+改 `index.html` 時，把裡面的 `VERSION` 和 `version.json` 改成同一個新版本號。看板每 2 分鐘會檢查 `version.json`，發現版本不同就自己重新載入，iPad 主畫面上的看板不用重加。

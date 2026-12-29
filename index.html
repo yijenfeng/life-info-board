@@ -2,6 +2,9 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#0b0f14">
 <meta name="mobile-web-app-capable" content="yes">
@@ -192,7 +195,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v7";
+  var VERSION = "v8";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -484,6 +487,23 @@ window.onerror = function (msg, src, line) {
   }
   document.addEventListener("click", keepAwake, false);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) { keepAwake(); refresh(); } }, false);
+
+  // 自動更新版面：每 2 分鐘看一次 version.json，版本不同就自己重新載入
+  // （iPad 主畫面的看板會一直留著舊頁面，這樣以後改版就不用刪掉圖示重加）
+  function checkVersion() {
+    var x = new XMLHttpRequest();
+    x.open("GET", "version.json?t=" + Date.now(), true);
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4 || x.status !== 200) return;
+      try {
+        var v = JSON.parse(x.responseText).version;
+        if (v && v !== VERSION) location.replace(location.pathname + "?v=" + encodeURIComponent(v) + "&t=" + Date.now());
+      } catch (e) {}
+    };
+    x.send();
+  }
+  setInterval(checkVersion, 2 * 60 * 1000);
+  setTimeout(checkVersion, 5000);
 
   tick(); setInterval(tick, 1000);
   renderCalendar(); setInterval(renderCalendar, 60 * 1000);
