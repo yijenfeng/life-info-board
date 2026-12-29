@@ -25,5 +25,13 @@
   <p>按下去會打開 ICRT 官網的播放頁，在那裡按播放鍵。聽完要回看板，就再點一次主畫面的「看板」圖示。</p>
   <a class="back" href="./">← 回到看板</a>
 </div>
+<script>
+  // 1 分鐘沒碰螢幕就回到看板的待機時鐘
+  var t = null;
+  function arm() { if (t) clearTimeout(t); t = setTimeout(function () { location.replace("./"); }, 60 * 1000); }
+  document.addEventListener("touchstart", arm, false);
+  document.addEventListener("click", arm, false);
+  arm();
+</script>
 </body>
 </html>
