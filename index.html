@@ -242,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v23";  // 改版時要同時改 version.json
+  var VERSION = "v24";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -267,7 +267,7 @@ window.onerror = function (msg, src, line) {
     if (c <= 86) return "❄️";
     return "⚡";
   }
-  function nightIcon(c) { return c === 0 ? "🌙" : icon(c); }
+  function nightIcon(c) { return (c === 0 || c === 1) ? "🌙" : c === 2 ? "☁️" : icon(c); }  // 晚上不畫太陽
   function beaufort(kmh) {
     var t = [0.3, 1.6, 3.4, 5.5, 8.0, 10.8, 13.9, 17.2, 20.8, 24.5, 28.5, 32.7], n = 0, ms = kmh / 3.6;
     for (var i = 0; i < t.length; i++) if (ms >= t[i]) n++;
