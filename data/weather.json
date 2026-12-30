@@ -232,7 +232,7 @@
       "text": "陰",
       "max_c": 20.2,
       "min_c": 12.9,
-      "rain_chance_pct": 4,
+      "rain_chance_pct": 0,
       "uv_max": 5.6,
       "sunrise": "2027-01-02T06:40",
       "sunset": "2027-01-02T17:25",
@@ -260,7 +260,7 @@
       "text": "陰",
       "max_c": 24.4,
       "min_c": 9.9,
-      "rain_chance_pct": 10,
+      "rain_chance_pct": 8,
       "uv_max": 5.6,
       "sunrise": "2027-01-04T06:40",
       "sunset": "2027-01-04T17:26",
@@ -274,7 +274,7 @@
       "text": "毛毛雨",
       "max_c": 24.4,
       "min_c": 14.7,
-      "rain_chance_pct": 31,
+      "rain_chance_pct": 30,
       "uv_max": 5.7,
       "sunrise": "2027-01-05T06:41",
       "sunset": "2027-01-05T17:27",
@@ -287,15 +287,14 @@
       "text": "毛毛雨",
       "max_c": 20.7,
       "min_c": 11.6,
-      "rain_chance_pct": 28,
+      "rain_chance_pct": 36,
       "uv_max": 5.7,
       "sunrise": "2027-01-06T06:41",
       "sunset": "2027-01-06T17:27",
-      "cloud_avg_pct": 72,
-      "icon_code": 3,
-      "icon_text": "陰"
+      "icon_code": 53,
+      "icon_text": "毛毛雨"
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T07:00:00+08:00"
+  "fetched_at": "2026-12-31T07:10:00+08:00"
 }
