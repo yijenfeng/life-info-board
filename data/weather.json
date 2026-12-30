@@ -4,8 +4,8 @@
   "current": {
     "time": "2026-12-30T14:45",
     "temp_c": 23.7,
-    "feels_like_c": 24.3,
-    "humidity_pct": 70,
+    "feels_like_c": 24.5,
+    "humidity_pct": 71,
     "precip_mm": 0.0,
     "wind_kmh": 15.2,
     "wind_dir": "西北風",
@@ -274,5 +274,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-30T14:53:42+08:00"
+  "fetched_at": "2026-12-30T14:55:42+08:00"
 }
