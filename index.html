@@ -242,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v24";  // 改版時要同時改 version.json
+  var VERSION = "v25";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -266,6 +266,13 @@ window.onerror = function (msg, src, line) {
     if (c <= 82) return "☔";
     if (c <= 86) return "❄️";
     return "⚡";
+  }
+  // 氣象來源的「天氣代碼」只要當天有任何一小時可能飄毛毛雨就會給雨，
+  // 所以降雨機率不到 30% 時，雨的代碼改畫成雲，跟降雨機率和帶傘提醒一致。
+  function rainy(c) { return (c >= 51 && c <= 67) || (c >= 80 && c <= 82) || c >= 95; }
+  function fixCode(c, pct) {
+    if (rainy(c) && pct !== null && pct !== undefined && pct < 30) return 3;
+    return c;
   }
   function nightIcon(c) { return (c === 0 || c === 1) ? "🌙" : c === 2 ? "☁️" : icon(c); }  // 晚上不畫太陽
   function beaufort(kmh) {
@@ -321,7 +328,7 @@ window.onerror = function (msg, src, line) {
     var hrs = w.hourly || [], h = "", shown = 0;
     for (var i = 0; i < hrs.length && shown < 8; i += 3, shown++) {
       var x = hrs[i], hh = parseInt(x.time.substr(11, 2), 10), night = hh < 6 || hh >= 18;
-      h += "<div><div>" + hh + "時</div><div class=\"i\">" + (night ? nightIcon(x.code) : icon(x.code)) + "</div>" +
+      h += "<div><div>" + hh + "時</div><div class=\"i\">" + (night ? nightIcon(fixCode(x.code, x.rain_chance_pct)) : icon(fixCode(x.code, x.rain_chance_pct))) + "</div>" +
            "<div class=\"t\">" + r(x.temp_c) + "°</div><div class=\"p\">" + (x.rain_chance_pct >= 20 ? x.rain_chance_pct + "%" : "") + "</div></div>";
     }
     $("hours").innerHTML = h;
@@ -331,7 +338,7 @@ window.onerror = function (msg, src, line) {
       var y = days[j], parts = y.date.split("-");
       var dt = new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2]));
       var name = j === 0 ? "今天" : (j === 1 ? "明天" : "週" + WD.charAt(dt.getUTCDay()));
-      d += "<div class=\"day\"><div class=\"n\">" + name + "</div><div class=\"i\">" + icon(y.code) + "</div>" +
+      d += "<div class=\"day\"><div class=\"n\">" + name + "</div><div class=\"i\">" + icon(fixCode(y.code, y.rain_chance_pct)) + "</div>" +
            "<div class=\"p\">" + (y.rain_chance_pct === null || y.rain_chance_pct === undefined ? "" : y.rain_chance_pct + "%") + "</div>" +
            "<div class=\"tt\">" + r(y.max_c) + "° / <span class=\"dim\">" + r(y.min_c) + "°</span></div></div>";
     }
