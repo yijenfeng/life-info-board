@@ -126,6 +126,7 @@
   .hours { display: -webkit-flex; display: flex; text-align: center; }
   .hours > div { -webkit-flex: 1; flex: 1; font-size: 1.2rem; color: #9aa7b4; white-space: nowrap; overflow: hidden; }
   .hours .i { font-size: 2rem; margin: 0.2rem 0; }
+  .fogi { display: inline-block; vertical-align: -0.12em; }
   .hours .t { font-size: 1.6rem; color: #f2f5f8; }
   .hours .p { color: #6fb3ff; font-size: 1.1rem; min-height: 1.2em; }
 
@@ -242,7 +243,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v28";  // 改版時要同時改 version.json
+  var VERSION = "v29";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -256,13 +257,20 @@ window.onerror = function (msg, src, line) {
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
   // 只用舊版 iOS 也有的 emoji（iPad 2 / iOS 9 沒有 🌫 🌦 這些新圖示）
+  // 霧：iPad 2 的霧 emoji 是一塊方形，所以自己畫一朵雲加三條霧線，大小跟 emoji 一樣
+  var FOG = '<svg class="fogi" viewBox="0 0 64 64" width="1em" height="1em" aria-label="霧">' +
+    '<g fill="#dfe5ec"><circle cx="22" cy="26" r="11"/><circle cx="36" cy="20" r="14"/><circle cx="48" cy="29" r="9"/>' +
+    '<rect x="13" y="26" width="44" height="12" rx="6"/></g>' +
+    '<g fill="#f7f9fb"><circle cx="22" cy="24" r="9"/><circle cx="36" cy="18" r="12"/><circle cx="47" cy="27" r="7"/>' +
+    '<rect x="15" y="24" width="38" height="9" rx="4.5"/></g>' +
+    '<g stroke="#aab7c4" stroke-width="4.5" stroke-linecap="round"><line x1="10" y1="45" x2="54" y2="45"/>' +
+    '<line x1="16" y1="53" x2="48" y2="53"/><line x1="22" y1="61" x2="42" y2="61"/></g></svg>';
   function icon(c) {
     if (c === null || c === undefined) return "·";
     if (c === 0) return "☀️";
-    if (c === 1) return "🌤️";
-    if (c === 2) return "⛅";
+    if (c === 1 || c === 2) return "⛅";  // 🌤 是 iOS 9.1 以後才有，iPad 2 可能顯示不出來
     if (c === 3) return "☁️";
-    if (c === 45 || c === 48) return "🌫️";
+    if (c === 45 || c === 48) return FOG;
     if (c <= 48) return "☁️";
     if (c <= 67) return "☔";
     if (c <= 77) return "❄️";
