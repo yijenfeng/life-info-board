@@ -71,28 +71,31 @@ def fetch(config):
     hl = d["hourly"]
 
     # 每日的天氣代碼是「當天最嚴重的一小時」：清晨起霧一小時，整天就變成霧；
-    # 某一小時可能飄毛毛雨，整天就變成雨。所以另外算「白天 7–17 點最常出現的天氣」
-    # 當作圖示用的代碼；只有降雨機率 30% 以上、而且當天代碼是雨的時候，才保留雨。
-    by_date = {}
-    for t, code in zip(hl["time"], hl["weather_code"]):
-        if code is None or not (7 <= int(t[11:13]) <= 17):
-            continue
-        by_date.setdefault(t[:10], {})
-        by_date[t[:10]][code] = by_date[t[:10]].get(code, 0) + 1
+    # 某一小時可能飄毛毛雨，整天就變成雨。所以圖示另外用白天 7–17 點來判斷：
+    #   1. 當天代碼是雨、而且降雨機率 30% 以上 → 雨
+    #   2. 白天一半以上的小時起霧 → 霧
+    #   3. 其他看白天平均雲量：25% 以下晴、60% 以下晴時多雲、超過 60% 陰
+    day_hours = {}
+    for k, t in enumerate(hl["time"]):
+        if 7 <= int(t[11:13]) <= 17:
+            day_hours.setdefault(t[:10], []).append((hl["weather_code"][k], hl["cloud_cover"][k]))
     for day in daily:
-        counts = by_date.get(day["date"])
+        hrs = day_hours.get(day["date"]) or []
         code = day["code"]
         rainy = code is not None and (51 <= code <= 67 or 80 <= code <= 82 or code >= 95)
+        clouds = [cl for _, cl in hrs if cl is not None]
+        fog = sum(1 for c_, _ in hrs if c_ in (45, 48))
         if rainy and (day["rain_chance_pct"] or 0) >= 30:
             icon_code = code
-        elif counts:
-            icon_code = max(counts.items(), key=lambda kv: (kv[1], kv[0]))[0]
+        elif hrs and fog * 2 > len(hrs):
+            icon_code = 45
+        elif clouds:
+            avg = sum(clouds) / len(clouds)
+            icon_code = 0 if avg <= 25 else (2 if avg <= 60 else 3)
+            day["cloud_avg_pct"] = round(avg)
         else:
             icon_code = code
         day["icon_code"] = icon_code
-        # 對照用：當天每小時 [時, 天氣代碼, 降雨機率, 雲量%]
-        day["hours"] = [[int(t[11:13]), hl["weather_code"][k], hl["precipitation_probability"][k], hl["cloud_cover"][k]]
-                        for k, t in enumerate(hl["time"]) if t[:10] == day["date"]]
         day["icon_text"] = WMO_TEXT.get(icon_code, "未知")
 
     now_hour = (c.get("time") or "")[:13]

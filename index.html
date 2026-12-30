@@ -242,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v27";  // 改版時要同時改 version.json
+  var VERSION = "v28";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -259,7 +259,10 @@ window.onerror = function (msg, src, line) {
   function icon(c) {
     if (c === null || c === undefined) return "·";
     if (c === 0) return "☀️";
-    if (c <= 2) return "⛅";
+    if (c === 1) return "🌤️";
+    if (c === 2) return "⛅";
+    if (c === 3) return "☁️";
+    if (c === 45 || c === 48) return "🌫️";
     if (c <= 48) return "☁️";
     if (c <= 67) return "☔";
     if (c <= 77) return "❄️";
