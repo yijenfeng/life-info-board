@@ -242,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v26";  // 改版時要同時改 version.json
+  var VERSION = "v27";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -272,6 +272,7 @@ window.onerror = function (msg, src, line) {
   function rainy(c) { return (c >= 51 && c <= 67) || (c >= 80 && c <= 82) || c >= 95; }
   function fixCode(c, pct) {
     if (rainy(c) && pct !== null && pct !== undefined && pct < 30) return 3;
+    if (c !== null && c < 2 && pct >= 20) return 2;  // 有兩三成會下雨，就不畫大太陽，改晴時多雲
     return c;
   }
   function nightIcon(c) { return (c === 0 || c === 1) ? "🌙" : c === 2 ? "☁️" : icon(c); }  // 晚上不畫太陽
