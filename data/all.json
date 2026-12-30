@@ -1,16 +1,16 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-30T12:45:28+08:00",
+  "fetched_at": "2026-12-30T13:00:28+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2026-12-30T12:45",
-      "temp_c": 25.0,
-      "feels_like_c": 26.9,
-      "humidity_pct": 65,
+      "time": "2026-12-30T13:00",
+      "temp_c": 24.8,
+      "feels_like_c": 26.7,
+      "humidity_pct": 66,
       "precip_mm": 0.0,
-      "wind_kmh": 11.1,
+      "wind_kmh": 11.9,
       "wind_dir": "西北風",
       "is_day": true,
       "code": 0,
@@ -28,13 +28,6 @@
       "sunset": "2026-12-30T17:23"
     },
     "hourly": [
-      {
-        "time": "2026-12-30T12:00",
-        "temp_c": 25.2,
-        "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
-      },
       {
         "time": "2026-12-30T13:00",
         "temp_c": 24.8,
@@ -195,6 +188,13 @@
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
+      },
+      {
+        "time": "2026-12-31T12:00",
+        "temp_c": 24.4,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
       }
     ],
     "daily": [
@@ -277,26 +277,26 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-30T12:45:28+08:00"
+    "fetched_at": "2026-12-30T13:00:28+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2026-12-30T12:00",
+    "time": "2026-12-30T13:00",
     "aqi": 59,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 13.9,
+    "pm25": 15.8,
     "pm25_avg": null,
-    "pm10": 16.5,
-    "o3": 57,
+    "pm10": 19.4,
+    "o3": 62,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-30T12:45:28+08:00"
+    "fetched_at": "2026-12-30T13:00:28+08:00"
   },
   "phrases": {
     "date": "2026-12-30",
@@ -323,7 +323,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-30T12:45:28+08:00"
+    "fetched_at": "2026-12-30T13:00:28+08:00"
   },
   "almanac": {
     "date": "2026-12-30",
@@ -346,6 +346,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2026-12-30T12:45:28+08:00"
+    "fetched_at": "2026-12-30T13:00:28+08:00"
   }
 }
