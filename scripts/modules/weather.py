@@ -33,7 +33,7 @@ def fetch(config):
         "longitude": loc["longitude"],
         "timezone": loc.get("timezone", "Asia/Taipei"),
         "current": "temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,weather_code,wind_speed_10m,wind_direction_10m,is_day",
-        "hourly": "temperature_2m,precipitation_probability,weather_code",
+        "hourly": "temperature_2m,precipitation_probability,weather_code,cloud_cover",
         "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max",
         "forecast_days": days,
     })
@@ -90,6 +90,9 @@ def fetch(config):
         else:
             icon_code = code
         day["icon_code"] = icon_code
+        # 對照用：當天每小時 [時, 天氣代碼, 降雨機率, 雲量%]
+        day["hours"] = [[int(t[11:13]), hl["weather_code"][k], hl["precipitation_probability"][k], hl["cloud_cover"][k]]
+                        for k, t in enumerate(hl["time"]) if t[:10] == day["date"]]
         day["icon_text"] = WMO_TEXT.get(icon_code, "未知")
 
     now_hour = (c.get("time") or "")[:13]
