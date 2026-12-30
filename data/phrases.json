@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "en": [
     {
-      "text": "I'm traveling solo.",
-      "zh": "我一個人旅行。"
+      "text": "My sister is getting married.",
+      "zh": "我姊姊要結婚了。"
     },
     {
-      "text": "Unplug it when you're done.",
-      "zh": "用完把插頭拔掉。"
+      "text": "What homework do we have today?",
+      "zh": "今天有什麼作業？"
     }
   ],
   "ja": [
     {
-      "text": "リードをつけてね。",
-      "kana": "りーどをつけてね",
-      "zh": "要繫牽繩喔。"
+      "text": "持病があります。",
+      "kana": "じびょうがあります",
+      "zh": "我有慢性病。"
     },
     {
-      "text": "先に始めていてください。",
-      "kana": "さきにはじめていてください",
-      "zh": "請你們先開始。"
+      "text": "喉が渇きました。",
+      "kana": "のどがかわきました",
+      "zh": "口好渴。"
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-30T00:00:16+08:00"
+  "fetched_at": "2026-12-31T01:09:22+08:00"
 }

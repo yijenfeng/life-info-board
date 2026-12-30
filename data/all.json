@@ -1,137 +1,102 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-30T20:23:37+08:00",
+  "fetched_at": "2026-12-31T01:09:22+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2026-12-30T20:15",
-      "temp_c": 17.1,
-      "feels_like_c": 18.2,
-      "humidity_pct": 96,
+      "time": "2026-12-31T01:00",
+      "temp_c": 15.0,
+      "feels_like_c": 16.1,
+      "humidity_pct": 100,
       "precip_mm": 0.0,
-      "wind_kmh": 7.9,
+      "wind_kmh": 3.8,
       "wind_dir": "北風",
       "is_day": false,
-      "code": 0,
-      "text": "晴"
+      "code": 45,
+      "text": "霧"
     },
     "today": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "code": 45,
       "text": "霧",
-      "max_c": 25.2,
-      "min_c": 14.8,
+      "max_c": 25.5,
+      "min_c": 14.3,
       "rain_chance_pct": 0,
-      "uv_max": 5.55,
-      "sunrise": "2026-12-30T06:39",
-      "sunset": "2026-12-30T17:23",
-      "cloud_avg_pct": 19,
+      "uv_max": 5.6,
+      "sunrise": "2026-12-31T06:39",
+      "sunset": "2026-12-31T17:23",
+      "cloud_avg_pct": 20,
       "icon_code": 0,
       "icon_text": "晴"
     },
     "hourly": [
       {
-        "time": "2026-12-30T20:00",
-        "temp_c": 17.4,
-        "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
-      },
-      {
-        "time": "2026-12-30T21:00",
-        "temp_c": 16.4,
-        "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
-      },
-      {
-        "time": "2026-12-30T22:00",
-        "temp_c": 15.8,
-        "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
-      },
-      {
-        "time": "2026-12-30T23:00",
-        "temp_c": 15.3,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T00:00",
-        "temp_c": 14.8,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
         "time": "2026-12-31T01:00",
-        "temp_c": 14.3,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T02:00",
-        "temp_c": 13.9,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T03:00",
-        "temp_c": 13.7,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T04:00",
-        "temp_c": 13.8,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T05:00",
-        "temp_c": 13.9,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T06:00",
-        "temp_c": 14.0,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T07:00",
-        "temp_c": 13.8,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
-      {
-        "time": "2026-12-31T08:00",
         "temp_c": 15.0,
         "rain_chance_pct": 0,
         "code": 45,
         "text": "霧"
       },
       {
+        "time": "2026-12-31T02:00",
+        "temp_c": 14.9,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
+        "time": "2026-12-31T03:00",
+        "temp_c": 14.6,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
+        "time": "2026-12-31T04:00",
+        "temp_c": 14.5,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
+        "time": "2026-12-31T05:00",
+        "temp_c": 14.4,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
+        "time": "2026-12-31T06:00",
+        "temp_c": 14.3,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
+        "time": "2026-12-31T07:00",
+        "temp_c": 14.4,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
+        "time": "2026-12-31T08:00",
+        "temp_c": 15.5,
+        "rain_chance_pct": 0,
+        "code": 45,
+        "text": "霧"
+      },
+      {
         "time": "2026-12-31T09:00",
-        "temp_c": 17.7,
+        "temp_c": 17.6,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-31T10:00",
-        "temp_c": 21.5,
+        "temp_c": 21.3,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
@@ -166,35 +131,70 @@
       },
       {
         "time": "2026-12-31T15:00",
-        "temp_c": 24.2,
+        "temp_c": 24.1,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-31T16:00",
-        "temp_c": 23.0,
+        "temp_c": 23.1,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-31T17:00",
-        "temp_c": 21.6,
+        "temp_c": 21.7,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-31T18:00",
-        "temp_c": 20.1,
+        "temp_c": 20.3,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
       },
       {
         "time": "2026-12-31T19:00",
-        "temp_c": 19.4,
+        "temp_c": 19.5,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
+      },
+      {
+        "time": "2026-12-31T20:00",
+        "temp_c": 18.6,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
+      },
+      {
+        "time": "2026-12-31T21:00",
+        "temp_c": 17.9,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
+      },
+      {
+        "time": "2026-12-31T22:00",
+        "temp_c": 17.5,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
+      },
+      {
+        "time": "2026-12-31T23:00",
+        "temp_c": 17.5,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
+      },
+      {
+        "time": "2027-01-01T00:00",
+        "temp_c": 17.4,
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
@@ -202,25 +202,11 @@
     ],
     "daily": [
       {
-        "date": "2026-12-30",
-        "code": 45,
-        "text": "霧",
-        "max_c": 25.2,
-        "min_c": 14.8,
-        "rain_chance_pct": 0,
-        "uv_max": 5.55,
-        "sunrise": "2026-12-30T06:39",
-        "sunset": "2026-12-30T17:23",
-        "cloud_avg_pct": 19,
-        "icon_code": 0,
-        "icon_text": "晴"
-      },
-      {
         "date": "2026-12-31",
         "code": 45,
         "text": "霧",
         "max_c": 25.5,
-        "min_c": 13.7,
+        "min_c": 14.3,
         "rain_chance_pct": 0,
         "uv_max": 5.6,
         "sunrise": "2026-12-31T06:39",
@@ -233,8 +219,8 @@
         "date": "2027-01-01",
         "code": 3,
         "text": "陰",
-        "max_c": 21.1,
-        "min_c": 13.2,
+        "max_c": 21.0,
+        "min_c": 13.1,
         "rain_chance_pct": 0,
         "uv_max": 2.7,
         "sunrise": "2027-01-01T06:40",
@@ -245,11 +231,11 @@
       },
       {
         "date": "2027-01-02",
-        "code": 51,
-        "text": "毛毛雨",
-        "max_c": 21.4,
-        "min_c": 12.3,
-        "rain_chance_pct": 2,
+        "code": 3,
+        "text": "陰",
+        "max_c": 21.3,
+        "min_c": 12.1,
+        "rain_chance_pct": 4,
         "uv_max": 5.6,
         "sunrise": "2027-01-02T06:40",
         "sunset": "2027-01-02T17:25",
@@ -262,7 +248,7 @@
         "code": 1,
         "text": "大致晴朗",
         "max_c": 22.6,
-        "min_c": 10.3,
+        "min_c": 9.8,
         "rain_chance_pct": 0,
         "uv_max": 5.55,
         "sunrise": "2027-01-03T06:40",
@@ -275,9 +261,9 @@
         "date": "2027-01-04",
         "code": 3,
         "text": "陰",
-        "max_c": 23.8,
-        "min_c": 11.2,
-        "rain_chance_pct": 11,
+        "max_c": 24.0,
+        "min_c": 10.5,
+        "rain_chance_pct": 10,
         "uv_max": 5.6,
         "sunrise": "2027-01-04T06:40",
         "sunset": "2027-01-04T17:26",
@@ -287,76 +273,89 @@
       },
       {
         "date": "2027-01-05",
-        "code": 3,
-        "text": "陰",
-        "max_c": 24.9,
+        "code": 51,
+        "text": "毛毛雨",
+        "max_c": 24.6,
         "min_c": 14.7,
-        "rain_chance_pct": 29,
+        "rain_chance_pct": 31,
         "uv_max": 5.7,
         "sunrise": "2027-01-05T06:41",
         "sunset": "2027-01-05T17:27",
-        "cloud_avg_pct": 28,
-        "icon_code": 2,
-        "icon_text": "局部多雲"
+        "icon_code": 51,
+        "icon_text": "毛毛雨"
+      },
+      {
+        "date": "2027-01-06",
+        "code": 51,
+        "text": "毛毛雨",
+        "max_c": 20.2,
+        "min_c": 12.0,
+        "rain_chance_pct": 28,
+        "uv_max": 5.75,
+        "sunrise": "2027-01-06T06:41",
+        "sunset": "2027-01-06T17:27",
+        "cloud_avg_pct": 82,
+        "icon_code": 3,
+        "icon_text": "陰"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-30T20:23:37+08:00"
+    "fetched_at": "2026-12-31T01:09:22+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2026-12-30T20:00",
-    "aqi": 62,
+    "time": "2026-12-31T01:00",
+    "aqi": 66,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 25.5,
+    "pm25": 21.2,
     "pm25_avg": null,
-    "pm10": 28.8,
+    "pm10": 22.5,
     "o3": 2,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-30T20:23:37+08:00"
+    "fetched_at": "2026-12-31T01:09:22+08:00"
   },
   "phrases": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "en": [
       {
-        "text": "I'm traveling solo.",
-        "zh": "我一個人旅行。"
+        "text": "My sister is getting married.",
+        "zh": "我姊姊要結婚了。"
       },
       {
-        "text": "Unplug it when you're done.",
-        "zh": "用完把插頭拔掉。"
+        "text": "What homework do we have today?",
+        "zh": "今天有什麼作業？"
       }
     ],
     "ja": [
       {
-        "text": "リードをつけてね。",
-        "kana": "りーどをつけてね",
-        "zh": "要繫牽繩喔。"
+        "text": "持病があります。",
+        "kana": "じびょうがあります",
+        "zh": "我有慢性病。"
       },
       {
-        "text": "先に始めていてください。",
-        "kana": "さきにはじめていてください",
-        "zh": "請你們先開始。"
+        "text": "喉が渇きました。",
+        "kana": "のどがかわきました",
+        "zh": "口好渴。"
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-30T20:23:37+08:00"
+    "fetched_at": "2026-12-31T01:09:22+08:00"
   },
   "almanac": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "lunar": {
       "year": "丙午年",
       "zodiac": "馬",
       "month": "十一月",
-      "day": "廿二",
-      "text": "十一月廿二"
+      "day": "廿三",
+      "text": "十一月廿三"
     },
     "term_today": null,
     "term_prev": {
@@ -370,6 +369,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2026-12-30T20:23:37+08:00"
+    "fetched_at": "2026-12-31T01:09:22+08:00"
   }
 }
