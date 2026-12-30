@@ -245,7 +245,7 @@
       "text": "晴",
       "max_c": 22.9,
       "min_c": 9.7,
-      "rain_chance_pct": 0,
+      "rain_chance_pct": 2,
       "uv_max": 5.6,
       "sunrise": "2027-01-03T06:40",
       "sunset": "2027-01-03T17:25"
@@ -256,7 +256,7 @@
       "text": "陰",
       "max_c": 24.6,
       "min_c": 11.0,
-      "rain_chance_pct": 6,
+      "rain_chance_pct": 12,
       "uv_max": 5.6,
       "sunrise": "2027-01-04T06:40",
       "sunset": "2027-01-04T17:26"
@@ -274,5 +274,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-30T10:45:25+08:00"
+  "fetched_at": "2026-12-30T10:58:25+08:00"
 }
