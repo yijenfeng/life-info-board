@@ -7,7 +7,7 @@
     "feels_like_c": 15.3,
     "humidity_pct": 100,
     "precip_mm": 0.0,
-    "wind_kmh": 5.8,
+    "wind_kmh": 5.9,
     "wind_dir": "北風",
     "is_day": false,
     "code": 45,
@@ -270,7 +270,7 @@
     },
     {
       "date": "2027-01-05",
-      "code": 51,
+      "code": 53,
       "text": "毛毛雨",
       "max_c": 24.6,
       "min_c": 14.7,
@@ -278,12 +278,12 @@
       "uv_max": 5.7,
       "sunrise": "2027-01-05T06:41",
       "sunset": "2027-01-05T17:27",
-      "icon_code": 51,
+      "icon_code": 53,
       "icon_text": "毛毛雨"
     },
     {
       "date": "2027-01-06",
-      "code": 51,
+      "code": 53,
       "text": "毛毛雨",
       "max_c": 20.2,
       "min_c": 12.0,
@@ -297,5 +297,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T02:52:22+08:00"
+  "fetched_at": "2026-12-31T02:53:22+08:00"
 }
