@@ -242,7 +242,7 @@ window.onerror = function (msg, src, line) {
 <script>
 (function () {
   "use strict";
-  var VERSION = "v25";  // 改版時要同時改 version.json
+  var VERSION = "v26";  // 改版時要同時改 version.json
   var DATA_URL = "data/all.json";
   var REFRESH_MS = 60 * 1000;
   var WD = "日一二三四五六";
@@ -338,7 +338,7 @@ window.onerror = function (msg, src, line) {
       var y = days[j], parts = y.date.split("-");
       var dt = new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2]));
       var name = j === 0 ? "今天" : (j === 1 ? "明天" : "週" + WD.charAt(dt.getUTCDay()));
-      d += "<div class=\"day\"><div class=\"n\">" + name + "</div><div class=\"i\">" + icon(fixCode(y.code, y.rain_chance_pct)) + "</div>" +
+      d += "<div class=\"day\"><div class=\"n\">" + name + "</div><div class=\"i\">" + icon(fixCode(y.icon_code !== undefined && y.icon_code !== null ? y.icon_code : y.code, y.rain_chance_pct)) + "</div>" +
            "<div class=\"p\">" + (y.rain_chance_pct === null || y.rain_chance_pct === undefined ? "" : y.rain_chance_pct + "%") + "</div>" +
            "<div class=\"tt\">" + r(y.max_c) + "° / <span class=\"dim\">" + r(y.min_c) + "°</span></div></div>";
     }
