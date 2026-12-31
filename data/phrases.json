@@ -1,27 +1,26 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "en": [
     {
-      "text": "My sister is getting married.",
-      "zh": "我姊姊要結婚了。"
+      "text": "I'm a little tired.",
+      "zh": "我有點累。"
     },
     {
-      "text": "What homework do we have today?",
-      "zh": "今天有什麼作業？"
+      "text": "Do you have change for a thousand?",
+      "zh": "一千元找得開嗎？"
     }
   ],
   "ja": [
     {
-      "text": "持病があります。",
-      "kana": "じびょうがあります",
-      "zh": "我有慢性病。"
+      "text": "ちょっと緊張しています。",
+      "kana": "ちょっときんちょうしています",
+      "zh": "我有點緊張。"
     },
     {
-      "text": "喉が渇きました。",
-      "kana": "のどがかわきました",
-      "zh": "口好渴。"
+      "text": "それはどうかな。",
+      "zh": "那可不一定喔。"
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T01:09:22+08:00"
+  "fetched_at": "2027-01-01T00:00:04+08:00"
 }
