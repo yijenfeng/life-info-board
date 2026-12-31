@@ -4,8 +4,8 @@
   "current": {
     "time": "2027-01-01T02:45",
     "temp_c": 17.8,
-    "feels_like_c": 17.7,
-    "humidity_pct": 88,
+    "feels_like_c": 17.8,
+    "humidity_pct": 89,
     "precip_mm": 0.0,
     "wind_kmh": 14.4,
     "wind_dir": "北風",
@@ -298,5 +298,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2027-01-01T02:45:06+08:00"
+  "fetched_at": "2027-01-01T02:50:06+08:00"
 }
