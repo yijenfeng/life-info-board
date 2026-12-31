@@ -7,7 +7,7 @@
     "feels_like_c": 26.3,
     "humidity_pct": 45,
     "precip_mm": 0.0,
-    "wind_kmh": 14.8,
+    "wind_kmh": 14.6,
     "wind_dir": "西北風",
     "is_day": true,
     "code": 0,
@@ -296,5 +296,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T14:52:23+08:00"
+  "fetched_at": "2026-12-31T14:53:23+08:00"
 }
