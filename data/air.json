@@ -4,16 +4,16 @@
   "county": null,
   "distance_km": null,
   "time": "2027-01-01T05:00",
-  "aqi": 60,
+  "aqi": 61,
   "level": "普通",
   "color": "yellow",
   "main_pollutant": null,
-  "pm25": 17.3,
+  "pm25": 16.2,
   "pm25_avg": null,
-  "pm10": 17.8,
+  "pm10": 16.8,
   "o3": 34,
   "estimated": true,
   "location": "臺南市麻豆區",
   "ok": true,
-  "fetched_at": "2027-01-01T05:00:07+08:00"
+  "fetched_at": "2027-01-01T05:53:37+08:00"
 }
