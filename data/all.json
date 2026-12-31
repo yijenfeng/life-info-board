@@ -1,14 +1,14 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2026-12-31T08:45:02+08:00",
+  "fetched_at": "2026-12-31T09:00:04+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2026-12-31T08:45",
-      "temp_c": 17.1,
-      "feels_like_c": 18.5,
-      "humidity_pct": 92,
+      "time": "2026-12-31T09:00",
+      "temp_c": 18.0,
+      "feels_like_c": 19.4,
+      "humidity_pct": 88,
       "precip_mm": 0.0,
       "wind_kmh": 4.8,
       "wind_dir": "北風",
@@ -31,13 +31,6 @@
       "icon_text": "晴"
     },
     "hourly": [
-      {
-        "time": "2026-12-31T08:00",
-        "temp_c": 15.1,
-        "rain_chance_pct": 0,
-        "code": 45,
-        "text": "霧"
-      },
       {
         "time": "2026-12-31T09:00",
         "temp_c": 18.0,
@@ -198,6 +191,13 @@
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
+      },
+      {
+        "time": "2027-01-01T08:00",
+        "temp_c": 15.6,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
       }
     ],
     "daily": [
@@ -299,26 +299,26 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-31T08:45:02+08:00"
+    "fetched_at": "2026-12-31T09:00:04+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2026-12-31T08:00",
+    "time": "2026-12-31T09:00",
     "aqi": 66,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 16,
+    "pm25": 10,
     "pm25_avg": null,
-    "pm10": 17.8,
-    "o3": 18,
+    "pm10": 11.8,
+    "o3": 37,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2026-12-31T08:45:02+08:00"
+    "fetched_at": "2026-12-31T09:00:04+08:00"
   },
   "phrases": {
     "date": "2026-12-31",
@@ -345,7 +345,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2026-12-31T08:45:02+08:00"
+    "fetched_at": "2026-12-31T09:00:04+08:00"
   },
   "almanac": {
     "date": "2026-12-31",
@@ -368,6 +368,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2026-12-31T08:45:02+08:00"
+    "fetched_at": "2026-12-31T09:00:04+08:00"
   }
 }
