@@ -219,7 +219,7 @@
       "max_c": 20.6,
       "min_c": 13.2,
       "rain_chance_pct": 0,
-      "uv_max": 2.9,
+      "uv_max": 2.85,
       "sunrise": "2027-01-01T06:40",
       "sunset": "2027-01-01T17:24",
       "cloud_avg_pct": 55,
@@ -233,7 +233,7 @@
       "max_c": 19.5,
       "min_c": 12.1,
       "rain_chance_pct": 4,
-      "uv_max": 5.35,
+      "uv_max": 4.35,
       "sunrise": "2027-01-02T06:40",
       "sunset": "2027-01-02T17:25",
       "cloud_avg_pct": 95,
@@ -275,7 +275,7 @@
       "max_c": 23.8,
       "min_c": 14.8,
       "rain_chance_pct": 29,
-      "uv_max": 5.7,
+      "uv_max": 5.65,
       "sunrise": "2027-01-05T06:41",
       "sunset": "2027-01-05T17:27",
       "cloud_avg_pct": 88,
@@ -289,7 +289,7 @@
       "max_c": 20.4,
       "min_c": 12.2,
       "rain_chance_pct": 28,
-      "uv_max": 5.75,
+      "uv_max": 5.65,
       "sunrise": "2027-01-06T06:41",
       "sunset": "2027-01-06T17:27",
       "cloud_avg_pct": 77,
@@ -298,5 +298,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T19:15:45+08:00"
+  "fetched_at": "2026-12-31T19:28:44+08:00"
 }
