@@ -23,9 +23,9 @@
     "uv_max": 5.6,
     "sunrise": "2026-12-31T06:39",
     "sunset": "2026-12-31T17:23",
-    "cloud_avg_pct": 19,
-    "icon_code": 0,
-    "icon_text": "晴"
+    "cloud_avg_pct": 28,
+    "icon_code": 2,
+    "icon_text": "局部多雲"
   },
   "hourly": [
     {
@@ -179,22 +179,22 @@
       "time": "2027-01-01T11:00",
       "temp_c": 20.1,
       "rain_chance_pct": 0,
-      "code": 0,
-      "text": "晴"
+      "code": 3,
+      "text": "陰"
     },
     {
       "time": "2027-01-01T12:00",
       "temp_c": 21.0,
       "rain_chance_pct": 0,
-      "code": 0,
-      "text": "晴"
+      "code": 3,
+      "text": "陰"
     },
     {
       "time": "2027-01-01T13:00",
       "temp_c": 21.2,
       "rain_chance_pct": 0,
-      "code": 1,
-      "text": "大致晴朗"
+      "code": 2,
+      "text": "局部多雲"
     }
   ],
   "daily": [
@@ -208,9 +208,9 @@
       "uv_max": 5.6,
       "sunrise": "2026-12-31T06:39",
       "sunset": "2026-12-31T17:23",
-      "cloud_avg_pct": 19,
-      "icon_code": 0,
-      "icon_text": "晴"
+      "cloud_avg_pct": 28,
+      "icon_code": 2,
+      "icon_text": "局部多雲"
     },
     {
       "date": "2027-01-01",
@@ -222,7 +222,7 @@
       "uv_max": 2.9,
       "sunrise": "2027-01-01T06:40",
       "sunset": "2027-01-01T17:24",
-      "cloud_avg_pct": 33,
+      "cloud_avg_pct": 55,
       "icon_code": 2,
       "icon_text": "局部多雲"
     },
@@ -236,7 +236,7 @@
       "uv_max": 5.35,
       "sunrise": "2027-01-02T06:40",
       "sunset": "2027-01-02T17:25",
-      "cloud_avg_pct": 89,
+      "cloud_avg_pct": 95,
       "icon_code": 3,
       "icon_text": "陰"
     },
@@ -250,7 +250,7 @@
       "uv_max": 5.6,
       "sunrise": "2027-01-03T06:40",
       "sunset": "2027-01-03T17:25",
-      "cloud_avg_pct": 4,
+      "cloud_avg_pct": 2,
       "icon_code": 0,
       "icon_text": "晴"
     },
@@ -264,7 +264,7 @@
       "uv_max": 5.6,
       "sunrise": "2027-01-04T06:40",
       "sunset": "2027-01-04T17:26",
-      "cloud_avg_pct": 6,
+      "cloud_avg_pct": 14,
       "icon_code": 0,
       "icon_text": "晴"
     },
@@ -296,5 +296,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T14:45:23+08:00"
+  "fetched_at": "2026-12-31T14:51:23+08:00"
 }
