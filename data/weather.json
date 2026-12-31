@@ -3,9 +3,9 @@
   "source": "Open-Meteo",
   "current": {
     "time": "2026-12-31T14:45",
-    "temp_c": 25.8,
-    "feels_like_c": 25.0,
-    "humidity_pct": 49,
+    "temp_c": 27.1,
+    "feels_like_c": 26.3,
+    "humidity_pct": 45,
     "precip_mm": 0.0,
     "wind_kmh": 14.8,
     "wind_dir": "西北風",
@@ -30,105 +30,105 @@
   "hourly": [
     {
       "time": "2026-12-31T14:00",
-      "temp_c": 26.1,
+      "temp_c": 27.4,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T15:00",
-      "temp_c": 25.6,
+      "temp_c": 26.9,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T16:00",
-      "temp_c": 24.3,
+      "temp_c": 25.8,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T17:00",
-      "temp_c": 22.7,
+      "temp_c": 23.8,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T18:00",
-      "temp_c": 21.3,
+      "temp_c": 22.3,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T19:00",
-      "temp_c": 20.5,
+      "temp_c": 21.6,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T20:00",
-      "temp_c": 19.8,
+      "temp_c": 20.6,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T21:00",
-      "temp_c": 19.3,
+      "temp_c": 20.0,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T22:00",
-      "temp_c": 18.9,
+      "temp_c": 19.7,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2026-12-31T23:00",
-      "temp_c": 18.5,
+      "temp_c": 19.4,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T00:00",
-      "temp_c": 18.4,
+      "temp_c": 19.1,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T01:00",
-      "temp_c": 18.1,
+      "temp_c": 18.7,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T02:00",
-      "temp_c": 17.7,
+      "temp_c": 18.0,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T03:00",
-      "temp_c": 17.3,
+      "temp_c": 17.6,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T04:00",
-      "temp_c": 17.0,
+      "temp_c": 17.2,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
@@ -142,35 +142,35 @@
     },
     {
       "time": "2027-01-01T06:00",
-      "temp_c": 16.1,
+      "temp_c": 15.8,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T07:00",
-      "temp_c": 15.4,
+      "temp_c": 15.3,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T08:00",
-      "temp_c": 15.7,
+      "temp_c": 15.4,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T09:00",
-      "temp_c": 16.7,
+      "temp_c": 16.5,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
     },
     {
       "time": "2027-01-01T10:00",
-      "temp_c": 18.5,
+      "temp_c": 18.4,
       "rain_chance_pct": 0,
       "code": 0,
       "text": "晴"
@@ -184,14 +184,14 @@
     },
     {
       "time": "2027-01-01T12:00",
-      "temp_c": 21.0,
+      "temp_c": 20.6,
       "rain_chance_pct": 0,
       "code": 3,
       "text": "陰"
     },
     {
       "time": "2027-01-01T13:00",
-      "temp_c": 21.2,
+      "temp_c": 19.9,
       "rain_chance_pct": 0,
       "code": 2,
       "text": "局部多雲"
@@ -296,5 +296,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2026-12-31T14:51:23+08:00"
+  "fetched_at": "2026-12-31T14:52:23+08:00"
 }
