@@ -299,6 +299,6 @@
   ],
   "ok": false,
   "fetched_at": "2027-01-01T08:18:40+08:00",
-  "error": "TimeoutError: The read operation timed out",
-  "failed_at": "2027-01-01T08:19:41+08:00"
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "failed_at": "2027-01-01T08:22:40+08:00"
 }
