@@ -297,6 +297,8 @@
       "icon_text": "局部多雲"
     }
   ],
-  "ok": true,
-  "fetched_at": "2027-01-01T10:45:40+08:00"
+  "ok": false,
+  "fetched_at": "2027-01-01T10:45:40+08:00",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "failed_at": "2027-01-01T10:46:40+08:00"
 }
