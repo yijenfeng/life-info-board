@@ -1,16 +1,16 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-01T08:30:40+08:00",
+  "fetched_at": "2027-01-01T08:45:40+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2027-01-01T08:30",
-      "temp_c": 15.9,
-      "feels_like_c": 12.6,
-      "humidity_pct": 61,
+      "time": "2027-01-01T08:45",
+      "temp_c": 16.2,
+      "feels_like_c": 13.1,
+      "humidity_pct": 60,
       "precip_mm": 0.0,
-      "wind_kmh": 19.6,
+      "wind_kmh": 19.1,
       "wind_dir": "北風",
       "is_day": true,
       "code": 0,
@@ -301,7 +301,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-01T08:30:40+08:00"
+    "fetched_at": "2027-01-01T08:45:40+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
@@ -320,7 +320,7 @@
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-01T08:30:40+08:00"
+    "fetched_at": "2027-01-01T08:45:40+08:00"
   },
   "phrases": {
     "date": "2027-01-01",
@@ -346,7 +346,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-01T08:30:40+08:00"
+    "fetched_at": "2027-01-01T08:45:40+08:00"
   },
   "almanac": {
     "date": "2027-01-01",
@@ -369,6 +369,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-01T08:30:40+08:00"
+    "fetched_at": "2027-01-01T08:45:40+08:00"
   }
 }
