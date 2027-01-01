@@ -297,6 +297,8 @@
       "icon_text": "局部多雲"
     }
   ],
-  "ok": true,
-  "fetched_at": "2027-01-01T08:18:40+08:00"
+  "ok": false,
+  "fetched_at": "2027-01-01T08:18:40+08:00",
+  "error": "TimeoutError: The read operation timed out",
+  "failed_at": "2027-01-01T08:19:41+08:00"
 }
