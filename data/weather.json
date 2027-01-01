@@ -2,16 +2,16 @@
   "location": "臺南市麻豆區",
   "source": "Open-Meteo",
   "current": {
-    "time": "2027-01-02T05:00",
+    "time": "2027-01-02T05:15",
     "temp_c": 13.5,
     "feels_like_c": 12.0,
     "humidity_pct": 79,
-    "precip_mm": 0.03,
-    "wind_kmh": 10.4,
+    "precip_mm": 0.0,
+    "wind_kmh": 10.2,
     "wind_dir": "北風",
     "is_day": false,
-    "code": 51,
-    "text": "毛毛雨"
+    "code": 3,
+    "text": "陰"
   },
   "today": {
     "date": "2027-01-02",
@@ -298,5 +298,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2027-01-02T05:00:38+08:00"
+  "fetched_at": "2027-01-02T05:15:38+08:00"
 }
