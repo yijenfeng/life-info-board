@@ -1,16 +1,16 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-01T21:45:09+08:00",
+  "fetched_at": "2027-01-01T22:00:09+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2027-01-01T21:45",
-      "temp_c": 14.2,
+      "time": "2027-01-01T22:00",
+      "temp_c": 14.1,
       "feels_like_c": 11.7,
       "humidity_pct": 62,
       "precip_mm": 0.0,
-      "wind_kmh": 11.7,
+      "wind_kmh": 11.2,
       "wind_dir": "北風",
       "is_day": false,
       "code": 3,
@@ -31,13 +31,6 @@
       "icon_text": "晴"
     },
     "hourly": [
-      {
-        "time": "2027-01-01T21:00",
-        "temp_c": 14.6,
-        "rain_chance_pct": 0,
-        "code": 3,
-        "text": "陰"
-      },
       {
         "time": "2027-01-01T22:00",
         "temp_c": 14.1,
@@ -198,6 +191,13 @@
         "rain_chance_pct": 0,
         "code": 1,
         "text": "大致晴朗"
+      },
+      {
+        "time": "2027-01-02T21:00",
+        "temp_c": 13.5,
+        "rain_chance_pct": 0,
+        "code": 2,
+        "text": "局部多雲"
       }
     ],
     "daily": [
@@ -301,26 +301,26 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-01T21:45:09+08:00"
+    "fetched_at": "2027-01-01T22:00:09+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2027-01-01T21:00",
+    "time": "2027-01-01T22:00",
     "aqi": 68,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 23.4,
+    "pm25": 23.2,
     "pm25_avg": null,
-    "pm10": 27.3,
-    "o3": 5,
+    "pm10": 27.4,
+    "o3": 9,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-01T21:45:09+08:00"
+    "fetched_at": "2027-01-01T22:00:09+08:00"
   },
   "phrases": {
     "date": "2027-01-01",
@@ -346,7 +346,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-01T21:45:09+08:00"
+    "fetched_at": "2027-01-01T22:00:09+08:00"
   },
   "almanac": {
     "date": "2027-01-01",
@@ -369,6 +369,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-01T21:45:09+08:00"
+    "fetched_at": "2027-01-01T22:00:09+08:00"
   }
 }
