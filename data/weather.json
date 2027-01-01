@@ -4,8 +4,8 @@
   "current": {
     "time": "2027-01-02T02:45",
     "temp_c": 13.3,
-    "feels_like_c": 11.1,
-    "humidity_pct": 70,
+    "feels_like_c": 11.2,
+    "humidity_pct": 72,
     "precip_mm": 0.0,
     "wind_kmh": 11.4,
     "wind_dir": "西北風",
@@ -23,7 +23,7 @@
     "uv_max": 5.45,
     "sunrise": "2027-01-02T06:40",
     "sunset": "2027-01-02T17:25",
-    "cloud_avg_pct": 97,
+    "cloud_avg_pct": 91,
     "icon_code": 3,
     "icon_text": "陰"
   },
@@ -32,8 +32,8 @@
       "time": "2027-01-02T02:00",
       "temp_c": 13.2,
       "rain_chance_pct": 2,
-      "code": 0,
-      "text": "晴"
+      "code": 3,
+      "text": "陰"
     },
     {
       "time": "2027-01-02T03:00",
@@ -81,15 +81,15 @@
       "time": "2027-01-02T09:00",
       "temp_c": 15.1,
       "rain_chance_pct": 2,
-      "code": 3,
-      "text": "陰"
+      "code": 2,
+      "text": "局部多雲"
     },
     {
       "time": "2027-01-02T10:00",
       "temp_c": 16.5,
       "rain_chance_pct": 2,
-      "code": 3,
-      "text": "陰"
+      "code": 2,
+      "text": "局部多雲"
     },
     {
       "time": "2027-01-02T11:00",
@@ -151,8 +151,8 @@
       "time": "2027-01-02T19:00",
       "temp_c": 14.8,
       "rain_chance_pct": 0,
-      "code": 1,
-      "text": "大致晴朗"
+      "code": 0,
+      "text": "晴"
     },
     {
       "time": "2027-01-02T20:00",
@@ -165,8 +165,8 @@
       "time": "2027-01-02T21:00",
       "temp_c": 13.5,
       "rain_chance_pct": 0,
-      "code": 2,
-      "text": "局部多雲"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2027-01-02T22:00",
@@ -186,8 +186,8 @@
       "time": "2027-01-03T00:00",
       "temp_c": 11.8,
       "rain_chance_pct": 0,
-      "code": 2,
-      "text": "局部多雲"
+      "code": 1,
+      "text": "大致晴朗"
     },
     {
       "time": "2027-01-03T01:00",
@@ -208,21 +208,21 @@
       "uv_max": 5.45,
       "sunrise": "2027-01-02T06:40",
       "sunset": "2027-01-02T17:25",
-      "cloud_avg_pct": 97,
+      "cloud_avg_pct": 91,
       "icon_code": 3,
       "icon_text": "陰"
     },
     {
       "date": "2027-01-03",
-      "code": 2,
-      "text": "局部多雲",
+      "code": 1,
+      "text": "大致晴朗",
       "max_c": 21.8,
       "min_c": 9.5,
       "rain_chance_pct": 0,
       "uv_max": 5.6,
       "sunrise": "2027-01-03T06:40",
       "sunset": "2027-01-03T17:25",
-      "cloud_avg_pct": 3,
+      "cloud_avg_pct": 4,
       "icon_code": 0,
       "icon_text": "晴"
     },
@@ -236,7 +236,7 @@
       "uv_max": 4.1,
       "sunrise": "2027-01-04T06:40",
       "sunset": "2027-01-04T17:26",
-      "cloud_avg_pct": 17,
+      "cloud_avg_pct": 21,
       "icon_code": 0,
       "icon_text": "晴"
     },
@@ -256,29 +256,29 @@
     },
     {
       "date": "2027-01-06",
-      "code": 1,
-      "text": "大致晴朗",
+      "code": 0,
+      "text": "晴",
       "max_c": 24.0,
       "min_c": 12.9,
       "rain_chance_pct": 18,
       "uv_max": 5.65,
       "sunrise": "2027-01-06T06:41",
       "sunset": "2027-01-06T17:27",
-      "cloud_avg_pct": 12,
+      "cloud_avg_pct": 3,
       "icon_code": 0,
       "icon_text": "晴"
     },
     {
       "date": "2027-01-07",
-      "code": 2,
-      "text": "局部多雲",
+      "code": 1,
+      "text": "大致晴朗",
       "max_c": 18.6,
       "min_c": 8.9,
       "rain_chance_pct": 2,
       "uv_max": 2.3,
       "sunrise": "2027-01-07T06:41",
       "sunset": "2027-01-07T17:28",
-      "cloud_avg_pct": 27,
+      "cloud_avg_pct": 30,
       "icon_code": 2,
       "icon_text": "局部多雲"
     },
@@ -292,11 +292,11 @@
       "uv_max": 4.25,
       "sunrise": "2027-01-08T06:41",
       "sunset": "2027-01-08T17:29",
-      "cloud_avg_pct": 11,
+      "cloud_avg_pct": 5,
       "icon_code": 0,
       "icon_text": "晴"
     }
   ],
   "ok": true,
-  "fetched_at": "2027-01-02T02:45:22+08:00"
+  "fetched_at": "2027-01-02T02:50:22+08:00"
 }
