@@ -7,7 +7,7 @@
     "feels_like_c": 10.8,
     "humidity_pct": 67,
     "precip_mm": 0.0,
-    "wind_kmh": 12.2,
+    "wind_kmh": 12.4,
     "wind_dir": "北風",
     "is_day": false,
     "code": 3,
@@ -298,5 +298,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2027-01-01T21:15:09+08:00"
+  "fetched_at": "2027-01-01T21:16:09+08:00"
 }
