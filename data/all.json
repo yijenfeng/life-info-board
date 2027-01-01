@@ -1,14 +1,14 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-01T11:45:53+08:00",
+  "fetched_at": "2027-01-01T12:00:54+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2027-01-01T11:45",
-      "temp_c": 21.3,
-      "feels_like_c": 19.4,
-      "humidity_pct": 47,
+      "time": "2027-01-01T12:00",
+      "temp_c": 21.6,
+      "feels_like_c": 19.7,
+      "humidity_pct": 46,
       "precip_mm": 0.0,
       "wind_kmh": 15.9,
       "wind_dir": "北風",
@@ -31,13 +31,6 @@
       "icon_text": "局部多雲"
     },
     "hourly": [
-      {
-        "time": "2027-01-01T11:00",
-        "temp_c": 20.4,
-        "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
-      },
       {
         "time": "2027-01-01T12:00",
         "temp_c": 21.6,
@@ -198,6 +191,13 @@
         "rain_chance_pct": 6,
         "code": 3,
         "text": "陰"
+      },
+      {
+        "time": "2027-01-02T11:00",
+        "temp_c": 18.6,
+        "rain_chance_pct": 2,
+        "code": 3,
+        "text": "陰"
       }
     ],
     "daily": [
@@ -301,26 +301,26 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-01T11:45:53+08:00"
+    "fetched_at": "2027-01-01T12:00:54+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2027-01-01T11:00",
-    "aqi": 65,
+    "time": "2027-01-01T12:00",
+    "aqi": 66,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 17.7,
+    "pm25": 16.6,
     "pm25_avg": null,
-    "pm10": 20.9,
-    "o3": 56,
+    "pm10": 20,
+    "o3": 62,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-01T11:45:53+08:00"
+    "fetched_at": "2027-01-01T12:00:54+08:00"
   },
   "phrases": {
     "date": "2027-01-01",
@@ -346,7 +346,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-01T11:45:53+08:00"
+    "fetched_at": "2027-01-01T12:00:54+08:00"
   },
   "almanac": {
     "date": "2027-01-01",
@@ -369,6 +369,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-01T11:45:53+08:00"
+    "fetched_at": "2027-01-01T12:00:54+08:00"
   }
 }
