@@ -2,12 +2,12 @@
   "location": "臺南市麻豆區",
   "source": "Open-Meteo",
   "current": {
-    "time": "2027-01-01T10:45",
-    "temp_c": 19.9,
-    "feels_like_c": 17.6,
-    "humidity_pct": 50,
+    "time": "2027-01-01T11:00",
+    "temp_c": 20.4,
+    "feels_like_c": 18.2,
+    "humidity_pct": 49,
     "precip_mm": 0.0,
-    "wind_kmh": 16.1,
+    "wind_kmh": 15.9,
     "wind_dir": "北風",
     "is_day": true,
     "code": 0,
@@ -28,13 +28,6 @@
     "icon_text": "局部多雲"
   },
   "hourly": [
-    {
-      "time": "2027-01-01T10:00",
-      "temp_c": 18.5,
-      "rain_chance_pct": 0,
-      "code": 0,
-      "text": "晴"
-    },
     {
       "time": "2027-01-01T11:00",
       "temp_c": 20.4,
@@ -150,49 +143,56 @@
     {
       "time": "2027-01-02T03:00",
       "temp_c": 13.5,
-      "rain_chance_pct": 3,
+      "rain_chance_pct": 0,
       "code": 3,
       "text": "陰"
     },
     {
       "time": "2027-01-02T04:00",
       "temp_c": 13.0,
-      "rain_chance_pct": 6,
+      "rain_chance_pct": 0,
       "code": 51,
       "text": "毛毛雨"
     },
     {
       "time": "2027-01-02T05:00",
       "temp_c": 13.1,
-      "rain_chance_pct": 8,
+      "rain_chance_pct": 0,
       "code": 3,
       "text": "陰"
     },
     {
       "time": "2027-01-02T06:00",
       "temp_c": 13.0,
-      "rain_chance_pct": 7,
+      "rain_chance_pct": 4,
       "code": 3,
       "text": "陰"
     },
     {
       "time": "2027-01-02T07:00",
       "temp_c": 13.0,
-      "rain_chance_pct": 6,
+      "rain_chance_pct": 9,
       "code": 3,
       "text": "陰"
     },
     {
       "time": "2027-01-02T08:00",
       "temp_c": 14.0,
-      "rain_chance_pct": 4,
+      "rain_chance_pct": 12,
       "code": 1,
       "text": "大致晴朗"
     },
     {
       "time": "2027-01-02T09:00",
       "temp_c": 16.0,
-      "rain_chance_pct": 3,
+      "rain_chance_pct": 10,
+      "code": 3,
+      "text": "陰"
+    },
+    {
+      "time": "2027-01-02T10:00",
+      "temp_c": 17.2,
+      "rain_chance_pct": 6,
       "code": 3,
       "text": "陰"
     }
@@ -218,7 +218,7 @@
       "text": "毛毛雨",
       "max_c": 20.2,
       "min_c": 12.0,
-      "rain_chance_pct": 8,
+      "rain_chance_pct": 12,
       "uv_max": 2.6,
       "sunrise": "2027-01-02T06:40",
       "sunset": "2027-01-02T17:25",
@@ -260,7 +260,7 @@
       "text": "陰",
       "max_c": 25.7,
       "min_c": 14.8,
-      "rain_chance_pct": 16,
+      "rain_chance_pct": 22,
       "uv_max": 5.65,
       "sunrise": "2027-01-05T06:41",
       "sunset": "2027-01-05T17:27",
@@ -274,7 +274,7 @@
       "text": "大致晴朗",
       "max_c": 24.0,
       "min_c": 13.2,
-      "rain_chance_pct": 16,
+      "rain_chance_pct": 25,
       "uv_max": 5.65,
       "sunrise": "2027-01-06T06:41",
       "sunset": "2027-01-06T17:27",
@@ -288,7 +288,7 @@
       "text": "局部多雲",
       "max_c": 20.6,
       "min_c": 9.8,
-      "rain_chance_pct": 1,
+      "rain_chance_pct": 0,
       "uv_max": 3.9,
       "sunrise": "2027-01-07T06:41",
       "sunset": "2027-01-07T17:28",
@@ -297,8 +297,6 @@
       "icon_text": "局部多雲"
     }
   ],
-  "ok": false,
-  "fetched_at": "2027-01-01T10:45:40+08:00",
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "failed_at": "2027-01-01T10:46:40+08:00"
+  "ok": true,
+  "fetched_at": "2027-01-01T11:11:53+08:00"
 }
