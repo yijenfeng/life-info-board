@@ -8,12 +8,12 @@
   "level": "普通",
   "color": "yellow",
   "main_pollutant": null,
-  "pm25": 18.2,
+  "pm25": 20.7,
   "pm25_avg": null,
-  "pm10": 21.7,
+  "pm10": 24.5,
   "o3": 29,
   "estimated": true,
   "location": "臺南市麻豆區",
   "ok": true,
-  "fetched_at": "2027-01-01T18:00:08+08:00"
+  "fetched_at": "2027-01-01T18:15:07+08:00"
 }
