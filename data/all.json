@@ -1,6 +1,6 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-02T02:04:22+08:00",
+  "fetched_at": "2027-01-02T02:05:22+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
@@ -300,10 +300,8 @@
         "icon_text": "晴"
       }
     ],
-    "ok": false,
-    "fetched_at": "2027-01-02T02:03:22+08:00",
-    "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-    "failed_at": "2027-01-02T02:04:22+08:00"
+    "ok": true,
+    "fetched_at": "2027-01-02T02:05:22+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
@@ -322,7 +320,7 @@
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-02T02:04:22+08:00"
+    "fetched_at": "2027-01-02T02:05:22+08:00"
   },
   "phrases": {
     "date": "2027-01-02",
@@ -349,7 +347,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T02:04:22+08:00"
+    "fetched_at": "2027-01-02T02:05:22+08:00"
   },
   "almanac": {
     "date": "2027-01-02",
@@ -372,6 +370,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-02T02:04:22+08:00"
+    "fetched_at": "2027-01-02T02:05:22+08:00"
   }
 }
