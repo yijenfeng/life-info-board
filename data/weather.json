@@ -230,7 +230,7 @@
       "text": "陰",
       "max_c": 24.1,
       "min_c": 9.9,
-      "rain_chance_pct": 11,
+      "rain_chance_pct": 4,
       "uv_max": 3.5,
       "sunrise": "2027-01-04T06:40",
       "sunset": "2027-01-04T17:26",
@@ -244,7 +244,7 @@
       "text": "陰",
       "max_c": 25.0,
       "min_c": 15.1,
-      "rain_chance_pct": 10,
+      "rain_chance_pct": 12,
       "uv_max": 5.65,
       "sunrise": "2027-01-05T06:41",
       "sunset": "2027-01-05T17:27",
@@ -258,7 +258,7 @@
       "text": "晴",
       "max_c": 22.7,
       "min_c": 11.7,
-      "rain_chance_pct": 14,
+      "rain_chance_pct": 18,
       "uv_max": 5.3,
       "sunrise": "2027-01-06T06:41",
       "sunset": "2027-01-06T17:27",
@@ -296,5 +296,5 @@
     }
   ],
   "ok": true,
-  "fetched_at": "2027-01-02T22:45:45+08:00"
+  "fetched_at": "2027-01-02T22:54:44+08:00"
 }
