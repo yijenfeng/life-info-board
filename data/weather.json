@@ -295,6 +295,8 @@
       "icon_text": "晴"
     }
   ],
-  "ok": true,
-  "fetched_at": "2027-01-02T13:33:10+08:00"
+  "ok": false,
+  "fetched_at": "2027-01-02T13:33:10+08:00",
+  "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "failed_at": "2027-01-02T13:44:10+08:00"
 }
