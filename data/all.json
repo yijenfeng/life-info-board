@@ -1,6 +1,6 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-02T08:22:41+08:00",
+  "fetched_at": "2027-01-02T08:23:41+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
@@ -26,7 +26,7 @@
       "uv_max": 5.2,
       "sunrise": "2027-01-02T06:40",
       "sunset": "2027-01-02T17:25",
-      "cloud_avg_pct": 91,
+      "cloud_avg_pct": 82,
       "icon_code": 3,
       "icon_text": "陰"
     },
@@ -42,8 +42,8 @@
         "time": "2027-01-02T09:00",
         "temp_c": 15.9,
         "rain_chance_pct": 0,
-        "code": 2,
-        "text": "局部多雲"
+        "code": 3,
+        "text": "陰"
       },
       {
         "time": "2027-01-02T10:00",
@@ -56,15 +56,15 @@
         "time": "2027-01-02T11:00",
         "temp_c": 19.0,
         "rain_chance_pct": 0,
-        "code": 3,
-        "text": "陰"
+        "code": 0,
+        "text": "晴"
       },
       {
         "time": "2027-01-02T12:00",
         "temp_c": 20.3,
         "rain_chance_pct": 0,
-        "code": 3,
-        "text": "陰"
+        "code": 2,
+        "text": "局部多雲"
       },
       {
         "time": "2027-01-02T13:00",
@@ -105,15 +105,15 @@
         "time": "2027-01-02T18:00",
         "temp_c": 16.2,
         "rain_chance_pct": 0,
-        "code": 2,
-        "text": "局部多雲"
+        "code": 3,
+        "text": "陰"
       },
       {
         "time": "2027-01-02T19:00",
         "temp_c": 15.6,
         "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
+        "code": 1,
+        "text": "大致晴朗"
       },
       {
         "time": "2027-01-02T20:00",
@@ -126,8 +126,8 @@
         "time": "2027-01-02T21:00",
         "temp_c": 13.9,
         "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
+        "code": 2,
+        "text": "局部多雲"
       },
       {
         "time": "2027-01-02T22:00",
@@ -140,8 +140,8 @@
         "time": "2027-01-02T23:00",
         "temp_c": 12.8,
         "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
+        "code": 2,
+        "text": "局部多雲"
       },
       {
         "time": "2027-01-03T00:00",
@@ -154,15 +154,15 @@
         "time": "2027-01-03T01:00",
         "temp_c": 12.1,
         "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
+        "code": 1,
+        "text": "大致晴朗"
       },
       {
         "time": "2027-01-03T02:00",
         "temp_c": 11.9,
         "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
+        "code": 1,
+        "text": "大致晴朗"
       },
       {
         "time": "2027-01-03T03:00",
@@ -175,15 +175,15 @@
         "time": "2027-01-03T04:00",
         "temp_c": 11.4,
         "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
+        "code": 0,
+        "text": "晴"
       },
       {
         "time": "2027-01-03T05:00",
         "temp_c": 11.0,
         "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
+        "code": 1,
+        "text": "大致晴朗"
       },
       {
         "time": "2027-01-03T06:00",
@@ -196,8 +196,8 @@
         "time": "2027-01-03T07:00",
         "temp_c": 10.4,
         "rain_chance_pct": 0,
-        "code": 0,
-        "text": "晴"
+        "code": 1,
+        "text": "大致晴朗"
       }
     ],
     "daily": [
@@ -211,7 +211,7 @@
         "uv_max": 5.2,
         "sunrise": "2027-01-02T06:40",
         "sunset": "2027-01-02T17:25",
-        "cloud_avg_pct": 91,
+        "cloud_avg_pct": 82,
         "icon_code": 3,
         "icon_text": "陰"
       },
@@ -225,7 +225,7 @@
         "uv_max": 5.5,
         "sunrise": "2027-01-03T06:40",
         "sunset": "2027-01-03T17:25",
-        "cloud_avg_pct": 4,
+        "cloud_avg_pct": 12,
         "icon_code": 0,
         "icon_text": "晴"
       },
@@ -239,21 +239,21 @@
         "uv_max": 3.85,
         "sunrise": "2027-01-04T06:40",
         "sunset": "2027-01-04T17:26",
-        "cloud_avg_pct": 21,
-        "icon_code": 0,
-        "icon_text": "晴"
+        "cloud_avg_pct": 33,
+        "icon_code": 2,
+        "icon_text": "局部多雲"
       },
       {
         "date": "2027-01-05",
-        "code": 3,
-        "text": "陰",
+        "code": 2,
+        "text": "局部多雲",
         "max_c": 25.4,
         "min_c": 14.0,
         "rain_chance_pct": 6,
         "uv_max": 5.65,
         "sunrise": "2027-01-05T06:41",
         "sunset": "2027-01-05T17:27",
-        "cloud_avg_pct": 1,
+        "cloud_avg_pct": 3,
         "icon_code": 0,
         "icon_text": "晴"
       },
@@ -267,28 +267,28 @@
         "uv_max": 5.55,
         "sunrise": "2027-01-06T06:41",
         "sunset": "2027-01-06T17:27",
-        "cloud_avg_pct": 3,
+        "cloud_avg_pct": 2,
         "icon_code": 0,
         "icon_text": "晴"
       },
       {
         "date": "2027-01-07",
-        "code": 1,
-        "text": "大致晴朗",
+        "code": 2,
+        "text": "局部多雲",
         "max_c": 18.6,
         "min_c": 8.4,
         "rain_chance_pct": 0,
         "uv_max": 3.3,
         "sunrise": "2027-01-07T06:41",
         "sunset": "2027-01-07T17:28",
-        "cloud_avg_pct": 30,
+        "cloud_avg_pct": 33,
         "icon_code": 2,
         "icon_text": "局部多雲"
       },
       {
         "date": "2027-01-08",
-        "code": 1,
-        "text": "大致晴朗",
+        "code": 2,
+        "text": "局部多雲",
         "max_c": 21.8,
         "min_c": 7.5,
         "rain_chance_pct": 0,
@@ -301,7 +301,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T08:22:41+08:00"
+    "fetched_at": "2027-01-02T08:23:41+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
@@ -320,7 +320,7 @@
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-02T08:22:41+08:00"
+    "fetched_at": "2027-01-02T08:23:41+08:00"
   },
   "phrases": {
     "date": "2027-01-02",
@@ -347,7 +347,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T08:22:41+08:00"
+    "fetched_at": "2027-01-02T08:23:41+08:00"
   },
   "almanac": {
     "date": "2027-01-02",
@@ -370,6 +370,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-02T08:22:41+08:00"
+    "fetched_at": "2027-01-02T08:23:41+08:00"
   }
 }
