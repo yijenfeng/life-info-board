@@ -1,13 +1,13 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-02T22:54:44+08:00",
+  "fetched_at": "2027-01-02T23:00:45+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2027-01-02T22:45",
-      "temp_c": 12.7,
-      "feels_like_c": 10.0,
+      "time": "2027-01-02T23:00",
+      "temp_c": 12.6,
+      "feels_like_c": 9.9,
       "humidity_pct": 65,
       "precip_mm": 0.0,
       "wind_kmh": 12.1,
@@ -30,13 +30,6 @@
       "icon_text": "毛毛雨"
     },
     "hourly": [
-      {
-        "time": "2027-01-02T22:00",
-        "temp_c": 13.0,
-        "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
-      },
       {
         "time": "2027-01-02T23:00",
         "temp_c": 12.6,
@@ -197,6 +190,13 @@
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
+      },
+      {
+        "time": "2027-01-03T22:00",
+        "temp_c": 12.7,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
       }
     ],
     "daily": [
@@ -299,26 +299,26 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T22:54:44+08:00"
+    "fetched_at": "2027-01-02T23:00:45+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2027-01-02T22:00",
+    "time": "2027-01-02T23:00",
     "aqi": 74,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 24.7,
+    "pm25": 24.6,
     "pm25_avg": null,
-    "pm10": 29.2,
-    "o3": 17,
+    "pm10": 29,
+    "o3": 19,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-02T22:54:44+08:00"
+    "fetched_at": "2027-01-02T23:00:45+08:00"
   },
   "phrases": {
     "date": "2027-01-02",
@@ -345,7 +345,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T22:54:44+08:00"
+    "fetched_at": "2027-01-02T23:00:45+08:00"
   },
   "almanac": {
     "date": "2027-01-02",
@@ -368,6 +368,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-02T22:54:44+08:00"
+    "fetched_at": "2027-01-02T23:00:45+08:00"
   }
 }
