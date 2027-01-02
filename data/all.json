@@ -1,16 +1,16 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-02T18:57:30+08:00",
+  "fetched_at": "2027-01-02T19:00:29+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2027-01-02T18:45",
-      "temp_c": 15.1,
-      "feels_like_c": 12.4,
-      "humidity_pct": 65,
+      "time": "2027-01-02T19:00",
+      "temp_c": 15.0,
+      "feels_like_c": 12.2,
+      "humidity_pct": 64,
       "precip_mm": 0.0,
-      "wind_kmh": 16.1,
+      "wind_kmh": 16.2,
       "wind_dir": "北風",
       "is_day": false,
       "code": 0,
@@ -30,13 +30,6 @@
       "icon_text": "毛毛雨"
     },
     "hourly": [
-      {
-        "time": "2027-01-02T18:00",
-        "temp_c": 15.6,
-        "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
-      },
       {
         "time": "2027-01-02T19:00",
         "temp_c": 15.0,
@@ -197,6 +190,13 @@
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
+      },
+      {
+        "time": "2027-01-03T18:00",
+        "temp_c": 16.8,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
       }
     ],
     "daily": [
@@ -299,26 +299,26 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T18:57:30+08:00"
+    "fetched_at": "2027-01-02T19:00:29+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2027-01-02T18:00",
+    "time": "2027-01-02T19:00",
     "aqi": 73,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 22.6,
+    "pm25": 23.7,
     "pm25_avg": null,
-    "pm10": 27.4,
-    "o3": 44,
+    "pm10": 28.2,
+    "o3": 30,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-02T18:57:30+08:00"
+    "fetched_at": "2027-01-02T19:00:29+08:00"
   },
   "phrases": {
     "date": "2027-01-02",
@@ -345,7 +345,7 @@
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T18:57:30+08:00"
+    "fetched_at": "2027-01-02T19:00:29+08:00"
   },
   "almanac": {
     "date": "2027-01-02",
@@ -368,6 +368,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-02T18:57:30+08:00"
+    "fetched_at": "2027-01-02T19:00:29+08:00"
   }
 }
