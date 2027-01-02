@@ -1,14 +1,14 @@
 {
   "location": "臺南市麻豆區",
-  "fetched_at": "2027-01-02T23:45:45+08:00",
+  "fetched_at": "2027-01-03T00:00:44+08:00",
   "weather": {
     "location": "臺南市麻豆區",
     "source": "Open-Meteo",
     "current": {
-      "time": "2027-01-02T23:45",
-      "temp_c": 12.4,
-      "feels_like_c": 9.5,
-      "humidity_pct": 63,
+      "time": "2027-01-03T00:00",
+      "temp_c": 12.3,
+      "feels_like_c": 9.4,
+      "humidity_pct": 61,
       "precip_mm": 0.0,
       "wind_kmh": 12.1,
       "wind_dir": "北風",
@@ -17,26 +17,20 @@
       "text": "晴"
     },
     "today": {
-      "date": "2027-01-02",
-      "code": 51,
-      "text": "毛毛雨",
-      "max_c": 21.0,
-      "min_c": 12.3,
-      "rain_chance_pct": 31,
+      "date": "2027-01-03",
+      "code": 2,
+      "text": "局部多雲",
+      "max_c": 22.4,
+      "min_c": 9.5,
+      "rain_chance_pct": 0,
       "uv_max": 5.6,
-      "sunrise": "2027-01-02T06:40",
-      "sunset": "2027-01-02T17:25",
-      "icon_code": 51,
-      "icon_text": "毛毛雨"
+      "sunrise": "2027-01-03T06:40",
+      "sunset": "2027-01-03T17:25",
+      "cloud_avg_pct": 17,
+      "icon_code": 0,
+      "icon_text": "晴"
     },
     "hourly": [
-      {
-        "time": "2027-01-02T23:00",
-        "temp_c": 12.6,
-        "rain_chance_pct": 0,
-        "code": 1,
-        "text": "大致晴朗"
-      },
       {
         "time": "2027-01-03T00:00",
         "temp_c": 12.3,
@@ -197,22 +191,16 @@
         "rain_chance_pct": 0,
         "code": 0,
         "text": "晴"
+      },
+      {
+        "time": "2027-01-03T23:00",
+        "temp_c": 12.3,
+        "rain_chance_pct": 0,
+        "code": 0,
+        "text": "晴"
       }
     ],
     "daily": [
-      {
-        "date": "2027-01-02",
-        "code": 51,
-        "text": "毛毛雨",
-        "max_c": 21.0,
-        "min_c": 12.3,
-        "rain_chance_pct": 31,
-        "uv_max": 5.6,
-        "sunrise": "2027-01-02T06:40",
-        "sunset": "2027-01-02T17:25",
-        "icon_code": 51,
-        "icon_text": "毛毛雨"
-      },
       {
         "date": "2027-01-03",
         "code": 2,
@@ -296,65 +284,79 @@
         "cloud_avg_pct": 31,
         "icon_code": 2,
         "icon_text": "局部多雲"
+      },
+      {
+        "date": "2027-01-09",
+        "code": 3,
+        "text": "陰",
+        "max_c": 23.1,
+        "min_c": 8.5,
+        "rain_chance_pct": 0,
+        "uv_max": 5.75,
+        "sunrise": "2027-01-09T06:41",
+        "sunset": "2027-01-09T17:29",
+        "cloud_avg_pct": 94,
+        "icon_code": 3,
+        "icon_text": "陰"
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T23:45:45+08:00"
+    "fetched_at": "2027-01-03T00:00:44+08:00"
   },
   "air": {
     "source": "Open-Meteo（模型估算）",
     "station": null,
     "county": null,
     "distance_km": null,
-    "time": "2027-01-02T23:00",
+    "time": "2027-01-03T00:00",
     "aqi": 74,
     "level": "普通",
     "color": "yellow",
     "main_pollutant": null,
-    "pm25": 24.6,
+    "pm25": 23.9,
     "pm25_avg": null,
-    "pm10": 29,
-    "o3": 19,
+    "pm10": 28.2,
+    "o3": 22,
     "estimated": true,
     "location": "臺南市麻豆區",
     "ok": true,
-    "fetched_at": "2027-01-02T23:45:45+08:00"
+    "fetched_at": "2027-01-03T00:00:44+08:00"
   },
   "phrases": {
-    "date": "2027-01-02",
+    "date": "2027-01-03",
     "en": [
       {
-        "text": "Hold your horses.",
-        "zh": "別急嘛。"
+        "text": "Can you take one more?",
+        "zh": "可以再拍一張嗎？"
       },
       {
-        "text": "Quiz me on these words.",
-        "zh": "用這些單字考考我。"
+        "text": "Sauce on the side, please.",
+        "zh": "醬另外放，謝謝。"
       }
     ],
     "ja": [
       {
-        "text": "目にゴミが入りました。",
-        "kana": "めにごみがはいりました",
-        "zh": "眼睛跑進東西了。"
+        "text": "相乗りしませんか。",
+        "kana": "あいのりしませんか",
+        "zh": "要不要一起共乘？"
       },
       {
-        "text": "雨降って地固まる。",
-        "kana": "あめふってじかたまる",
-        "zh": "風雨過後，關係更穩固。"
+        "text": "文字を大きくできますか。",
+        "kana": "もじをおおきくできますか",
+        "zh": "字可以放大嗎？"
       }
     ],
     "ok": true,
-    "fetched_at": "2027-01-02T23:45:45+08:00"
+    "fetched_at": "2027-01-03T00:00:44+08:00"
   },
   "almanac": {
-    "date": "2027-01-02",
+    "date": "2027-01-03",
     "lunar": {
       "year": "丙午年",
       "zodiac": "馬",
       "month": "十一月",
-      "day": "廿五",
-      "text": "十一月廿五"
+      "day": "廿六",
+      "text": "十一月廿六"
     },
     "term_today": null,
     "term_prev": {
@@ -368,6 +370,6 @@
       "time": "22:09"
     },
     "ok": true,
-    "fetched_at": "2027-01-02T23:45:45+08:00"
+    "fetched_at": "2027-01-03T00:00:44+08:00"
   }
 }
